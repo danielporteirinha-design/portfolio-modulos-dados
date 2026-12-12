@@ -1,6 +1,6 @@
 # Posts de divulgação (um por módulo)
 
-Ritmo sugerido: um post a cada 7 a 10 dias, na ordem abaixo. Cada post abre com o problema, mostra um número, admite um erro e termina com o link. Anexe a imagem indicada. Ajuste o tom para o seu e **troque `[LINK]` pela URL do GitHub Pages**.
+Ritmo sugerido: um post a cada 7 a 10 dias, na ordem abaixo. Cada post abre com o problema, mostra um número, admite um erro e termina com o link. Anexe a imagem indicada. Ajuste o tom para o seu. O link já aponta para o site publicado.
 
 ## Post 1: Fluxo de caixa projetado com conferência da previsão
 
@@ -18,7 +18,7 @@ Projeta o saldo dos próximos 28 dias em três cenários, mede quanto a previsã
 O que eu aprendi: a faixa de cenários que desenhei cobre só 58% dos saldos reais. Está publicado como limitação.
 
 Dados 100% sintéticos, com testes e as limitações no README.
-Código e medições: [LINK]
+Código e medições: https://danielporteirinha-design.github.io/portfolio-modulos-dados/
 
 #AnáliseDeDados #Automação #Python #PowerBI #IA
 ```
@@ -39,7 +39,7 @@ Casa cada item da nota com o produto do cadastro, aprende o que o operador confi
 O que deu errado: na primeira medição, a pontuação saturava e as sugestões erradas eram todas empates. A regra de empate nasceu daí.
 
 Dados 100% sintéticos, com testes e as limitações no README.
-Código e medições: [LINK]
+Código e medições: https://danielporteirinha-design.github.io/portfolio-modulos-dados/
 
 #AnáliseDeDados #Automação #Python #PowerBI #IA
 ```
@@ -60,7 +60,7 @@ Calcula o custo unitário de cada item da nota, mede a margem e propõe o preço
 O que deu errado: na minha simulação, a proposta por nota não ganhou da revisão trimestral em margem. O ganho está em outro lugar, e eu publiquei o resultado como saiu.
 
 Dados 100% sintéticos, com testes e as limitações no README.
-Código e medições: [LINK]
+Código e medições: https://danielporteirinha-design.github.io/portfolio-modulos-dados/
 
 #AnáliseDeDados #Automação #Python #PowerBI #IA
 ```
@@ -81,7 +81,7 @@ Barra foto ruim com motivo, recorta o produto do fundo e padroniza a imagem em 8
 O que deu errado: meu limiar de nitidez era um palpite e reprovou 27% das fotos boas. Passei a calibrar em um lote separado.
 
 Dados 100% sintéticos, com testes e as limitações no README.
-Código e medições: [LINK]
+Código e medições: https://danielporteirinha-design.github.io/portfolio-modulos-dados/
 
 #AnáliseDeDados #Automação #Python #PowerBI #IA
 ```
@@ -102,7 +102,7 @@ Anonimiza pessoas no próprio computador, conta fluxo e fila sem guardar imagem 
 Limite importante: nenhuma margem de segurança cobre uma pessoa que o detector não viu. Por isso a retenção de imagens tem que ser curta.
 
 Dados 100% sintéticos, com testes e as limitações no README.
-Código e medições: [LINK]
+Código e medições: https://danielporteirinha-design.github.io/portfolio-modulos-dados/
 
 #AnáliseDeDados #Automação #Python #PowerBI #IA
 ```

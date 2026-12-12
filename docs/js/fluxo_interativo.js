@@ -2,7 +2,7 @@
 (function () {
   'use strict';
   const M = window.FluxoModelo;
-  const COR = { historico: '#6B7280', cauteloso: '#EF6C33', provavel: '#2563EB', otimista: '#1E7E34', realizado: '#1F2937', avista: '#C0392B', parcelado: '#A9764F', sem: '#6B7280' };
+  const COR = { historico: '#64748B', cauteloso: '#EF6C33', provavel: '#2563EB', otimista: '#1E7E34', realizado: '#334155', avista: '#C0392B', parcelado: '#4F7C82', sem: '#64748B' };
   const brl = v => (v < 0 ? '−' : '') + 'R$ ' + Math.abs(v).toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
   const brl0 = v => (v < 0 ? '−' : '') + 'R$ ' + Math.abs(Math.round(v)).toLocaleString('pt-BR');
   const mil = v => (Math.abs(v) >= 1000 ? Math.round(v / 1000) + ' mil' : String(Math.round(v)));
@@ -23,7 +23,7 @@
     const X = i => m.e + (W - m.e - m.d) * i / Math.max(1, n - 1), Y = v => H - m.b - (H - m.t - m.b) * (v - lo) / (hi - lo);
     let h = '';
     const passo = Math.pow(10, Math.floor(Math.log10((hi - lo) / 4))); let p = passo; while ((hi - lo) / p > 6) p *= 2;
-    for (let v = Math.ceil(lo / p) * p; v <= hi; v += p) h += '<line x1="' + m.e + '" x2="' + (W - m.d) + '" y1="' + Y(v) + '" y2="' + Y(v) + '" stroke="#E4E6EA"/><text x="' + (m.e - 6) + '" y="' + (Y(v) + 4) + '" text-anchor="end">' + mil(v) + '</text>';
+    for (let v = Math.ceil(lo / p) * p; v <= hi; v += p) h += '<line x1="' + m.e + '" x2="' + (W - m.d) + '" y1="' + Y(v) + '" y2="' + Y(v) + '" stroke="#E7EBF0"/><text x="' + (m.e - 6) + '" y="' + (Y(v) + 4) + '" text-anchor="end">' + mil(v) + '</text>';
     if (lo < 0) h += '<line x1="' + m.e + '" x2="' + (W - m.d) + '" y1="' + Y(0) + '" y2="' + Y(0) + '" stroke="#C0392B" stroke-dasharray="4 3"/>';
     (opcoes.linhas || []).forEach(l => { h += '<line x1="' + m.e + '" x2="' + (W - m.d) + '" y1="' + Y(l.y) + '" y2="' + Y(l.y) + '" stroke="' + l.cor + '" stroke-dasharray="2 4"/>'; });
     if (opcoes.marca != null) h += '<line x1="' + X(opcoes.marca) + '" x2="' + X(opcoes.marca) + '" y1="' + m.t + '" y2="' + (H - m.b) + '" stroke="#9aa5b1" stroke-dasharray="3 3"/><text x="' + (X(opcoes.marca) + 4) + '" y="' + (m.t + 10) + '">corte</text>';

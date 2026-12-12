@@ -35,8 +35,8 @@
     "iou_mediano_embalagens_brancas": 0.9945
   },
   "tempo_por_foto_ms": {
-    "mediano": 128.7,
-    "maximo": 156.2
+    "mediano": 132.1,
+    "maximo": 176.9
   },
   "como_medir": "Qualidade: confusão entre defeito conhecido e aprovação do filtro. Recorte: IoU = área(interseção)/área(união) entre a máscara encontrada e a verdadeira.",
   "limiar_de_nitidez": {

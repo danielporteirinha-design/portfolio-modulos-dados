@@ -18,7 +18,7 @@ Recomendação: usar o caminho A para as cenas 2 a 7 (animar os PNGs com zoom e 
 - **Público:** recrutadores e gestores de dados e BI, no LinkedIn.
 - **Tom:** técnico, direto, de par para par. Sem exagero, sem promessa de resultado real.
 - **Idioma:** português do Brasil, com **legendas queimadas** (a maioria assiste sem som).
-- **Paleta (padrão visual do sistema de origem):** chocolate `#481512`, marrom-mel `#A9764F` e `#8B5F3D`, dourado `#FAC775`, fundo `#F4F5F7`, texto `#1F2937`, verde `#1E7E34`, azul `#2563EB`.
+- **Paleta (visual executivo do portfólio):** tinta `#0F172A`, verde-petróleo `#0F766E`, âmbar `#F59E0B`, fundo `#FFFFFF`, cinza `#64748B`, verde `#1E7E34`, azul `#2563EB`.
 - **Tipografia:** sem serifa (Inter, Roboto ou equivalente), títulos em negrito.
 - **Selo permanente no canto inferior:** “Dados sintéticos”.
 - **Trilha:** instrumental discreta, sem letra, com licença comercial (biblioteca livre de direitos ou licenciada). Volume a −22 dB sob a voz.
@@ -27,7 +27,7 @@ Recomendação: usar o caminho A para as cenas 2 a 7 (animar os PNGs com zoom e 
 
 | # | Tempo | Imagem de origem | Movimento | Texto na tela | Narração |
 |---|---|---|---|---|---|
-| 1 | 0–7 s | Fundo chocolate `#481512` com título animado | Entrada suave das palavras | “Planilhas. Notas fiscais. Câmeras.” → “Dados viram decisão. Sem perder o controle.” | “Planilhas, notas fiscais, câmeras. Em uma padaria, tudo vira dado. O desafio é transformar isso em decisão sem perder o controle.” |
+| 1 | 0–7 s | Fundo tinta `#0F172A` com título animado | Entrada suave das palavras | “Planilhas. Notas fiscais. Câmeras.” → “Dados viram decisão. Sem perder o controle.” | “Planilhas, notas fiscais, câmeras. Em uma padaria, tudo vira dado. O desafio é transformar isso em decisão sem perder o controle.” |
 | 2 | 7–12 s | Grade com as miniaturas das 5 imagens principais | Zoom-out revelando as cinco | “5 módulos · dados sintéticos · testes · medição” | “Este portfólio reúne cinco módulos, todos reconstruídos com dados sintéticos.” |
 | 3 | 12–22 s | `modulos/fluxo_caixa/imagens/fluxo_projetado_28_dias.png` | Zoom lento na faixa de cenários | “1 · Fluxo de caixa” / “28 dias, 3 cenários” / “Previsão conferida semana a semana” | “Um: fluxo de caixa. O saldo dos próximos vinte e oito dias em três cenários, com a previsão conferida semana a semana.” |
 | 4 | 22–32 s | `modulos/nota_fiscal/imagens/tela_conferencia_da_nota.png` | Pan da esquerda para a direita, parando em “Operador escolhe” | “2 · Nota fiscal” / “Preço e custo nunca vêm da IA” / “Empate: a pessoa escolhe” | “Dois: nota fiscal. O sistema sugere o produto, mas preço e custo nunca vêm da IA. Se há empate, quem escolhe é a pessoa.” |
@@ -56,8 +56,8 @@ Use um prompt por cena (cada uma com a imagem do repositório anexada como quadr
 ### Prompt mestre (colar no início de cada cena)
 
 ```text
-Motion graphics institucional, estilo flat e limpo, fundo claro (#F4F5F7) ou chocolate (#481512),
-paleta marrom-mel (#A9764F), dourado (#FAC775), verde (#1E7E34) e azul (#2563EB). Tipografia sem serifa, em negrito nos títulos.
+Motion graphics institucional, estilo flat e limpo, fundo claro (#FFFFFF) ou tinta (#0F172A),
+paleta verde-petróleo (#0F766E), âmbar (#F59E0B), verde (#1E7E34) e azul (#2563EB). Tipografia sem serifa, em negrito nos títulos.
 Câmera virtual estática com movimento muito suave (zoom ou deslocamento lento de 3 a 5 por cento).
 Ritmo calmo e profissional. Sem transições chamativas, sem partículas, sem brilho exagerado.
 Mantenha EXATAMENTE o conteúdo da imagem anexada: não redesenhe, não traduza, não reescreva

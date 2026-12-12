@@ -35,7 +35,7 @@ Qualidade: confusão entre defeito conhecido e aprovação do filtro. Recorte: I
 | Recorte: IoU mediano contra o gabarito | 0,995 |
 | Recortes com IoU ≥ 0,90 | 34 de 37 |
 | Pior recorte (IoU mínimo) | 0,12 |
-| Tempo por foto (mediano) | 128,7 ms |
+| Tempo por foto (mediano) | 132,1 ms |
 
 Os números acima vêm de `resultados/metricas.json`, regenerado a cada execução.
 

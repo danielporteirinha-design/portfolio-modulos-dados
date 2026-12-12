@@ -14,20 +14,20 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 
 PALETA = {
-    "tinta": "#1F2937",
-    "texto_suave": "#6B7280",
-    "grade": "#E4E6EA",
+    "tinta": "#1E293B",
+    "texto_suave": "#64748B",
+    "grade": "#E7EBF0",
     "fundo": "#ffffff",
-    "mel": "#A9764F",
-    "mel_escuro": "#8B5F3D",
-    "dourado": "#FAC775",
-    "dourado_forte": "#EF9F27",
-    "chocolate": "#481512",
+    "mel": "#4F7C82",
+    "mel_escuro": "#3C6167",
+    "dourado": "#E0A94A",
+    "dourado_forte": "#B7791F",
+    "chocolate": "#0F172A",
     "azul": "#2563EB",
     "verde": "#1E7E34",
     "vermelho": "#C0392B",
-    "cinza": "#9aa5b1",
-    "mel_claro": "#F3E9E1",
+    "cinza": "#94A3B8",
+    "mel_claro": "#EEF4F5",
 }
 
 AVISO_SINTETICO = "Dados sintéticos para demonstração"
