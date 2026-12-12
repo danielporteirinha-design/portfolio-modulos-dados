@@ -1,0 +1,1176 @@
+nota,data,fornecedor,descricao_nota,unidade_nota,unidades_por_embalagem_real,produto_id_verdadeiro,item_novo,origem,produto_proposto,score,score_pareamento,acertou_top1,acertou_top3,sugestao_exibida,sugestao_correta,primeira_vez_novo,empate_no_topo,fator_extraido
+1,2026-01-06,Laticinios Delta,IOGURTE NAT 170G COPO C/12,FD,12,25,False,pareamento,25.0,1.0,1.0,True,True,True,True,False,False,12.0
+1,2026-01-06,Laticinios Delta,LUVA DESCARTAVEL NITRILICA CAIXA CX6,CX,6,1004,True,sem_sugestao,,0.225,0.225,,,False,False,True,False,6.0
+1,2026-01-06,Laticinios Delta,QUEIJO MUSS FAT 200G,UN,1,29,False,pareamento,29.0,1.0,1.0,True,True,True,True,False,False,
+1,2026-01-06,Laticinios Delta,FERM QUIM PO 100G 12X,CX,12,20,False,pareamento,20.0,1.0,1.0,True,True,True,True,False,False,12.0
+1,2026-01-06,Laticinios Delta,AGUA MIN S/ GAS 500ML PET,PCT,1,7,False,ambigua,,1.0,1.0,True,True,False,False,False,True,
+1,2026-01-06,Laticinios Delta,QUEIJO MINAS FRESCAL 500G,CX,6,27,False,pareamento,27.0,1.0,1.0,True,True,True,True,False,False,
+2,2026-01-09,Distribuidora Alfa,REFR COLA ZERO 200ML VD,UN,1,1,False,pareamento,1.0,1.0,1.0,True,True,True,True,False,False,
+2,2026-01-09,Distribuidora Alfa,PRES COZIDO FAT 200G,FD,6,28,False,pareamento,28.0,1.0,1.0,True,True,True,True,False,False,
+2,2026-01-09,Distribuidora Alfa,OLEO SOJA 900ML PET,PCT,1,15,False,pareamento,15.0,1.0,1.0,True,True,True,True,False,False,
+2,2026-01-09,Distribuidora Alfa,REFRI COLA 350ML LT CX6,CX,6,2,False,pareamento,2.0,1.0,1.0,True,True,True,True,False,False,6.0
+2,2026-01-09,Distribuidora Alfa,GELEIA MORANGO DOCE 320G CX6,FD,6,1002,True,sem_sugestao,,0.0,0.0,,,False,False,True,True,6.0
+2,2026-01-09,Distribuidora Alfa,GRANOLA CAMPO 800G C/6,FD,6,1000,True,sem_sugestao,,0.0,0.0,,,False,False,True,True,6.0
+2,2026-01-09,Distribuidora Alfa,SACOLA PLASTICA BRANCA 40X50,PCT,1,35,False,pareamento,35.0,0.75,0.75,True,True,True,True,False,False,
+2,2026-01-09,Distribuidora Alfa,CREME SERRA AZUL 200G,PCT,1,17,False,pareamento,17.0,1.0,1.0,True,True,True,True,False,False,
+2,2026-01-09,Distribuidora Alfa,CREME LEITE AZUL 200G C/6,CX,6,17,False,pareamento,17.0,1.0,1.0,True,True,True,True,False,False,6.0
+3,2026-01-11,Atacado Beta,OLEO SOJA 900ML PET,CX,12,15,False,pareamento,15.0,1.0,1.0,True,True,True,True,False,False,
+3,2026-01-11,Atacado Beta,SAL REFINADO 1KG 24X,FD,24,14,False,pareamento,14.0,1.0,1.0,True,True,True,True,False,False,24.0
+3,2026-01-11,Atacado Beta,MARGARINA CREMOSA C/ SAL 500G POTE,UN,1,21,False,pareamento,21.0,1.0,1.0,True,True,True,True,False,False,
+3,2026-01-11,Atacado Beta,GUARDANAPO PAPEL 1000 FOLHAS PACOTE,PCT,1,37,False,pareamento,37.0,1.0,1.0,True,True,True,True,False,False,
+3,2026-01-11,Atacado Beta,GUARDANAPO PAPEL 1000 FOLHAS PCT,PCT,1,37,False,pareamento,37.0,1.0,1.0,True,True,True,True,False,False,
+3,2026-01-11,Atacado Beta,PRES COZIDO FAT 200G,PCT,1,28,False,pareamento,28.0,1.0,1.0,True,True,True,True,False,False,
+3,2026-01-11,Atacado Beta,REFRIGERANTE COLA 350ML LT C/6,FD,6,2,False,pareamento,2.0,1.0,1.0,True,True,True,True,False,False,6.0
+3,2026-01-11,Atacado Beta,SUCO DE LAR SERRA AZUL 1L CAIXA CX24,FD,24,6,False,pareamento,6.0,1.0,1.0,True,True,True,True,False,False,24.0
+3,2026-01-11,Atacado Beta,SUCO LARANJA SERRA 1L CAIXA,UN,1,6,False,pareamento,6.0,1.0,1.0,True,True,True,True,False,False,
+3,2026-01-11,Atacado Beta,SACOLA PLASTICA BRANCA 40X50 PACOTE,UN,1,35,False,pareamento,35.0,1.0,1.0,True,True,True,True,False,False,
+3,2026-01-11,Atacado Beta,REFRIGERANTE GUAR 2L PET C/24,CX,24,5,False,pareamento,5.0,1.0,1.0,True,True,True,True,False,False,24.0
+3,2026-01-11,Atacado Beta,AC CRISTAL 5KG C/12,CX,12,13,False,pareamento,13.0,1.0,1.0,True,True,True,True,False,False,12.0
+4,2026-01-12,Embalagens Epsilon,AGUA MIN C/ GAS 500ML PET,UN,1,8,False,ambigua,,1.0,1.0,False,True,False,False,False,True,
+4,2026-01-12,Embalagens Epsilon,PRESUNTO COZIDO FATIADO 200G 12X,CX,12,28,False,pareamento,28.0,1.0,1.0,True,True,True,True,False,False,12.0
+4,2026-01-12,Embalagens Epsilon,PRES COZIDO FATIADO 200G,PCT,1,28,False,pareamento,28.0,1.0,1.0,True,True,True,True,False,False,
+4,2026-01-12,Embalagens Epsilon,BISCOITO MAISENA 350G,PCT,1,32,False,pareamento,32.0,1.0,1.0,True,True,True,True,False,False,
+4,2026-01-12,Embalagens Epsilon,REFRI GUAR 350ML LATA CX24,FD,24,4,False,pareamento,4.0,1.0,1.0,True,True,True,True,False,False,24.0
+4,2026-01-12,Embalagens Epsilon,CREME LEITE SERRA AZUL 200G,UN,1,17,False,pareamento,17.0,1.0,1.0,True,True,True,True,False,False,
+4,2026-01-12,Embalagens Epsilon,BOLACHA AGUA SAL 400G,PCT,1,34,False,pareamento,34.0,1.0,1.0,True,True,True,True,False,False,
+4,2026-01-12,Embalagens Epsilon,REFRIGERANTE 350ML,PCT,1,4,False,ambigua,,0.583,0.583,False,True,False,False,False,True,
+4,2026-01-12,Embalagens Epsilon,LEITE INTEG UHT AZUL 1L CAIXA C/6,CX,6,23,False,pareamento,23.0,1.0,1.0,True,True,True,True,False,False,6.0
+4,2026-01-12,Embalagens Epsilon,OLEO SOJA 900ML PET,PCT,1,15,False,pareamento,15.0,1.0,1.0,True,True,True,True,False,False,
+4,2026-01-12,Embalagens Epsilon,CHOC PO 50% CACAU 200G,UN,1,18,False,pareamento,18.0,1.0,1.0,True,True,True,True,False,False,
+4,2026-01-12,Embalagens Epsilon,LEITE COND DOCE 395G C/24,CX,24,16,False,pareamento,16.0,1.0,1.0,True,True,True,True,False,False,24.0
+4,2026-01-12,Embalagens Epsilon,BISCOITO 350G CX24,CX,24,32,False,pareamento,32.0,0.75,0.75,True,True,True,True,False,False,24.0
+5,2026-01-13,Laticinios Delta,SACOLA BRANCA 40X50 PCT,FD,12,35,False,pareamento,35.0,0.85,0.85,True,True,True,True,False,False,
+5,2026-01-13,Laticinios Delta,LEITE DESN AZUL 1L CAIXA,UN,1,24,False,pareamento,24.0,1.0,1.0,True,True,True,True,False,False,
+5,2026-01-13,Laticinios Delta,AGUA MIN S/ 500ML PET,PCT,1,7,False,pareamento,7.0,1.0,1.0,True,True,True,True,False,False,
+5,2026-01-13,Laticinios Delta,OLEO SOJA 900ML PET C/24,CX,24,15,False,pareamento,15.0,1.0,1.0,True,True,True,True,False,False,24.0
+5,2026-01-13,Laticinios Delta,FERM BIOL SECO 125G,UN,1,19,False,pareamento,19.0,1.0,1.0,True,True,True,True,False,False,
+5,2026-01-13,Laticinios Delta,BISCOITO MAISENA 350G,UN,1,32,False,pareamento,32.0,1.0,1.0,True,True,True,True,False,False,
+6,2026-01-15,Laticinios Delta,AC REF DOCE VALE 1KG 24X,FD,24,12,False,pareamento,12.0,1.0,1.0,True,True,True,True,False,False,24.0
+6,2026-01-15,Laticinios Delta,BISC RECHEADO CHOC 120G,UN,1,31,False,pareamento,31.0,1.0,1.0,True,True,True,True,False,False,
+6,2026-01-15,Laticinios Delta,GRANOLA TRADICIONAL CAMPO BOM 800G,CX,12,1000,True,sem_sugestao,,0.0,0.0,,,False,False,False,True,
+6,2026-01-15,Laticinios Delta,QUEIJO MINAS FRESCAL 500G,PCT,1,27,False,memoria,27.0,1.0,1.0,True,True,True,True,False,False,
+6,2026-01-15,Laticinios Delta,FERM BIOLOGICO SECO 125G,UN,1,19,False,pareamento,19.0,1.0,1.0,True,True,True,True,False,False,
+6,2026-01-15,Laticinios Delta,FERM QUIMICO PO 100G,UN,1,20,False,pareamento,20.0,1.0,1.0,True,True,True,True,False,False,
+6,2026-01-15,Laticinios Delta,GUARDANAPO PAPEL 1000 FOLHAS PCT,PCT,1,37,False,pareamento,37.0,1.0,1.0,True,True,True,True,False,False,
+7,2026-01-18,Mercantil Zeta,REFRI GUAR 2L,UN,1,5,False,pareamento,5.0,0.917,0.917,True,True,True,True,False,False,
+7,2026-01-18,Mercantil Zeta,REFRI 200ML VD,PCT,1,1,False,pareamento,1.0,0.85,0.85,True,True,True,True,False,False,
+7,2026-01-18,Mercantil Zeta,QUEIJO MINAS FRESCAL 500G CX12,FD,12,27,False,pareamento,27.0,1.0,1.0,True,True,True,True,False,False,12.0
+7,2026-01-18,Mercantil Zeta,SACOLA BRANCA 40X50 C/6,CX,6,35,False,sem_sugestao,,0.5,0.5,True,True,False,False,False,False,6.0
+7,2026-01-18,Mercantil Zeta,GUARDANAPO 1000 C/24,CX,24,37,False,sem_sugestao,,0.25,0.25,True,True,False,False,False,False,24.0
+7,2026-01-18,Mercantil Zeta,GUARDANAPO PAPEL 1000 PCT 12X,FD,12,37,False,pareamento,37.0,0.85,0.85,True,True,True,True,False,False,12.0
+7,2026-01-18,Mercantil Zeta,SUCO AZUL 1L,UN,1,6,False,pareamento,6.0,0.65,0.65,True,True,True,True,False,False,
+7,2026-01-18,Mercantil Zeta,REFRI GUAR 350ML LATA 24X,FD,24,4,False,pareamento,4.0,1.0,1.0,True,True,True,True,False,False,24.0
+7,2026-01-18,Mercantil Zeta,CAFE TORRADO MOIDO CAMPO BOM 500G 12X,FD,12,9,False,pareamento,9.0,1.0,1.0,True,True,True,True,False,False,12.0
+7,2026-01-18,Mercantil Zeta,FERM BIOL 125G CX24,CX,24,19,False,pareamento,19.0,0.917,0.917,True,True,True,True,False,False,24.0
+8,2026-01-20,Embalagens Epsilon,BISCOITO RECHEADO CHOCOLATE 120G C/24,CX,24,31,False,pareamento,31.0,1.0,1.0,True,True,True,True,False,False,24.0
+8,2026-01-20,Embalagens Epsilon,MEL PURO 280G POTE,UN,1,1001,True,sem_sugestao,,0.0,0.0,,,False,False,True,True,
+8,2026-01-20,Embalagens Epsilon,AGUA C/ 500ML PET C/24,CX,24,8,False,pareamento,8.0,0.95,0.95,True,True,True,True,False,False,24.0
+8,2026-01-20,Embalagens Epsilon,BOLACHA AGUA SAL 400G,FD,24,34,False,memoria,34.0,1.0,1.0,True,True,True,True,False,False,
+8,2026-01-20,Embalagens Epsilon,LEITE CONDENSADO DOCE VALE 395G 24X,FD,24,16,False,pareamento,16.0,1.0,1.0,True,True,True,True,False,False,24.0
+8,2026-01-20,Embalagens Epsilon,FERMENTO QUIMICO EM PO 100G 24X,CX,24,20,False,pareamento,20.0,1.0,1.0,True,True,True,True,False,False,24.0
+8,2026-01-20,Embalagens Epsilon,BISCOITO RECHEADO CHOC 120G,PCT,1,31,False,pareamento,31.0,1.0,1.0,True,True,True,True,False,False,
+8,2026-01-20,Embalagens Epsilon,ACHOC EM PO DOCE VALE 400G CX24,FD,24,10,False,pareamento,10.0,1.0,1.0,True,True,True,True,False,False,24.0
+8,2026-01-20,Embalagens Epsilon,PRESUNTO FATIADO 200G,UN,1,28,False,pareamento,28.0,0.917,0.917,True,True,True,True,False,False,
+8,2026-01-20,Embalagens Epsilon,QUEIJO MUSS FAT 200G,UN,1,29,False,pareamento,29.0,1.0,1.0,True,True,True,True,False,False,
+8,2026-01-20,Embalagens Epsilon,LEITE UHT AZUL 1L CAIXA,UN,1,24,False,ambigua,,1.0,1.0,False,True,False,False,False,True,
+8,2026-01-20,Embalagens Epsilon,CREME LEITE SERRA AZUL 200G,FD,24,17,False,memoria,17.0,1.0,1.0,True,True,True,True,False,False,
+8,2026-01-20,Embalagens Epsilon,COPO DESCARTAVEL 200ML PACOTE CX6,CX,6,36,False,pareamento,36.0,1.0,1.0,True,True,True,True,False,False,6.0
+8,2026-01-20,Embalagens Epsilon,FAR TRG TIPO 1 BOM 1KG,UN,1,11,False,pareamento,11.0,1.0,1.0,True,True,True,True,False,False,
+9,2026-01-21,Embalagens Epsilon,REFR GUARANA 350ML,PCT,1,4,False,pareamento,4.0,0.917,0.917,True,True,True,True,False,False,
+9,2026-01-21,Embalagens Epsilon,PRESUNTO FAT 200G,PCT,1,28,False,pareamento,28.0,0.917,0.917,True,True,True,True,False,False,
+9,2026-01-21,Embalagens Epsilon,SACOLA PLASTICA BRANCA 40X50,PCT,1,35,False,pareamento,35.0,0.75,0.75,True,True,True,True,False,False,
+9,2026-01-21,Embalagens Epsilon,LEITE INTEGRAL UHT SERRA AZUL 1L CAIXA,UN,1,23,False,ambigua,,1.0,1.0,True,True,False,False,False,True,
+9,2026-01-21,Embalagens Epsilon,QUEIJO MUSS 200G,CX,24,29,False,pareamento,29.0,0.917,0.917,True,True,True,True,False,False,
+9,2026-01-21,Embalagens Epsilon,AGUA MIN S/ GAS 500ML PET,CX,24,7,False,ambigua,,1.0,1.0,True,True,False,False,False,True,
+9,2026-01-21,Embalagens Epsilon,IOGURTE NATURAL 170G COPO,PCT,1,25,False,pareamento,25.0,1.0,1.0,True,True,True,True,False,False,
+9,2026-01-21,Embalagens Epsilon,SACOLA PLASTICA BRANCA 40X50 PACOTE,PCT,1,35,False,pareamento,35.0,1.0,1.0,True,True,True,True,False,False,
+10,2026-01-23,Mercantil Zeta,PRES FAT 200G 6X,FD,6,28,False,pareamento,28.0,0.917,0.917,True,True,True,True,False,False,6.0
+10,2026-01-23,Mercantil Zeta,GRANOLA TRADICIONAL CAMPO BOM 800G,UN,1,1000,True,sem_sugestao,,0.0,0.0,,,False,False,False,True,
+10,2026-01-23,Mercantil Zeta,QUEIJO FAT 200G,UN,1,29,False,pareamento,29.0,0.917,0.917,True,True,True,True,False,False,
+10,2026-01-23,Mercantil Zeta,MEL PURO 280G POTE 24X,FD,24,1001,True,sem_sugestao,,0.0,0.0,,,False,False,False,True,24.0
+10,2026-01-23,Mercantil Zeta,CAFE TORRADO MOIDO BOM 500G CX12,CX,12,9,False,pareamento,9.0,0.917,0.917,True,True,True,True,False,False,12.0
+10,2026-01-23,Mercantil Zeta,ACHOC VALE 400G,UN,1,10,False,pareamento,10.0,0.75,0.75,True,True,True,True,False,False,
+10,2026-01-23,Mercantil Zeta,FERM BIOL 125G,UN,1,19,False,pareamento,19.0,0.917,0.917,True,True,True,True,False,False,
+10,2026-01-23,Mercantil Zeta,COPO DESCARTAVEL 200ML PCT,PCT,1,36,False,pareamento,36.0,1.0,1.0,True,True,True,True,False,False,
+10,2026-01-23,Mercantil Zeta,BISC MAISENA 350G,FD,12,32,False,pareamento,32.0,1.0,1.0,True,True,True,True,False,False,
+10,2026-01-23,Mercantil Zeta,AGUA C/ GAS 500ML CX12,FD,12,8,False,pareamento,8.0,0.85,0.85,True,True,True,True,False,False,12.0
+10,2026-01-23,Mercantil Zeta,REFR 350ML,PCT,1,4,False,ambigua,,0.583,0.583,False,True,False,False,False,True,
+10,2026-01-23,Mercantil Zeta,AGUA C/ GAS 500ML PET 24X,CX,24,8,False,pareamento,8.0,1.0,1.0,True,True,True,True,False,False,24.0
+10,2026-01-23,Mercantil Zeta,CAFE MOIDO CAMPO BOM 500G PCT,FD,12,9,False,pareamento,9.0,1.0,1.0,True,True,True,True,False,False,
+11,2026-01-24,Comercial Gama,BISC MAISENA 350G CX24,CX,24,32,False,pareamento,32.0,1.0,1.0,True,True,True,True,False,False,24.0
+11,2026-01-24,Comercial Gama,AGUA GAS 500ML PET,PCT,1,8,False,ambigua,,0.95,0.95,False,True,False,False,False,True,
+11,2026-01-24,Comercial Gama,QUEIJO MUSSARELA FAT 200G,UN,1,29,False,pareamento,29.0,1.0,1.0,True,True,True,True,False,False,
+11,2026-01-24,Comercial Gama,PRESUNTO COZIDO FATIADO 200G 24X,FD,24,28,False,pareamento,28.0,1.0,1.0,True,True,True,True,False,False,24.0
+11,2026-01-24,Comercial Gama,FORMA RETANGULAR 30CM 6X,CX,6,1003,True,sem_sugestao,,0.0,0.0,,,False,False,True,True,6.0
+11,2026-01-24,Comercial Gama,REQUEIJAO CREM 200G CX6,FD,6,26,False,pareamento,26.0,1.0,1.0,True,True,True,True,False,False,6.0
+11,2026-01-24,Comercial Gama,ACUCAR CRISTAL 5KG,UN,1,13,False,pareamento,13.0,1.0,1.0,True,True,True,True,False,False,
+12,2026-01-27,Distribuidora Alfa,LEITE DESN UHT SERRA AZUL 1L CAIXA,PCT,1,24,False,ambigua,,1.0,1.0,False,True,False,False,False,True,
+12,2026-01-27,Distribuidora Alfa,PRESUNTO FAT 200G,PCT,1,28,False,pareamento,28.0,0.917,0.917,True,True,True,True,False,False,
+12,2026-01-27,Distribuidora Alfa,REFRI COLA ZERO 200ML VD CX24,FD,24,1,False,pareamento,1.0,1.0,1.0,True,True,True,True,False,False,24.0
+12,2026-01-27,Distribuidora Alfa,CHOC EM PO 50% CACAU 200G,PCT,1,18,False,pareamento,18.0,1.0,1.0,True,True,True,True,False,False,
+12,2026-01-27,Distribuidora Alfa,REFR GUAR 350ML LT,FD,24,4,False,pareamento,4.0,1.0,1.0,True,True,True,True,False,False,
+12,2026-01-27,Distribuidora Alfa,IOGURTE NAT 170G COPO,CX,12,25,False,pareamento,25.0,1.0,1.0,True,True,True,True,False,False,
+12,2026-01-27,Distribuidora Alfa,FERM PO 100G 12X,FD,12,20,False,pareamento,20.0,0.917,0.917,True,True,True,True,False,False,12.0
+12,2026-01-27,Distribuidora Alfa,PRES COZIDO FATIADO 200G,UN,1,28,False,pareamento,28.0,1.0,1.0,True,True,True,True,False,False,
+12,2026-01-27,Distribuidora Alfa,SAL REF 1KG,PCT,1,14,False,pareamento,14.0,1.0,1.0,True,True,True,True,False,False,
+13,2026-01-28,Distribuidora Alfa,REFRIGERANTE GUAR 350ML LATA,CX,12,4,False,pareamento,4.0,1.0,1.0,True,True,True,True,False,False,
+13,2026-01-28,Distribuidora Alfa,CREME DE LEITE SERRA 200G,CX,6,17,False,pareamento,17.0,1.0,1.0,True,True,True,True,False,False,
+13,2026-01-28,Distribuidora Alfa,BISC RECH 120G C/24,CX,24,31,False,pareamento,31.0,0.917,0.917,True,True,True,True,False,False,24.0
+13,2026-01-28,Distribuidora Alfa,LUVA NITRILICA,UN,1,1004,True,sem_sugestao,,0.0,0.0,,,False,False,False,True,
+13,2026-01-28,Distribuidora Alfa,QUEIJO MINAS FRESCAL 500G 12X,FD,12,27,False,pareamento,27.0,1.0,1.0,True,True,True,True,False,False,12.0
+13,2026-01-28,Distribuidora Alfa,SACOLA PLASTICA BRANCA 40X50 PCT CX24,FD,24,35,False,pareamento,35.0,1.0,1.0,True,True,True,True,False,False,24.0
+13,2026-01-28,Distribuidora Alfa,IOGURTE NAT 170G COPO 6X,CX,6,25,False,pareamento,25.0,1.0,1.0,True,True,True,True,False,False,6.0
+13,2026-01-28,Distribuidora Alfa,CAFE TORRADO MOIDO CAMPO BOM 500G PCT CX6,CX,6,9,False,pareamento,9.0,1.0,1.0,True,True,True,True,False,False,6.0
+13,2026-01-28,Distribuidora Alfa,REQ CREM 200G 6X,CX,6,26,False,pareamento,26.0,1.0,1.0,True,True,True,True,False,False,6.0
+13,2026-01-28,Distribuidora Alfa,IOGURTE NAT 170G COPO,PCT,1,25,False,memoria,25.0,1.0,1.0,True,True,True,True,False,False,
+13,2026-01-28,Distribuidora Alfa,REFRI 350ML C/24,FD,24,2,False,ambigua,,0.583,0.583,True,True,False,False,False,True,24.0
+14,2026-01-30,Mercantil Zeta,REFR COLA 350ML LT,PCT,1,2,False,pareamento,2.0,1.0,1.0,True,True,True,True,False,False,
+14,2026-01-30,Mercantil Zeta,MANT C/ SAL 200G,UN,1,22,False,pareamento,22.0,1.0,1.0,True,True,True,True,False,False,
+14,2026-01-30,Mercantil Zeta,FERM 125G,PCT,1,19,False,pareamento,19.0,0.583,0.583,True,True,True,True,False,False,
+14,2026-01-30,Mercantil Zeta,GELEIA MORANGO VALE 320G C/6,FD,6,1002,True,sem_sugestao,,0.0,0.0,,,False,False,False,True,6.0
+14,2026-01-30,Mercantil Zeta,QUEIJO MINAS FRESCAL 500G CX24,CX,24,27,False,pareamento,27.0,1.0,1.0,True,True,True,True,False,False,24.0
+14,2026-01-30,Mercantil Zeta,SACOLA PLASTICA BRANCA 40X50 PCT 6X,FD,6,35,False,pareamento,35.0,1.0,1.0,True,True,True,True,False,False,6.0
+14,2026-01-30,Mercantil Zeta,COPO DESCARTAVEL 200ML PCT,PCT,1,36,False,memoria,36.0,1.0,1.0,True,True,True,True,False,False,
+14,2026-01-30,Mercantil Zeta,BISC POLVILHO 100G,PCT,1,33,False,pareamento,33.0,1.0,1.0,True,True,True,True,False,False,
+14,2026-01-30,Mercantil Zeta,FARINHA TIPO 1 CAMPO BOM 1KG CX6,CX,6,11,False,pareamento,11.0,1.0,1.0,True,True,True,True,False,False,6.0
+14,2026-01-30,Mercantil Zeta,CAFE TORRADO MOIDO CAMPO BOM 500G PCT 6X,FD,6,9,False,pareamento,9.0,1.0,1.0,True,True,True,True,False,False,6.0
+14,2026-01-30,Mercantil Zeta,OLEO DE SOJA 900ML PET,PCT,1,15,False,pareamento,15.0,1.0,1.0,True,True,True,True,False,False,
+14,2026-01-30,Mercantil Zeta,QUEIJO MUSS FAT 200G 6X,FD,6,29,False,pareamento,29.0,1.0,1.0,True,True,True,True,False,False,6.0
+15,2026-02-02,Atacado Beta,BISCOITO POLVILHO 100G C/24,CX,24,33,False,pareamento,33.0,1.0,1.0,True,True,True,True,False,False,24.0
+15,2026-02-02,Atacado Beta,SAL REF 1KG,FD,6,14,False,pareamento,14.0,1.0,1.0,True,True,True,True,False,False,
+15,2026-02-02,Atacado Beta,REFRIGERANTE GUAR 350ML LT,PCT,1,4,False,pareamento,4.0,1.0,1.0,True,True,True,True,False,False,
+15,2026-02-02,Atacado Beta,MARG CREMOSA C/ SAL 500G,PCT,1,21,False,pareamento,21.0,1.0,1.0,True,True,True,True,False,False,
+15,2026-02-02,Atacado Beta,MEL PURO 280G POTE,UN,1,1001,True,sem_sugestao,,0.0,0.0,,,False,False,False,True,
+15,2026-02-02,Atacado Beta,GRANOLA TRADICIONAL CAMPO BOM 800G,UN,1,1000,True,sem_sugestao,,0.0,0.0,,,False,False,False,True,
+15,2026-02-02,Atacado Beta,BOLACHA AGUA SAL 400G,UN,1,34,False,pareamento,34.0,1.0,1.0,True,True,True,True,False,False,
+15,2026-02-02,Atacado Beta,REFRIGERANTE 2L,PCT,1,5,False,ambigua,,0.583,0.583,False,True,False,False,False,True,
+15,2026-02-02,Atacado Beta,LEITE CONDENSADO DOCE VALE 395G,PCT,1,16,False,pareamento,16.0,1.0,1.0,True,True,True,True,False,False,
+15,2026-02-02,Atacado Beta,CAFE MOIDO CAMPO BOM 500G PCT C/12,FD,12,9,False,pareamento,9.0,1.0,1.0,True,True,True,True,False,False,12.0
+16,2026-02-03,Comercial Gama,ACHOCOLATADO PO DOCE VALE 400G,CX,12,10,False,pareamento,10.0,1.0,1.0,True,True,True,True,False,False,
+16,2026-02-03,Comercial Gama,MEL PURO 280G POTE,PCT,1,1001,True,sem_sugestao,,0.0,0.0,,,False,False,False,True,
+16,2026-02-03,Comercial Gama,BISCOITO MAISENA 350G,FD,12,32,False,pareamento,32.0,1.0,1.0,True,True,True,True,False,False,
+16,2026-02-03,Comercial Gama,COPO DESCARTAVEL 200ML PCT,UN,1,36,False,pareamento,36.0,1.0,1.0,True,True,True,True,False,False,
+16,2026-02-03,Comercial Gama,AGUA MINERAL C/ GAS 500ML PET,UN,1,8,False,ambigua,,1.0,1.0,False,True,False,False,False,True,
+16,2026-02-03,Comercial Gama,GELEIA MORANGO DOCE VALE 320G,UN,1,1002,True,sem_sugestao,,0.0,0.0,,,False,False,False,True,
+17,2026-02-04,Comercial Gama,CAFE TORRADO MOIDO CAMPO BOM 500G PACOTE 12X,CX,12,9,False,pareamento,9.0,1.0,1.0,True,True,True,True,False,False,12.0
+17,2026-02-04,Comercial Gama,CAFE TORRADO MOIDO CAMPO BOM 500G PACOTE,UN,1,9,False,pareamento,9.0,1.0,1.0,True,True,True,True,False,False,
+17,2026-02-04,Comercial Gama,CREME LEITE SERRA AZUL 200G C/6,CX,6,17,False,pareamento,17.0,1.0,1.0,True,True,True,True,False,False,6.0
+17,2026-02-04,Comercial Gama,CHOCOLATE PO 50% CACAU 200G 12X,FD,12,18,False,pareamento,18.0,1.0,1.0,True,True,True,True,False,False,12.0
+17,2026-02-04,Comercial Gama,OLEO SOJA 900ML PET,UN,1,15,False,pareamento,15.0,1.0,1.0,True,True,True,True,False,False,
+17,2026-02-04,Comercial Gama,AGUA MINERAL S/ GAS 500ML PET C/12,CX,12,7,False,ambigua,,1.0,1.0,True,True,False,False,False,True,12.0
+18,2026-02-06,Comercial Gama,LEITE INTEGRAL SERRA AZUL 1L CAIXA,PCT,1,23,False,pareamento,23.0,1.0,1.0,True,True,True,True,False,False,
+18,2026-02-06,Comercial Gama,ACUCAR CRISTAL 5KG,PCT,1,13,False,memoria,13.0,1.0,1.0,True,True,True,True,False,False,
+18,2026-02-06,Comercial Gama,SAL REFINADO 1KG,UN,1,14,False,pareamento,14.0,1.0,1.0,True,True,True,True,False,False,
+18,2026-02-06,Comercial Gama,SACOLA PLASTICA BRANCA 40X50 PACOTE 24X,CX,24,35,False,pareamento,35.0,1.0,1.0,True,True,True,True,False,False,24.0
+18,2026-02-06,Comercial Gama,PRESUNTO COZIDO FATIADO 200G C/6,CX,6,28,False,pareamento,28.0,1.0,1.0,True,True,True,True,False,False,6.0
+18,2026-02-06,Comercial Gama,BISCOITO CREAM CRACKER DOCE VALE 400G,UN,1,30,False,pareamento,30.0,1.0,1.0,True,True,True,True,False,False,
+18,2026-02-06,Comercial Gama,GUARDANAPO PAPEL 1000 FOLHAS PACOTE CX24,CX,24,37,False,pareamento,37.0,1.0,1.0,True,True,True,True,False,False,24.0
+18,2026-02-06,Comercial Gama,REFRIGERANTE GUAR 350ML,UN,1,4,False,pareamento,4.0,0.917,0.917,True,True,True,True,False,False,
+18,2026-02-06,Comercial Gama,FERM QUIMICO PO 100G,PCT,1,20,False,pareamento,20.0,1.0,1.0,True,True,True,True,False,False,
+18,2026-02-06,Comercial Gama,SAL REFINADO 1KG,CX,6,14,False,memoria,14.0,1.0,1.0,True,True,True,True,False,False,
+18,2026-02-06,Comercial Gama,MEL PURO 280G POTE,PCT,1,1001,True,memoria,1001.0,1.0,0.0,,,True,True,False,True,
+18,2026-02-06,Comercial Gama,CHOCOLATE EM PO 50% CACAU 200G 24X,FD,24,18,False,pareamento,18.0,1.0,1.0,True,True,True,True,False,False,24.0
+18,2026-02-06,Comercial Gama,SAL REFINADO 1KG CX24,CX,24,14,False,pareamento,14.0,1.0,1.0,True,True,True,True,False,False,24.0
+18,2026-02-06,Comercial Gama,REFRIGERANTE COLA 350ML LATA CX6,FD,6,2,False,pareamento,2.0,1.0,1.0,True,True,True,True,False,False,6.0
+19,2026-02-08,Comercial Gama,QUEIJO FRESCAL 500G C/12,FD,12,27,False,pareamento,27.0,0.917,0.917,True,True,True,True,False,False,12.0
+19,2026-02-08,Comercial Gama,IOGURTE NATURAL 170G COPO,UN,1,25,False,pareamento,25.0,1.0,1.0,True,True,True,True,False,False,
+19,2026-02-08,Comercial Gama,REQUEIJAO CREMOSO 200G,PCT,1,26,False,pareamento,26.0,1.0,1.0,True,True,True,True,False,False,
+19,2026-02-08,Comercial Gama,CHOC PO 50% CACAU 200G,CX,24,18,False,pareamento,18.0,1.0,1.0,True,True,True,True,False,False,
+19,2026-02-08,Comercial Gama,IOGURTE NATURAL 170G COPO,PCT,1,25,False,memoria,25.0,1.0,1.0,True,True,True,True,False,False,
+19,2026-02-08,Comercial Gama,SAL REFINADO 1KG,FD,12,14,False,memoria,14.0,1.0,1.0,True,True,True,True,False,False,
+19,2026-02-08,Comercial Gama,GUARDANAPO PAPEL 1000 FOLHAS PACOTE,PCT,1,37,False,pareamento,37.0,1.0,1.0,True,True,True,True,False,False,
+20,2026-02-09,Mercantil Zeta,REFRI COLA 2L,UN,1,3,False,pareamento,3.0,0.917,0.917,True,True,True,True,False,False,
+20,2026-02-09,Mercantil Zeta,MANT C/ SAL 200G 24X,FD,24,22,False,pareamento,22.0,1.0,1.0,True,True,True,True,False,False,24.0
+20,2026-02-09,Mercantil Zeta,BISC CREAM CRACKER 400G CX6,FD,6,30,False,pareamento,30.0,0.85,0.85,True,True,True,True,False,False,6.0
+20,2026-02-09,Mercantil Zeta,AGUA MIN S/ GAS 500ML CX12,CX,12,7,False,pareamento,7.0,1.0,1.0,True,True,True,True,False,False,12.0
+20,2026-02-09,Mercantil Zeta,LEITE DESN SERRA AZUL 1L CAIXA C/12,FD,12,24,False,pareamento,24.0,1.0,1.0,True,True,True,True,False,False,12.0
+20,2026-02-09,Mercantil Zeta,AGUA 500ML PET,UN,1,7,False,ambigua,,0.75,0.75,True,True,False,False,False,True,
+20,2026-02-09,Mercantil Zeta,CREME LEITE SERRA AZUL 200G,PCT,1,17,False,pareamento,17.0,1.0,1.0,True,True,True,True,False,False,
+20,2026-02-09,Mercantil Zeta,IOGURTE NAT 170G COPO,UN,1,25,False,pareamento,25.0,1.0,1.0,True,True,True,True,False,False,
+21,2026-02-12,Atacado Beta,MANT C/ SAL 200G,PCT,1,22,False,pareamento,22.0,1.0,1.0,True,True,True,True,False,False,
+21,2026-02-12,Atacado Beta,SAL REF 1KG,UN,1,14,False,memoria,14.0,1.0,1.0,True,True,True,True,False,False,
+21,2026-02-12,Atacado Beta,REFRIGERANTE COLA 2L PET,UN,1,3,False,pareamento,3.0,1.0,1.0,True,True,True,True,False,False,
+21,2026-02-12,Atacado Beta,BISCOITO RECH CHOC 120G CX24,CX,24,31,False,pareamento,31.0,1.0,1.0,True,True,True,True,False,False,24.0
+21,2026-02-12,Atacado Beta,AGUA MINERAL C/ GAS 500ML PET 24X,FD,24,8,False,ambigua,,1.0,1.0,False,True,False,False,False,True,24.0
+21,2026-02-12,Atacado Beta,BISCOITO MAISENA 350G C/24,FD,24,32,False,pareamento,32.0,1.0,1.0,True,True,True,True,False,False,24.0
+21,2026-02-12,Atacado Beta,SAL REF 1KG 24X,FD,24,14,False,pareamento,14.0,1.0,1.0,True,True,True,True,False,False,24.0
+21,2026-02-12,Atacado Beta,BISC POLVILHO 100G,FD,6,33,False,pareamento,33.0,1.0,1.0,True,True,True,True,False,False,
+22,2026-02-13,Mercantil Zeta,REFRI GUAR 350ML LT,UN,1,4,False,pareamento,4.0,1.0,1.0,True,True,True,True,False,False,
+22,2026-02-13,Mercantil Zeta,BISC CREAM CRACKER DOCE VALE 400G,PCT,1,30,False,pareamento,30.0,1.0,1.0,True,True,True,True,False,False,
+22,2026-02-13,Mercantil Zeta,GRANOLA BOM 800G,PCT,1,1000,True,sem_sugestao,,0.0,0.0,,,False,False,False,True,
+22,2026-02-13,Mercantil Zeta,REFR COLA 350ML LT,CX,12,2,False,memoria,2.0,1.0,1.0,True,True,True,True,False,False,
+22,2026-02-13,Mercantil Zeta,CHOC 50% CACAU 200G CX6,FD,6,18,False,pareamento,18.0,0.917,0.917,True,True,True,True,False,False,6.0
+22,2026-02-13,Mercantil Zeta,GELEIA MORANGO 320G,FD,24,1002,True,sem_sugestao,,0.0,0.0,,,False,False,False,True,
+22,2026-02-13,Mercantil Zeta,BISC RECH 120G 12X,CX,12,31,False,pareamento,31.0,0.917,0.917,True,True,True,True,False,False,12.0
+22,2026-02-13,Mercantil Zeta,REFR COLA 200ML VD 24X,CX,24,1,False,pareamento,1.0,1.0,1.0,True,True,True,True,False,False,24.0
+22,2026-02-13,Mercantil Zeta,AC REFINADO DOCE VALE 1KG,CX,12,12,False,pareamento,12.0,1.0,1.0,True,True,True,True,False,False,
+22,2026-02-13,Mercantil Zeta,REFRI COLA ZERO 200ML CX6,CX,6,1,False,pareamento,1.0,1.0,1.0,True,True,True,True,False,False,6.0
+22,2026-02-13,Mercantil Zeta,AC VALE 1KG C/24,CX,24,12,False,pareamento,12.0,0.75,0.75,True,True,True,True,False,False,24.0
+23,2026-02-15,Mercantil Zeta,BISC MAISENA 350G,UN,1,32,False,memoria,32.0,1.0,1.0,True,True,True,True,False,False,
+23,2026-02-15,Mercantil Zeta,REFRIGERANTE 2L PET C/24,FD,24,5,False,ambigua,,1.0,1.0,False,True,False,False,False,True,24.0
+23,2026-02-15,Mercantil Zeta,GELEIA MORANGO VALE 320G,PCT,1,1002,True,sem_sugestao,,0.0,0.0,,,False,False,False,True,
+23,2026-02-15,Mercantil Zeta,SUCO LAR SERRA AZUL 1L CAIXA,PCT,1,6,False,pareamento,6.0,1.0,1.0,True,True,True,True,False,False,
+23,2026-02-15,Mercantil Zeta,BISC RECH CHOC 120G C/6,FD,6,31,False,pareamento,31.0,1.0,1.0,True,True,True,True,False,False,6.0
+23,2026-02-15,Mercantil Zeta,REFR COLA 350ML LT,FD,12,2,False,memoria,2.0,1.0,1.0,True,True,True,True,False,False,
+23,2026-02-15,Mercantil Zeta,OLEO SOJA 900ML PET CX24,CX,24,15,False,pareamento,15.0,1.0,1.0,True,True,True,True,False,False,24.0
+23,2026-02-15,Mercantil Zeta,SAL REF 1KG,UN,1,14,False,pareamento,14.0,1.0,1.0,True,True,True,True,False,False,
+23,2026-02-15,Mercantil Zeta,REFRI ZERO 200ML,UN,1,1,False,pareamento,1.0,0.75,0.75,True,True,True,True,False,False,
+23,2026-02-15,Mercantil Zeta,BOLACHA AGUA SAL 400G C/12,CX,12,34,False,pareamento,34.0,1.0,1.0,True,True,True,True,False,False,12.0
+23,2026-02-15,Mercantil Zeta,MEL PURO 280G POTE CX12,CX,12,1001,True,sem_sugestao,,0.0,0.0,,,False,False,False,True,12.0
+23,2026-02-15,Mercantil Zeta,BISC CHOC 120G,PCT,1,31,False,pareamento,31.0,0.917,0.917,True,True,True,True,False,False,
+24,2026-02-16,Distribuidora Alfa,CHOC PO 50% 200G C/6,CX,6,18,False,pareamento,18.0,0.917,0.917,True,True,True,True,False,False,6.0
+24,2026-02-16,Distribuidora Alfa,BISC CRACKER DOCE VALE 400G C/12,FD,12,30,False,pareamento,30.0,1.0,1.0,True,True,True,True,False,False,12.0
+24,2026-02-16,Distribuidora Alfa,BISC RECHEADO CHOC 120G 24X,CX,24,31,False,pareamento,31.0,1.0,1.0,True,True,True,True,False,False,24.0
+24,2026-02-16,Distribuidora Alfa,FERMENTO BIOL 125G CX24,CX,24,19,False,pareamento,19.0,0.917,0.917,True,True,True,True,False,False,24.0
+24,2026-02-16,Distribuidora Alfa,FERM PO 100G,PCT,1,20,False,pareamento,20.0,0.917,0.917,True,True,True,True,False,False,
+24,2026-02-16,Distribuidora Alfa,REFRI GUAR 350ML LT C/6,FD,6,4,False,pareamento,4.0,1.0,1.0,True,True,True,True,False,False,6.0
+24,2026-02-16,Distribuidora Alfa,QUEIJO MINAS FRESCAL 500G,PCT,1,27,False,pareamento,27.0,1.0,1.0,True,True,True,True,False,False,
+24,2026-02-16,Distribuidora Alfa,LEITE DESN UHT AZUL 1L CAIXA CX24,FD,24,24,False,pareamento,24.0,1.0,1.0,True,True,True,True,False,False,24.0
+24,2026-02-16,Distribuidora Alfa,BOLACHA AGUA SAL 400G,PCT,1,34,False,pareamento,34.0,1.0,1.0,True,True,True,True,False,False,
+24,2026-02-16,Distribuidora Alfa,FERM BIOLOGICO SECO 125G,PCT,1,19,False,pareamento,19.0,1.0,1.0,True,True,True,True,False,False,
+24,2026-02-16,Distribuidora Alfa,AGUA MIN C/ GAS 500ML PET,UN,1,8,False,ambigua,,1.0,1.0,False,True,False,False,False,True,
+25,2026-02-17,Mercantil Zeta,REFRI 2L PET 24X,FD,24,3,False,ambigua,,1.0,1.0,True,True,False,False,False,True,24.0
+25,2026-02-17,Mercantil Zeta,MARGARINA C/ SAL 500G POTE,UN,1,21,False,pareamento,21.0,1.0,1.0,True,True,True,True,False,False,
+25,2026-02-17,Mercantil Zeta,LUVA DESCARTAVEL NITRILICA,CX,24,1004,True,sem_sugestao,,0.2,0.2,,,False,False,False,False,
+25,2026-02-17,Mercantil Zeta,FERM BIOL SECO 125G,UN,1,19,False,pareamento,19.0,1.0,1.0,True,True,True,True,False,False,
+25,2026-02-17,Mercantil Zeta,MARG CREMOSA C/ 500G POTE C/6,CX,6,21,False,pareamento,21.0,1.0,1.0,True,True,True,True,False,False,6.0
+25,2026-02-17,Mercantil Zeta,MARG C/ 500G POTE C/6,FD,6,21,False,pareamento,21.0,0.95,0.95,True,True,True,True,False,False,6.0
+25,2026-02-17,Mercantil Zeta,BISC MAISENA 350G C/24,CX,24,32,False,pareamento,32.0,1.0,1.0,True,True,True,True,False,False,24.0
+25,2026-02-17,Mercantil Zeta,AC REF DOCE VALE 1KG,CX,6,12,False,pareamento,12.0,1.0,1.0,True,True,True,True,False,False,
+25,2026-02-17,Mercantil Zeta,AC 5KG CX6,FD,6,13,False,pareamento,13.0,0.75,0.75,True,True,True,True,False,False,6.0
+25,2026-02-17,Mercantil Zeta,SACOLA BRANCA 40X50 PCT 12X,CX,12,35,False,pareamento,35.0,0.85,0.85,True,True,True,True,False,False,12.0
+26,2026-02-20,Distribuidora Alfa,OLEO 900ML PET,PCT,1,15,False,pareamento,15.0,1.0,1.0,True,True,True,True,False,False,
+26,2026-02-20,Distribuidora Alfa,BOLACHA AGUA SAL 400G,PCT,1,34,False,memoria,34.0,1.0,1.0,True,True,True,True,False,False,
+26,2026-02-20,Distribuidora Alfa,SAL REF 1KG C/12,CX,12,14,False,pareamento,14.0,1.0,1.0,True,True,True,True,False,False,12.0
+26,2026-02-20,Distribuidora Alfa,BISC MAISENA 350G,PCT,1,32,False,pareamento,32.0,1.0,1.0,True,True,True,True,False,False,
+26,2026-02-20,Distribuidora Alfa,REFRI 200ML,UN,1,1,False,sem_sugestao,,0.5,0.5,True,True,False,False,False,False,
+26,2026-02-20,Distribuidora Alfa,BISC CREAM CRACKER DOCE VALE 400G 12X,CX,12,30,False,pareamento,30.0,1.0,1.0,True,True,True,True,False,False,12.0
+27,2026-02-22,Comercial Gama,LUVA DESCARTAVEL NITRILICA CAIXA CX12,CX,12,1004,True,sem_sugestao,,0.225,0.225,,,False,False,False,False,12.0
+27,2026-02-22,Comercial Gama,QUEIJO MINAS FRESCAL 500G,PCT,1,27,False,pareamento,27.0,1.0,1.0,True,True,True,True,False,False,
+27,2026-02-22,Comercial Gama,CHOCOLATE PO 50% CACAU 200G,PCT,1,18,False,pareamento,18.0,1.0,1.0,True,True,True,True,False,False,
+27,2026-02-22,Comercial Gama,PRESUNTO COZIDO FATIADO 200G,UN,1,28,False,pareamento,28.0,1.0,1.0,True,True,True,True,False,False,
+27,2026-02-22,Comercial Gama,AGUA MINERAL S/ GAS 500ML PET 12X,CX,12,7,False,ambigua,,1.0,1.0,True,True,False,False,False,True,12.0
+27,2026-02-22,Comercial Gama,MEL PURO 280G POTE,CX,24,1001,True,memoria,1001.0,1.0,0.0,,,True,True,False,True,
+27,2026-02-22,Comercial Gama,REFRIGERANTE COLA 350ML LT C/6,CX,6,2,False,pareamento,2.0,1.0,1.0,True,True,True,True,False,False,6.0
+27,2026-02-22,Comercial Gama,OLEO SOJA 900ML PET C/6,CX,6,15,False,pareamento,15.0,1.0,1.0,True,True,True,True,False,False,6.0
+27,2026-02-22,Comercial Gama,CHOC PO 50% CACAU 200G,PCT,1,18,False,memoria,18.0,1.0,1.0,True,True,True,True,False,False,
+27,2026-02-22,Comercial Gama,PRESUNTO COZIDO FAT 200G,UN,1,28,False,pareamento,28.0,1.0,1.0,True,True,True,True,False,False,
+27,2026-02-22,Comercial Gama,COPO DESCARTAVEL 200ML PCT,FD,12,36,False,memoria,36.0,1.0,1.0,True,True,True,True,False,False,
+27,2026-02-22,Comercial Gama,BISCOITO CRACKER DOCE VALE 400G CX6,FD,6,30,False,pareamento,30.0,1.0,1.0,True,True,True,True,False,False,6.0
+27,2026-02-22,Comercial Gama,FERM BIOL SECO 125G,PCT,1,19,False,pareamento,19.0,1.0,1.0,True,True,True,True,False,False,
+28,2026-02-23,Laticinios Delta,AGUA MIN S/ GAS 500ML,PCT,1,7,False,pareamento,7.0,1.0,1.0,True,True,True,True,False,False,
+28,2026-02-23,Laticinios Delta,SACOLA BRANCA 40X50 PCT,CX,6,35,False,memoria,35.0,1.0,0.85,True,True,True,True,False,False,
+28,2026-02-23,Laticinios Delta,LEITE INTEG UHT SERRA AZUL 1L CAIXA,PCT,1,23,False,ambigua,,1.0,1.0,True,True,False,False,False,True,
+28,2026-02-23,Laticinios Delta,ACUCAR REF DOCE 1KG C/12,FD,12,12,False,pareamento,12.0,1.0,1.0,True,True,True,True,False,False,12.0
+28,2026-02-23,Laticinios Delta,QUEIJO FAT 200G,CX,12,29,False,pareamento,29.0,0.917,0.917,True,True,True,True,False,False,
+28,2026-02-23,Laticinios Delta,CREME LEITE SERRA AZUL 200G,UN,1,17,False,pareamento,17.0,1.0,1.0,True,True,True,True,False,False,
+28,2026-02-23,Laticinios Delta,GRANOLA TRADICIONAL CAMPO BOM 800G C/6,FD,6,1000,True,sem_sugestao,,0.0,0.0,,,False,False,False,True,6.0
+29,2026-02-26,Distribuidora Alfa,REQ CREM 200G,UN,1,26,False,pareamento,26.0,1.0,1.0,True,True,True,True,False,False,
+29,2026-02-26,Distribuidora Alfa,REFRI COLA 2L PET CX12,FD,12,3,False,pareamento,3.0,1.0,1.0,True,True,True,True,False,False,12.0
+29,2026-02-26,Distribuidora Alfa,REFR COLA 350ML,PCT,1,2,False,pareamento,2.0,0.917,0.917,True,True,True,True,False,False,
+29,2026-02-26,Distribuidora Alfa,LEITE CONDENSADO DOCE VALE 395G,PCT,1,16,False,pareamento,16.0,1.0,1.0,True,True,True,True,False,False,
+29,2026-02-26,Distribuidora Alfa,AGUA MIN S/ 500ML PET,UN,1,7,False,pareamento,7.0,1.0,1.0,True,True,True,True,False,False,
+29,2026-02-26,Distribuidora Alfa,IOGURTE NAT 170G COPO,PCT,1,25,False,memoria,25.0,1.0,1.0,True,True,True,True,False,False,
+29,2026-02-26,Distribuidora Alfa,REFR GUAR 2L,UN,1,5,False,pareamento,5.0,0.917,0.917,True,True,True,True,False,False,
+29,2026-02-26,Distribuidora Alfa,LEITE COND VALE 395G CX24,CX,24,16,False,pareamento,16.0,1.0,1.0,True,True,True,True,False,False,24.0
+29,2026-02-26,Distribuidora Alfa,BISC 350G,UN,1,32,False,pareamento,32.0,0.75,0.75,True,True,True,True,False,False,
+29,2026-02-26,Distribuidora Alfa,BISC RECHEADO CHOC 120G,PCT,1,31,False,pareamento,31.0,1.0,1.0,True,True,True,True,False,False,
+29,2026-02-26,Distribuidora Alfa,GRANOLA TRADICIONAL CAMPO 800G 12X,CX,12,1000,True,sem_sugestao,,0.0,0.0,,,False,False,False,True,12.0
+29,2026-02-26,Distribuidora Alfa,IOGURTE NAT 170G COPO CX24,FD,24,25,False,pareamento,25.0,1.0,1.0,True,True,True,True,False,False,24.0
+29,2026-02-26,Distribuidora Alfa,CHOC PO 50% CACAU 200G,PCT,1,18,False,pareamento,18.0,1.0,1.0,True,True,True,True,False,False,
+30,2026-02-28,Embalagens Epsilon,COPO DESCARTAVEL 200ML,UN,1,36,False,pareamento,36.0,1.0,1.0,True,True,True,True,False,False,
+30,2026-02-28,Embalagens Epsilon,MARG CREMOSA C/ SAL 500G POTE,UN,1,21,False,pareamento,21.0,1.0,1.0,True,True,True,True,False,False,
+30,2026-02-28,Embalagens Epsilon,AC REF DOCE VALE 1KG,UN,1,12,False,pareamento,12.0,1.0,1.0,True,True,True,True,False,False,
+30,2026-02-28,Embalagens Epsilon,GUARDANAPO PAPEL 1000 FOLHAS PCT CX12,CX,12,37,False,pareamento,37.0,1.0,1.0,True,True,True,True,False,False,12.0
+30,2026-02-28,Embalagens Epsilon,BISCOITO MAISENA 350G,FD,12,32,False,memoria,32.0,1.0,1.0,True,True,True,True,False,False,
+30,2026-02-28,Embalagens Epsilon,COPO DESCARTAVEL 200ML PCT,PCT,1,36,False,pareamento,36.0,1.0,1.0,True,True,True,True,False,False,
+30,2026-02-28,Embalagens Epsilon,REFRI GUARANA 2L PET 24X,CX,24,5,False,pareamento,5.0,1.0,1.0,True,True,True,True,False,False,24.0
+30,2026-02-28,Embalagens Epsilon,MEL PURO 280G POTE 24X,FD,24,1001,True,sem_sugestao,,0.0,0.0,,,False,False,False,True,24.0
+30,2026-02-28,Embalagens Epsilon,FERMENTO QUIM PO 100G CX24,CX,24,20,False,pareamento,20.0,1.0,1.0,True,True,True,True,False,False,24.0
+31,2026-03-01,Mercantil Zeta,FERM 100G 12X,FD,12,20,False,pareamento,20.0,0.583,0.583,True,True,True,True,False,False,12.0
+31,2026-03-01,Mercantil Zeta,ACHOC PO DOCE VALE 400G,UN,1,10,False,pareamento,10.0,1.0,1.0,True,True,True,True,False,False,
+31,2026-03-01,Mercantil Zeta,IOGURTE NAT 170G COPO CX24,CX,24,25,False,pareamento,25.0,1.0,1.0,True,True,True,True,False,False,24.0
+31,2026-03-01,Mercantil Zeta,COPO DESCARTAVEL 200ML PCT,UN,1,36,False,memoria,36.0,1.0,1.0,True,True,True,True,False,False,
+31,2026-03-01,Mercantil Zeta,SACOLA PLASTICA BRANCA 40X50 PACOTE,PCT,1,35,False,pareamento,35.0,1.0,1.0,True,True,True,True,False,False,
+31,2026-03-01,Mercantil Zeta,MANT C/ SAL 200G,PCT,1,22,False,memoria,22.0,1.0,1.0,True,True,True,True,False,False,
+31,2026-03-01,Mercantil Zeta,CREME DE LEITE SERRA AZUL 200G,FD,24,17,False,pareamento,17.0,1.0,1.0,True,True,True,True,False,False,
+31,2026-03-01,Mercantil Zeta,REFR COLA 350ML LT CX6,FD,6,2,False,pareamento,2.0,1.0,1.0,True,True,True,True,False,False,6.0
+31,2026-03-01,Mercantil Zeta,FERM BIOLOGICO SECO 125G,PCT,1,19,False,pareamento,19.0,1.0,1.0,True,True,True,True,False,False,
+32,2026-03-03,Comercial Gama,REQUEIJAO CREMOSO 200G,CX,24,26,False,memoria,26.0,1.0,1.0,True,True,True,True,False,False,
+32,2026-03-03,Comercial Gama,FERMENTO QUIMICO PO 100G,PCT,1,20,False,pareamento,20.0,1.0,1.0,True,True,True,True,False,False,
+32,2026-03-03,Comercial Gama,BISCOITO CREAM CRACKER DOCE VALE 400G,UN,1,30,False,memoria,30.0,1.0,1.0,True,True,True,True,False,False,
+32,2026-03-03,Comercial Gama,OLEO SOJA 900ML PET C/6,CX,6,15,False,memoria,15.0,1.0,1.0,True,True,True,True,False,False,6.0
+32,2026-03-03,Comercial Gama,BISCOITO MAISENA 350G,PCT,1,32,False,memoria,32.0,1.0,1.0,True,True,True,True,False,False,
+32,2026-03-03,Comercial Gama,REFR GUARANA 2L PET,PCT,1,5,False,pareamento,5.0,1.0,1.0,True,True,True,True,False,False,
+33,2026-03-04,Embalagens Epsilon,LUVA DESCARTAVEL NITRILICA CAIXA,PCT,1,1004,True,sem_sugestao,,0.225,0.225,,,False,False,False,False,
+33,2026-03-04,Embalagens Epsilon,FERM QUIMICO EM 100G 6X,CX,6,20,False,pareamento,20.0,0.917,0.917,True,True,True,True,False,False,6.0
+33,2026-03-04,Embalagens Epsilon,BOLACHA AGUA SAL 400G 24X,FD,24,34,False,pareamento,34.0,1.0,1.0,True,True,True,True,False,False,24.0
+33,2026-03-04,Embalagens Epsilon,FERM QUIM EM PO 100G 12X,CX,12,20,False,pareamento,20.0,1.0,1.0,True,True,True,True,False,False,12.0
+33,2026-03-04,Embalagens Epsilon,REFRIGERANTE COLA 2L PET,PCT,1,3,False,pareamento,3.0,1.0,1.0,True,True,True,True,False,False,
+33,2026-03-04,Embalagens Epsilon,ACHOCOLATADO EM PO DOCE VALE 400G,UN,1,10,False,pareamento,10.0,1.0,1.0,True,True,True,True,False,False,
+33,2026-03-04,Embalagens Epsilon,CREME LEITE SERRA AZUL 200G,PCT,1,17,False,memoria,17.0,1.0,1.0,True,True,True,True,False,False,
+33,2026-03-04,Embalagens Epsilon,SUCO LAR SERRA AZUL 1L CAIXA CX6,FD,6,6,False,pareamento,6.0,1.0,1.0,True,True,True,True,False,False,6.0
+33,2026-03-04,Embalagens Epsilon,QUEIJO MINAS FRESCAL 500G C/24,FD,24,27,False,pareamento,27.0,1.0,1.0,True,True,True,True,False,False,24.0
+34,2026-03-06,Mercantil Zeta,QUEIJO FAT 200G C/6,FD,6,29,False,pareamento,29.0,0.917,0.917,True,True,True,True,False,False,6.0
+34,2026-03-06,Mercantil Zeta,MANT C/ SAL 200G,CX,24,22,False,memoria,22.0,1.0,1.0,True,True,True,True,False,False,
+34,2026-03-06,Mercantil Zeta,CHOC PO 50% CACAU 200G,UN,1,18,False,pareamento,18.0,1.0,1.0,True,True,True,True,False,False,
+34,2026-03-06,Mercantil Zeta,FERM BIOL SECO 125G,UN,1,19,False,memoria,19.0,1.0,1.0,True,True,True,True,False,False,
+34,2026-03-06,Mercantil Zeta,FARINHA TRG 1 CAMPO BOM 1KG 12X,CX,12,11,False,pareamento,11.0,1.0,1.0,True,True,True,True,False,False,12.0
+34,2026-03-06,Mercantil Zeta,PRES 200G,PCT,1,28,False,pareamento,28.0,0.583,0.583,True,True,True,True,False,False,
+34,2026-03-06,Mercantil Zeta,GELEIA MORANGO DOCE VALE 320G,PCT,1,1002,True,sem_sugestao,,0.0,0.0,,,False,False,False,True,
+34,2026-03-06,Mercantil Zeta,FERM BIOL 125G,UN,1,19,False,memoria,19.0,1.0,0.917,True,True,True,True,False,False,
+34,2026-03-06,Mercantil Zeta,LEITE COND DOCE 395G,FD,6,16,False,pareamento,16.0,1.0,1.0,True,True,True,True,False,False,
+34,2026-03-06,Mercantil Zeta,REQ 200G,FD,12,26,False,pareamento,26.0,0.75,0.75,True,True,True,True,False,False,
+34,2026-03-06,Mercantil Zeta,AGUA MIN S/ GAS 500ML PET CX24,FD,24,7,False,ambigua,,1.0,1.0,True,True,False,False,False,True,24.0
+35,2026-03-07,Embalagens Epsilon,SACOLA PLASTICA BRANCA 40X50 PACOTE 24X,FD,24,35,False,pareamento,35.0,1.0,1.0,True,True,True,True,False,False,24.0
+35,2026-03-07,Embalagens Epsilon,BISC RECHEADO CHOCOLATE 120G,UN,1,31,False,pareamento,31.0,1.0,1.0,True,True,True,True,False,False,
+35,2026-03-07,Embalagens Epsilon,MARG CREMOSA C/ SAL 500G POTE,UN,1,21,False,memoria,21.0,1.0,1.0,True,True,True,True,False,False,
+35,2026-03-07,Embalagens Epsilon,FERM QUIMICO PO 100G 24X,FD,24,20,False,pareamento,20.0,1.0,1.0,True,True,True,True,False,False,24.0
+35,2026-03-07,Embalagens Epsilon,LEITE DOCE VALE 395G C/12,CX,12,16,False,pareamento,16.0,1.0,1.0,True,True,True,True,False,False,12.0
+35,2026-03-07,Embalagens Epsilon,PRESUNTO COZIDO FATIADO 200G 24X,FD,24,28,False,pareamento,28.0,1.0,1.0,True,True,True,True,False,False,24.0
+35,2026-03-07,Embalagens Epsilon,BISC CREAM DOCE VALE 400G C/24,FD,24,30,False,pareamento,30.0,1.0,1.0,True,True,True,True,False,False,24.0
+36,2026-03-08,Laticinios Delta,IOGURTE NATURAL 170G COPO,PCT,1,25,False,pareamento,25.0,1.0,1.0,True,True,True,True,False,False,
+36,2026-03-08,Laticinios Delta,GRANOLA TRADICIONAL CAMPO BOM 800G CX12,CX,12,1000,True,sem_sugestao,,0.0,0.0,,,False,False,False,True,12.0
+36,2026-03-08,Laticinios Delta,BOLACHA AGUA SAL 400G C/12,FD,12,34,False,pareamento,34.0,1.0,1.0,True,True,True,True,False,False,12.0
+36,2026-03-08,Laticinios Delta,CAFE TORRADO CAMPO BOM 500G PACOTE CX6,FD,6,9,False,pareamento,9.0,1.0,1.0,True,True,True,True,False,False,6.0
+36,2026-03-08,Laticinios Delta,PRESUNTO COZIDO FAT 200G,CX,12,28,False,pareamento,28.0,1.0,1.0,True,True,True,True,False,False,
+36,2026-03-08,Laticinios Delta,SAL REF 1KG,UN,1,14,False,pareamento,14.0,1.0,1.0,True,True,True,True,False,False,
+36,2026-03-08,Laticinios Delta,OLEO SOJA 900ML PET,UN,1,15,False,pareamento,15.0,1.0,1.0,True,True,True,True,False,False,
+36,2026-03-08,Laticinios Delta,CHOC EM PO 50% CACAU 200G CX24,FD,24,18,False,pareamento,18.0,1.0,1.0,True,True,True,True,False,False,24.0
+36,2026-03-08,Laticinios Delta,IOGURTE NAT 170G COPO,CX,6,25,False,pareamento,25.0,1.0,1.0,True,True,True,True,False,False,
+36,2026-03-08,Laticinios Delta,QUEIJO MUSSARELA FATIADO 200G C/24,FD,24,29,False,pareamento,29.0,1.0,1.0,True,True,True,True,False,False,24.0
+36,2026-03-08,Laticinios Delta,BISC 350G,UN,1,32,False,pareamento,32.0,0.75,0.75,True,True,True,True,False,False,
+36,2026-03-08,Laticinios Delta,SAL REF 1KG,UN,1,14,False,memoria,14.0,1.0,1.0,True,True,True,True,False,False,
+37,2026-03-10,Atacado Beta,MARG CREMOSA C/ SAL 500G POTE C/12,CX,12,21,False,pareamento,21.0,1.0,1.0,True,True,True,True,False,False,12.0
+37,2026-03-10,Atacado Beta,REFR GUARANA 2L CX12,FD,12,5,False,pareamento,5.0,0.917,0.917,True,True,True,True,False,False,12.0
+37,2026-03-10,Atacado Beta,PRES COZIDO FAT 200G 6X,FD,6,28,False,pareamento,28.0,1.0,1.0,True,True,True,True,False,False,6.0
+37,2026-03-10,Atacado Beta,SAL REF 1KG,PCT,1,14,False,memoria,14.0,1.0,1.0,True,True,True,True,False,False,
+37,2026-03-10,Atacado Beta,IOGURTE NAT 170G COPO,PCT,1,25,False,pareamento,25.0,1.0,1.0,True,True,True,True,False,False,
+37,2026-03-10,Atacado Beta,REQ CREM 200G,CX,12,26,False,pareamento,26.0,1.0,1.0,True,True,True,True,False,False,
+38,2026-03-12,Embalagens Epsilon,GUARDANAPO PAPEL 1000 FOLHAS PACOTE CX24,FD,24,37,False,pareamento,37.0,1.0,1.0,True,True,True,True,False,False,24.0
+38,2026-03-12,Embalagens Epsilon,REFRIGERANTE COLA ZERO 200ML,UN,1,1,False,pareamento,1.0,1.0,1.0,True,True,True,True,False,False,
+38,2026-03-12,Embalagens Epsilon,PRESUNTO COZIDO FATIADO 200G,UN,1,28,False,pareamento,28.0,1.0,1.0,True,True,True,True,False,False,
+38,2026-03-12,Embalagens Epsilon,COPO DESCARTAVEL 200ML PACOTE,PCT,1,36,False,pareamento,36.0,1.0,1.0,True,True,True,True,False,False,
+38,2026-03-12,Embalagens Epsilon,MANTEIGA C/ SAL 200G,UN,1,22,False,pareamento,22.0,1.0,1.0,True,True,True,True,False,False,
+38,2026-03-12,Embalagens Epsilon,SUCO LAR AZUL 1L CAIXA CX24,CX,24,6,False,pareamento,6.0,1.0,1.0,True,True,True,True,False,False,24.0
+38,2026-03-12,Embalagens Epsilon,GUARDANAPO PAPEL 1000 FOLHAS PCT,PCT,1,37,False,pareamento,37.0,1.0,1.0,True,True,True,True,False,False,
+38,2026-03-12,Embalagens Epsilon,OLEO SOJA 900ML PET 6X,FD,6,15,False,pareamento,15.0,1.0,1.0,True,True,True,True,False,False,6.0
+38,2026-03-12,Embalagens Epsilon,FERM QUIMICO PO 100G 12X,CX,12,20,False,pareamento,20.0,1.0,1.0,True,True,True,True,False,False,12.0
+38,2026-03-12,Embalagens Epsilon,QUEIJO MINAS FRESCAL 500G 6X,FD,6,27,False,pareamento,27.0,1.0,1.0,True,True,True,True,False,False,6.0
+38,2026-03-12,Embalagens Epsilon,REFRIGERANTE COLA ZERO 200ML VIDRO,PCT,1,1,False,pareamento,1.0,1.0,1.0,True,True,True,True,False,False,
+38,2026-03-12,Embalagens Epsilon,OLEO SOJA 900ML PET,CX,12,15,False,memoria,15.0,1.0,1.0,True,True,True,True,False,False,
+38,2026-03-12,Embalagens Epsilon,REFRI GUARANA 350ML LT 24X,FD,24,4,False,pareamento,4.0,1.0,1.0,True,True,True,True,False,False,24.0
+38,2026-03-12,Embalagens Epsilon,CHOC PO 50% CACAU 200G,CX,12,18,False,memoria,18.0,1.0,1.0,True,True,True,True,False,False,
+39,2026-03-14,Embalagens Epsilon,AGUA MINERAL S/ 500ML CX24,CX,24,7,False,pareamento,7.0,0.85,0.85,True,True,True,True,False,False,24.0
+39,2026-03-14,Embalagens Epsilon,GUARDANAPO PAPEL 1000 FOLHAS,PCT,1,37,False,pareamento,37.0,0.75,0.75,True,True,True,True,False,False,
+39,2026-03-14,Embalagens Epsilon,IOGURTE NATURAL 170G COPO,PCT,1,25,False,memoria,25.0,1.0,1.0,True,True,True,True,False,False,
+39,2026-03-14,Embalagens Epsilon,IOGURTE NAT 170G COPO,UN,1,25,False,pareamento,25.0,1.0,1.0,True,True,True,True,False,False,
+39,2026-03-14,Embalagens Epsilon,BISCOITO CREAM CRACKER DOCE VALE 400G,UN,1,30,False,pareamento,30.0,1.0,1.0,True,True,True,True,False,False,
+39,2026-03-14,Embalagens Epsilon,MEL PURO 280G POTE,PCT,1,1001,True,memoria,1001.0,1.0,0.0,,,True,True,False,True,
+39,2026-03-14,Embalagens Epsilon,ACHOCOLATADO PO DOCE VALE 400G,UN,1,10,False,pareamento,10.0,1.0,1.0,True,True,True,True,False,False,
+39,2026-03-14,Embalagens Epsilon,OLEO SOJA 900ML PET CX24,FD,24,15,False,pareamento,15.0,1.0,1.0,True,True,True,True,False,False,24.0
+40,2026-03-15,Mercantil Zeta,SAL REF 1KG,PCT,1,14,False,memoria,14.0,1.0,1.0,True,True,True,True,False,False,
+40,2026-03-15,Mercantil Zeta,LEITE INTEG SERRA AZUL 1L CAIXA,UN,1,23,False,pareamento,23.0,1.0,1.0,True,True,True,True,False,False,
+40,2026-03-15,Mercantil Zeta,OLEO DE SOJA 900ML PET C/24,FD,24,15,False,pareamento,15.0,1.0,1.0,True,True,True,True,False,False,24.0
+40,2026-03-15,Mercantil Zeta,QUEIJO MINAS FRESCAL 500G,FD,24,27,False,pareamento,27.0,1.0,1.0,True,True,True,True,False,False,
+40,2026-03-15,Mercantil Zeta,LEITE INTEG UHT SERRA AZUL 1L CAIXA,PCT,1,23,False,ambigua,,1.0,1.0,True,True,False,False,False,True,
+40,2026-03-15,Mercantil Zeta,AC REF VALE 1KG,PCT,1,12,False,pareamento,12.0,1.0,1.0,True,True,True,True,False,False,
+40,2026-03-15,Mercantil Zeta,IOGURTE NAT 170G COPO,UN,1,25,False,memoria,25.0,1.0,1.0,True,True,True,True,False,False,
+40,2026-03-15,Mercantil Zeta,QUEIJO FRESCAL 500G 12X,FD,12,27,False,pareamento,27.0,0.917,0.917,True,True,True,True,False,False,12.0
+40,2026-03-15,Mercantil Zeta,REQUEIJAO CREM 200G,PCT,1,26,False,pareamento,26.0,1.0,1.0,True,True,True,True,False,False,
+40,2026-03-15,Mercantil Zeta,REFR COLA ZERO 200ML VD,PCT,1,1,False,pareamento,1.0,1.0,1.0,True,True,True,True,False,False,
+40,2026-03-15,Mercantil Zeta,GRANOLA TRADICIONAL 800G,UN,1,1000,True,sem_sugestao,,0.0,0.0,,,False,False,False,True,
+40,2026-03-15,Mercantil Zeta,BISC 120G,UN,1,31,False,pareamento,31.0,0.583,0.583,True,True,True,True,False,False,
+41,2026-03-16,Laticinios Delta,SAL REF 1KG,PCT,1,14,False,memoria,14.0,1.0,1.0,True,True,True,True,False,False,
+41,2026-03-16,Laticinios Delta,REFRIGERANTE 350ML LT,UN,1,2,False,ambigua,,1.0,1.0,True,True,False,False,False,True,
+41,2026-03-16,Laticinios Delta,QUEIJO MUSS 200G,FD,12,29,False,pareamento,29.0,0.917,0.917,True,True,True,True,False,False,
+41,2026-03-16,Laticinios Delta,FERM QUIM PO 100G CX24,FD,24,20,False,pareamento,20.0,1.0,1.0,True,True,True,True,False,False,24.0
+41,2026-03-16,Laticinios Delta,SAL REFINADO 1KG,UN,1,14,False,pareamento,14.0,1.0,1.0,True,True,True,True,False,False,
+41,2026-03-16,Laticinios Delta,REFR COLA ZERO 200ML VD,UN,1,1,False,pareamento,1.0,1.0,1.0,True,True,True,True,False,False,
+41,2026-03-16,Laticinios Delta,FARINHA TRG TIPO 1 CAMPO BOM 1KG,UN,1,11,False,pareamento,11.0,1.0,1.0,True,True,True,True,False,False,
+41,2026-03-16,Laticinios Delta,GRANOLA TRADICIONAL BOM 800G C/24,CX,24,1000,True,sem_sugestao,,0.0,0.0,,,False,False,False,True,24.0
+41,2026-03-16,Laticinios Delta,BISC CREAM CRACKER DOCE VALE 400G,UN,1,30,False,pareamento,30.0,1.0,1.0,True,True,True,True,False,False,
+41,2026-03-16,Laticinios Delta,REFR COLA 2L,PCT,1,3,False,pareamento,3.0,0.917,0.917,True,True,True,True,False,False,
+41,2026-03-16,Laticinios Delta,BOLACHA AGUA SAL 400G,CX,6,34,False,pareamento,34.0,1.0,1.0,True,True,True,True,False,False,
+41,2026-03-16,Laticinios Delta,REFRIGERANTE 350ML LATA,UN,1,2,False,ambigua,,1.0,1.0,True,True,False,False,False,True,
+42,2026-03-17,Mercantil Zeta,REFR GUAR 350ML LT 6X,CX,6,4,False,pareamento,4.0,1.0,1.0,True,True,True,True,False,False,6.0
+42,2026-03-17,Mercantil Zeta,SAL 1KG,UN,1,14,False,pareamento,14.0,0.75,0.75,True,True,True,True,False,False,
+42,2026-03-17,Mercantil Zeta,AGUA MIN 500ML PET,PCT,1,7,False,ambigua,,0.95,0.95,True,True,False,False,False,True,
+42,2026-03-17,Mercantil Zeta,BISC CREAM DOCE VALE 400G CX6,CX,6,30,False,pareamento,30.0,1.0,1.0,True,True,True,True,False,False,6.0
+42,2026-03-17,Mercantil Zeta,BISC CRACKER DOCE 400G CX12,CX,12,30,False,pareamento,30.0,0.85,0.85,True,True,True,True,False,False,12.0
+42,2026-03-17,Mercantil Zeta,REFRI COLA 350ML,PCT,1,2,False,pareamento,2.0,0.917,0.917,True,True,True,True,False,False,
+42,2026-03-17,Mercantil Zeta,CREME SERRA 200G,PCT,1,17,False,pareamento,17.0,0.75,0.75,True,True,True,True,False,False,
+42,2026-03-17,Mercantil Zeta,LEITE DESN UHT SERRA AZUL 1L,UN,1,24,False,pareamento,24.0,1.0,1.0,True,True,True,True,False,False,
+42,2026-03-17,Mercantil Zeta,BISC POLVILHO 100G,UN,1,33,False,memoria,33.0,1.0,1.0,True,True,True,True,False,False,
+43,2026-03-19,Atacado Beta,CREME SERRA AZUL 200G,UN,1,17,False,pareamento,17.0,1.0,1.0,True,True,True,True,False,False,
+43,2026-03-19,Atacado Beta,REFRI GUAR 350ML LT 12X,FD,12,4,False,pareamento,4.0,1.0,1.0,True,True,True,True,False,False,12.0
+43,2026-03-19,Atacado Beta,GELEIA MORANGO VALE 320G 24X,CX,24,1002,True,sem_sugestao,,0.0,0.0,,,False,False,False,True,24.0
+43,2026-03-19,Atacado Beta,GUARDANAPO PAPEL 1000 FOLHAS PCT CX6,FD,6,37,False,pareamento,37.0,1.0,1.0,True,True,True,True,False,False,6.0
+43,2026-03-19,Atacado Beta,BOLACHA AGUA SAL 400G,FD,6,34,False,memoria,34.0,1.0,1.0,True,True,True,True,False,False,
+43,2026-03-19,Atacado Beta,AC REF DOCE VALE 1KG,CX,12,12,False,pareamento,12.0,1.0,1.0,True,True,True,True,False,False,
+43,2026-03-19,Atacado Beta,REFR 350ML LATA,PCT,1,4,False,ambigua,,1.0,1.0,False,True,False,False,False,True,
+43,2026-03-19,Atacado Beta,BISCOITO MAISENA 350G C/6,CX,6,32,False,pareamento,32.0,1.0,1.0,True,True,True,True,False,False,6.0
+43,2026-03-19,Atacado Beta,ACHOC PO DOCE VALE 400G C/12,FD,12,10,False,pareamento,10.0,1.0,1.0,True,True,True,True,False,False,12.0
+44,2026-03-20,Atacado Beta,BISCOITO CREAM CRACKER DOCE VALE 400G 6X,CX,6,30,False,pareamento,30.0,1.0,1.0,True,True,True,True,False,False,6.0
+44,2026-03-20,Atacado Beta,FERM QUIMICO PO 100G 6X,CX,6,20,False,pareamento,20.0,1.0,1.0,True,True,True,True,False,False,6.0
+44,2026-03-20,Atacado Beta,AGUA MINERAL C/ GAS 500ML PET C/24,FD,24,8,False,ambigua,,1.0,1.0,False,True,False,False,False,True,24.0
+44,2026-03-20,Atacado Beta,CHOC PO 50% CACAU 200G CX6,FD,6,18,False,pareamento,18.0,1.0,1.0,True,True,True,True,False,False,6.0
+44,2026-03-20,Atacado Beta,QUEIJO MINAS FRESCAL 500G C/24,FD,24,27,False,pareamento,27.0,1.0,1.0,True,True,True,True,False,False,24.0
+44,2026-03-20,Atacado Beta,ACUCAR CRISTAL 5KG 6X,FD,6,13,False,pareamento,13.0,1.0,1.0,True,True,True,True,False,False,6.0
+44,2026-03-20,Atacado Beta,GELEIA MORANGO DOCE VALE 320G CX6,CX,6,1002,True,sem_sugestao,,0.0,0.0,,,False,False,False,True,6.0
+44,2026-03-20,Atacado Beta,LUVA DESCARTAVEL CAIXA,UN,1,1004,True,sem_sugestao,,0.243,0.243,,,False,False,False,False,
+45,2026-03-21,Embalagens Epsilon,CHOC PO 50% CACAU 200G,PCT,1,18,False,memoria,18.0,1.0,1.0,True,True,True,True,False,False,
+45,2026-03-21,Embalagens Epsilon,ACUCAR 5KG,UN,1,13,False,pareamento,13.0,0.75,0.75,True,True,True,True,False,False,
+45,2026-03-21,Embalagens Epsilon,FERM BIOLOGICO SECO 125G 6X,CX,6,19,False,pareamento,19.0,1.0,1.0,True,True,True,True,False,False,6.0
+45,2026-03-21,Embalagens Epsilon,GRANOLA TRADICIONAL CAMPO BOM 800G,CX,24,1000,True,sem_sugestao,,0.0,0.0,,,False,False,False,True,
+45,2026-03-21,Embalagens Epsilon,BOLACHA AGUA E SAL 400G,UN,1,34,False,pareamento,34.0,1.0,1.0,True,True,True,True,False,False,
+45,2026-03-21,Embalagens Epsilon,MARG CREMOSA C/ SAL 500G POTE C/6,CX,6,21,False,pareamento,21.0,1.0,1.0,True,True,True,True,False,False,6.0
+45,2026-03-21,Embalagens Epsilon,SAL REF 1KG,PCT,1,14,False,pareamento,14.0,1.0,1.0,True,True,True,True,False,False,
+45,2026-03-21,Embalagens Epsilon,BOLACHA AGUA SAL 400G,UN,1,34,False,memoria,34.0,1.0,1.0,True,True,True,True,False,False,
+45,2026-03-21,Embalagens Epsilon,FORMA DE ALUMINIO RETANGULAR 30CM,PCT,1,1003,True,sem_sugestao,,0.0,0.0,,,False,False,False,True,
+45,2026-03-21,Embalagens Epsilon,REFRIGERANTE COLA ZERO 200ML VD C/6,FD,6,1,False,pareamento,1.0,1.0,1.0,True,True,True,True,False,False,6.0
+45,2026-03-21,Embalagens Epsilon,REFRIGERANTE 350ML LATA,PCT,1,4,False,ambigua,,1.0,1.0,False,True,False,False,False,True,
+45,2026-03-21,Embalagens Epsilon,IOGURTE 170G COPO,CX,6,25,False,pareamento,25.0,1.0,1.0,True,True,True,True,False,False,
+46,2026-03-23,Comercial Gama,FERMENTO QUIMICO PO 100G,CX,6,20,False,memoria,20.0,1.0,1.0,True,True,True,True,False,False,
+46,2026-03-23,Comercial Gama,BISC CRACKER DOCE VALE 400G,UN,1,30,False,pareamento,30.0,1.0,1.0,True,True,True,True,False,False,
+46,2026-03-23,Comercial Gama,FERMENTO QUIMICO PO 100G,UN,1,20,False,memoria,20.0,1.0,1.0,True,True,True,True,False,False,
+46,2026-03-23,Comercial Gama,PRESUNTO COZIDO FAT 200G 12X,FD,12,28,False,pareamento,28.0,1.0,1.0,True,True,True,True,False,False,12.0
+46,2026-03-23,Comercial Gama,CREME LEITE SERRA AZUL 200G CX24,CX,24,17,False,pareamento,17.0,1.0,1.0,True,True,True,True,False,False,24.0
+46,2026-03-23,Comercial Gama,FERMENTO QUIM PO 100G,PCT,1,20,False,pareamento,20.0,1.0,1.0,True,True,True,True,False,False,
+46,2026-03-23,Comercial Gama,COPO DESCARTAVEL 200ML PACOTE C/6,CX,6,36,False,pareamento,36.0,1.0,1.0,True,True,True,True,False,False,6.0
+46,2026-03-23,Comercial Gama,REFRIGERANTE COLA 2L PET C/12,CX,12,3,False,pareamento,3.0,1.0,1.0,True,True,True,True,False,False,12.0
+46,2026-03-23,Comercial Gama,LEITE UHT SERRA AZUL 1L CAIXA,PCT,1,23,False,ambigua,,1.0,1.0,True,True,False,False,False,True,
+47,2026-03-25,Comercial Gama,SAL REFINADO 1KG,PCT,1,14,False,memoria,14.0,1.0,1.0,True,True,True,True,False,False,
+47,2026-03-25,Comercial Gama,FORMA ALUMINIO RETANGULAR 30CM,CX,12,1003,True,sem_sugestao,,0.0,0.0,,,False,False,False,True,
+47,2026-03-25,Comercial Gama,PRES COZIDO FATIADO 200G,UN,1,28,False,pareamento,28.0,1.0,1.0,True,True,True,True,False,False,
+47,2026-03-25,Comercial Gama,CAFE TORRADO MOIDO CAMPO BOM 500G PACOTE CX24,CX,24,9,False,pareamento,9.0,1.0,1.0,True,True,True,True,False,False,24.0
+47,2026-03-25,Comercial Gama,LEITE INTEGRAL UHT AZUL 1L CAIXA,UN,1,23,False,pareamento,23.0,1.0,1.0,True,True,True,True,False,False,
+47,2026-03-25,Comercial Gama,BISCOITO MAISENA 350G,FD,12,32,False,memoria,32.0,1.0,1.0,True,True,True,True,False,False,
+47,2026-03-25,Comercial Gama,REFRI COLA ZERO 200ML VIDRO,PCT,1,1,False,pareamento,1.0,1.0,1.0,True,True,True,True,False,False,
+47,2026-03-25,Comercial Gama,REFRIGERANTE COLA 2L PET,CX,6,3,False,pareamento,3.0,1.0,1.0,True,True,True,True,False,False,
+47,2026-03-25,Comercial Gama,BISC CREAM CRACKER DOCE VALE 400G CX12,CX,12,30,False,pareamento,30.0,1.0,1.0,True,True,True,True,False,False,12.0
+47,2026-03-25,Comercial Gama,REFR GUARANA 2L PET,CX,24,5,False,memoria,5.0,1.0,1.0,True,True,True,True,False,False,
+48,2026-03-27,Laticinios Delta,REFRIGERANTE 2L PET C/24,FD,24,3,False,ambigua,,1.0,1.0,True,True,False,False,False,True,24.0
+48,2026-03-27,Laticinios Delta,SACOLA PLASTICA 40X50 PCT,FD,6,35,False,pareamento,35.0,0.85,0.85,True,True,True,True,False,False,
+48,2026-03-27,Laticinios Delta,REFRIGERANTE COLA 2L PET,UN,1,3,False,pareamento,3.0,1.0,1.0,True,True,True,True,False,False,
+48,2026-03-27,Laticinios Delta,BISC MAISENA 350G,UN,1,32,False,pareamento,32.0,1.0,1.0,True,True,True,True,False,False,
+48,2026-03-27,Laticinios Delta,REFR COLA 350ML LATA,CX,12,2,False,pareamento,2.0,1.0,1.0,True,True,True,True,False,False,
+48,2026-03-27,Laticinios Delta,REFRI COLA ZERO 200ML VD,UN,1,1,False,pareamento,1.0,1.0,1.0,True,True,True,True,False,False,
+48,2026-03-27,Laticinios Delta,IOGURTE 170G,CX,24,25,False,pareamento,25.0,0.583,0.583,True,True,True,True,False,False,
+49,2026-03-28,Comercial Gama,REQUEIJAO CREM 200G CX6,CX,6,26,False,memoria,26.0,1.0,1.0,True,True,True,True,False,False,6.0
+49,2026-03-28,Comercial Gama,REFRIGERANTE GUAR 2L PET,CX,6,5,False,pareamento,5.0,1.0,1.0,True,True,True,True,False,False,
+49,2026-03-28,Comercial Gama,LEITE DESNATADO UHT SERRA AZUL 1L CAIXA 24X,FD,24,24,False,ambigua,,1.0,1.0,False,True,False,False,False,True,24.0
+49,2026-03-28,Comercial Gama,QUEIJO MINAS FRESCAL 500G CX24,CX,24,27,False,pareamento,27.0,1.0,1.0,True,True,True,True,False,False,24.0
+49,2026-03-28,Comercial Gama,REFRI COLA ZERO 200ML VIDRO,UN,1,1,False,memoria,1.0,1.0,1.0,True,True,True,True,False,False,
+49,2026-03-28,Comercial Gama,ACUCAR CRISTAL 5KG C/6,FD,6,13,False,pareamento,13.0,1.0,1.0,True,True,True,True,False,False,6.0
+49,2026-03-28,Comercial Gama,FARINHA DE TRIGO TIPO 1 CAMPO BOM 1KG,UN,1,11,False,pareamento,11.0,1.0,1.0,True,True,True,True,False,False,
+49,2026-03-28,Comercial Gama,REFRIGERANTE GUARANA 2L PET,UN,1,5,False,pareamento,5.0,1.0,1.0,True,True,True,True,False,False,
+49,2026-03-28,Comercial Gama,REFRIGERANTE COLA 350ML LT,UN,1,2,False,pareamento,2.0,1.0,1.0,True,True,True,True,False,False,
+49,2026-03-28,Comercial Gama,SUCO LARANJA SERRA AZUL 1L CAIXA,PCT,1,6,False,pareamento,6.0,1.0,1.0,True,True,True,True,False,False,
+49,2026-03-28,Comercial Gama,LEITE INTEG UHT SERRA AZUL 1L CAIXA,CX,6,23,False,ambigua,,1.0,1.0,True,True,False,False,False,True,
+50,2026-03-31,Embalagens Epsilon,CAFE TORRADO MOIDO CAMPO BOM 500G PCT CX24,CX,24,9,False,pareamento,9.0,1.0,1.0,True,True,True,True,False,False,24.0
+50,2026-03-31,Embalagens Epsilon,BISC DE POLVILHO 100G,PCT,1,33,False,pareamento,33.0,1.0,1.0,True,True,True,True,False,False,
+50,2026-03-31,Embalagens Epsilon,GUARDANAPO DE PAPEL 1000 FOLHAS PACOTE 6X,FD,6,37,False,pareamento,37.0,1.0,1.0,True,True,True,True,False,False,6.0
+50,2026-03-31,Embalagens Epsilon,CHOC PO 50% CACAU 200G,UN,1,18,False,memoria,18.0,1.0,1.0,True,True,True,True,False,False,
+50,2026-03-31,Embalagens Epsilon,CHOCOLATE 50% CACAU 200G,UN,1,18,False,pareamento,18.0,0.917,0.917,True,True,True,True,False,False,
+50,2026-03-31,Embalagens Epsilon,ACHOCOLATADO VALE 400G,CX,6,10,False,pareamento,10.0,0.75,0.75,True,True,True,True,False,False,
+50,2026-03-31,Embalagens Epsilon,LEITE INTEG UHT AZUL 1L CAIXA CX6,FD,6,23,False,pareamento,23.0,1.0,1.0,True,True,True,True,False,False,6.0
+50,2026-03-31,Embalagens Epsilon,COPO DESCARTAVEL 200ML PCT,UN,1,36,False,memoria,36.0,1.0,1.0,True,True,True,True,False,False,
+50,2026-03-31,Embalagens Epsilon,ACUCAR REFINADO DOCE VALE 1KG,UN,1,12,False,pareamento,12.0,1.0,1.0,True,True,True,True,False,False,
+50,2026-03-31,Embalagens Epsilon,AC CRISTAL 5KG,PCT,1,13,False,pareamento,13.0,1.0,1.0,True,True,True,True,False,False,
+51,2026-04-02,Laticinios Delta,GUARDANAPO DE PAPEL 1000 FOLHAS PACOTE,FD,24,37,False,pareamento,37.0,1.0,1.0,True,True,True,True,False,False,
+51,2026-04-02,Laticinios Delta,AC CRISTAL 5KG,UN,1,13,False,pareamento,13.0,1.0,1.0,True,True,True,True,False,False,
+51,2026-04-02,Laticinios Delta,SAL REF 1KG,CX,12,14,False,memoria,14.0,1.0,1.0,True,True,True,True,False,False,
+51,2026-04-02,Laticinios Delta,SAL REF 1KG,UN,1,14,False,memoria,14.0,1.0,1.0,True,True,True,True,False,False,
+51,2026-04-02,Laticinios Delta,AGUA C/ GAS 500ML PET C/12,FD,12,8,False,pareamento,8.0,1.0,1.0,True,True,True,True,False,False,12.0
+51,2026-04-02,Laticinios Delta,PRES COZIDO FAT 200G,UN,1,28,False,pareamento,28.0,1.0,1.0,True,True,True,True,False,False,
+51,2026-04-02,Laticinios Delta,REFRIGERANTE COLA ZERO 200ML VD,UN,1,1,False,pareamento,1.0,1.0,1.0,True,True,True,True,False,False,
+52,2026-04-05,Distribuidora Alfa,FERM PO 100G C/12,FD,12,20,False,pareamento,20.0,0.917,0.917,True,True,True,True,False,False,12.0
+52,2026-04-05,Distribuidora Alfa,AGUA MIN C/ 500ML PET,UN,1,8,False,pareamento,8.0,1.0,1.0,True,True,True,True,False,False,
+52,2026-04-05,Distribuidora Alfa,BISC DOCE 400G C/12,FD,12,30,False,pareamento,30.0,0.65,0.65,True,True,True,True,False,False,12.0
+52,2026-04-05,Distribuidora Alfa,SUCO LAR 1L,UN,1,6,False,pareamento,6.0,0.65,0.65,True,True,True,True,False,False,
+52,2026-04-05,Distribuidora Alfa,FAR TRG TIPO 1 CAMPO BOM 1KG,UN,1,11,False,pareamento,11.0,1.0,1.0,True,True,True,True,False,False,
+52,2026-04-05,Distribuidora Alfa,REQUEIJAO CREM 200G,PCT,1,26,False,pareamento,26.0,1.0,1.0,True,True,True,True,False,False,
+52,2026-04-05,Distribuidora Alfa,GELEIA MORANGO DOCE VALE 320G,FD,12,1002,True,sem_sugestao,,0.0,0.0,,,False,False,False,True,
+52,2026-04-05,Distribuidora Alfa,AGUA MIN C/ GAS 500ML PET,UN,1,8,False,memoria,8.0,1.0,1.0,False,True,True,True,False,True,
+52,2026-04-05,Distribuidora Alfa,REFRIGERANTE COLA ZERO 200ML VD,PCT,1,1,False,pareamento,1.0,1.0,1.0,True,True,True,True,False,False,
+52,2026-04-05,Distribuidora Alfa,BISC CREAM CRACKER DOCE 400G 6X,CX,6,30,False,pareamento,30.0,1.0,1.0,True,True,True,True,False,False,6.0
+52,2026-04-05,Distribuidora Alfa,OLEO DE SOJA 900ML PET,PCT,1,15,False,pareamento,15.0,1.0,1.0,True,True,True,True,False,False,
+53,2026-04-07,Laticinios Delta,OLEO SOJA 900ML PET,UN,1,15,False,memoria,15.0,1.0,1.0,True,True,True,True,False,False,
+53,2026-04-07,Laticinios Delta,SAL REFINADO 1KG,UN,1,14,False,memoria,14.0,1.0,1.0,True,True,True,True,False,False,
+53,2026-04-07,Laticinios Delta,FARINHA 1 CAMPO BOM 1KG 12X,CX,12,11,False,pareamento,11.0,0.85,0.85,True,True,True,True,False,False,12.0
+53,2026-04-07,Laticinios Delta,MARG CREMOSA C/ SAL 500G POTE CX6,FD,6,21,False,pareamento,21.0,1.0,1.0,True,True,True,True,False,False,6.0
+53,2026-04-07,Laticinios Delta,OLEO DE 900ML PET CX24,CX,24,15,False,pareamento,15.0,1.0,1.0,True,True,True,True,False,False,24.0
+53,2026-04-07,Laticinios Delta,GUARDANAPO PAPEL 1000 FOLHAS CX12,CX,12,37,False,pareamento,37.0,0.75,0.75,True,True,True,True,False,False,12.0
+53,2026-04-07,Laticinios Delta,BISC MAISENA 350G CX24,FD,24,32,False,pareamento,32.0,1.0,1.0,True,True,True,True,False,False,24.0
+53,2026-04-07,Laticinios Delta,REFRI COLA 2L PET,PCT,1,3,False,pareamento,3.0,1.0,1.0,True,True,True,True,False,False,
+53,2026-04-07,Laticinios Delta,FORMA ALUMINIO RETANGULAR 30CM,UN,1,1003,True,sem_sugestao,,0.0,0.0,,,False,False,False,True,
+54,2026-04-08,Atacado Beta,MARG CREMOSA C/ SAL 500G POTE,PCT,1,21,False,pareamento,21.0,1.0,1.0,True,True,True,True,False,False,
+54,2026-04-08,Atacado Beta,LEITE DESNATADO UHT SERRA 1L CAIXA 12X,FD,12,24,False,pareamento,24.0,1.0,1.0,True,True,True,True,False,False,12.0
+54,2026-04-08,Atacado Beta,SACOLA PLASTICA BRANCA 40X50 PCT 12X,CX,12,35,False,pareamento,35.0,1.0,1.0,True,True,True,True,False,False,12.0
+54,2026-04-08,Atacado Beta,FERM QUIM PO 100G,UN,1,20,False,pareamento,20.0,1.0,1.0,True,True,True,True,False,False,
+54,2026-04-08,Atacado Beta,COPO DESCARTAVEL 200ML PCT C/6,FD,6,36,False,pareamento,36.0,1.0,1.0,True,True,True,True,False,False,6.0
+54,2026-04-08,Atacado Beta,QUEIJO MUSS FATIADO 200G,UN,1,29,False,pareamento,29.0,1.0,1.0,True,True,True,True,False,False,
+54,2026-04-08,Atacado Beta,SUCO LAR SERRA AZUL 1L CAIXA CX12,CX,12,6,False,pareamento,6.0,1.0,1.0,True,True,True,True,False,False,12.0
+54,2026-04-08,Atacado Beta,BISC CREAM VALE 400G,PCT,1,30,False,pareamento,30.0,0.85,0.85,True,True,True,True,False,False,
+54,2026-04-08,Atacado Beta,FORMA ALUMINIO RETANGULAR 30CM,UN,1,1003,True,sem_sugestao,,0.0,0.0,,,False,False,False,True,
+54,2026-04-08,Atacado Beta,MANT C/ SAL 200G,PCT,1,22,False,memoria,22.0,1.0,1.0,True,True,True,True,False,False,
+54,2026-04-08,Atacado Beta,MANT C/ 200G,FD,24,22,False,pareamento,22.0,0.917,0.917,True,True,True,True,False,False,
+55,2026-04-11,Distribuidora Alfa,AGUA MIN S/ GAS 500ML 24X,CX,24,7,False,pareamento,7.0,1.0,1.0,True,True,True,True,False,False,24.0
+55,2026-04-11,Distribuidora Alfa,IOGURTE NAT 170G COPO,PCT,1,25,False,memoria,25.0,1.0,1.0,True,True,True,True,False,False,
+55,2026-04-11,Distribuidora Alfa,CREME SERRA 200G,PCT,1,17,False,pareamento,17.0,0.75,0.75,True,True,True,True,False,False,
+55,2026-04-11,Distribuidora Alfa,CHOC 50% CACAU 200G,CX,24,18,False,pareamento,18.0,0.917,0.917,True,True,True,True,False,False,
+55,2026-04-11,Distribuidora Alfa,QUEIJO MUSS FAT 200G,CX,24,29,False,pareamento,29.0,1.0,1.0,True,True,True,True,False,False,
+55,2026-04-11,Distribuidora Alfa,BOLACHA AGUA E SAL 400G,PCT,1,34,False,pareamento,34.0,1.0,1.0,True,True,True,True,False,False,
+56,2026-04-13,Distribuidora Alfa,FORMA ALUMINIO RETANGULAR 30CM,UN,1,1003,True,sem_sugestao,,0.0,0.0,,,False,False,False,True,
+56,2026-04-13,Distribuidora Alfa,CREME DE LEITE SERRA AZUL 200G CX6,FD,6,17,False,pareamento,17.0,1.0,1.0,True,True,True,True,False,False,6.0
+56,2026-04-13,Distribuidora Alfa,LUVA DESCARTAVEL NITRILICA CAIXA,UN,1,1004,True,sem_sugestao,,0.225,0.225,,,False,False,False,False,
+56,2026-04-13,Distribuidora Alfa,LEITE DESN UHT SERRA AZUL 1L CAIXA C/6,FD,6,24,False,ambigua,,1.0,1.0,False,True,False,False,False,True,6.0
+56,2026-04-13,Distribuidora Alfa,CAFE TORRADO MOIDO CAMPO BOM 500G PCT,PCT,1,9,False,pareamento,9.0,1.0,1.0,True,True,True,True,False,False,
+56,2026-04-13,Distribuidora Alfa,SACOLA PLASTICA 40X50 PCT 6X,CX,6,35,False,pareamento,35.0,0.85,0.85,True,True,True,True,False,False,6.0
+57,2026-04-14,Atacado Beta,CREME DE LEITE SERRA 200G,FD,24,17,False,pareamento,17.0,1.0,1.0,True,True,True,True,False,False,
+57,2026-04-14,Atacado Beta,ACHOCOLATADO PO DOCE VALE 400G,PCT,1,10,False,pareamento,10.0,1.0,1.0,True,True,True,True,False,False,
+57,2026-04-14,Atacado Beta,BISCOITO 350G,UN,1,32,False,pareamento,32.0,0.75,0.75,True,True,True,True,False,False,
+57,2026-04-14,Atacado Beta,AGUA MINERAL C/ GAS 500ML PET,FD,12,8,False,ambigua,,1.0,1.0,False,True,False,False,False,True,
+57,2026-04-14,Atacado Beta,AGUA C/ GAS 500ML PET,PCT,1,8,False,pareamento,8.0,1.0,1.0,True,True,True,True,False,False,
+57,2026-04-14,Atacado Beta,SACOLA PLASTICA BRANCA 40X50 PACOTE,UN,1,35,False,memoria,35.0,1.0,1.0,True,True,True,True,False,False,
+57,2026-04-14,Atacado Beta,REFRI 350ML LATA,UN,1,2,False,ambigua,,1.0,1.0,True,True,False,False,False,True,
+57,2026-04-14,Atacado Beta,LEITE DESN UHT 1L,PCT,1,24,False,pareamento,24.0,0.75,0.75,True,True,True,True,False,False,
+57,2026-04-14,Atacado Beta,ACHOC PO DOCE VALE 400G C/6,FD,6,10,False,pareamento,10.0,1.0,1.0,True,True,True,True,False,False,6.0
+57,2026-04-14,Atacado Beta,GUARDANAPO PAPEL 1000 FOLHAS PCT,FD,6,37,False,memoria,37.0,1.0,1.0,True,True,True,True,False,False,
+57,2026-04-14,Atacado Beta,MEL PURO 280G POTE C/24,CX,24,1001,True,sem_sugestao,,0.0,0.0,,,False,False,False,True,24.0
+57,2026-04-14,Atacado Beta,AGUA MINERAL C/ GAS 500ML PET CX6,CX,6,8,False,ambigua,,1.0,1.0,False,True,False,False,False,True,6.0
+57,2026-04-14,Atacado Beta,MANT C/ SAL 200G CX6,FD,6,22,False,pareamento,22.0,1.0,1.0,True,True,True,True,False,False,6.0
+57,2026-04-14,Atacado Beta,ACUCAR 5KG,CX,24,13,False,pareamento,13.0,0.75,0.75,True,True,True,True,False,False,
+58,2026-04-16,Distribuidora Alfa,COPO DESCARTAVEL 200ML CX12,CX,12,36,False,pareamento,36.0,1.0,1.0,True,True,True,True,False,False,12.0
+58,2026-04-16,Distribuidora Alfa,FAR TRIGO TIPO 1 BOM 1KG,PCT,1,11,False,pareamento,11.0,1.0,1.0,True,True,True,True,False,False,
+58,2026-04-16,Distribuidora Alfa,CHOC 50% 200G CX24,FD,24,18,False,pareamento,18.0,0.583,0.583,True,True,True,True,False,False,24.0
+58,2026-04-16,Distribuidora Alfa,LUVA DESCARTAVEL NITRILICA CAIXA,PCT,1,1004,True,memoria,1004.0,1.0,0.225,,,True,True,False,False,
+58,2026-04-16,Distribuidora Alfa,REFR COLA 2L PET,CX,6,3,False,pareamento,3.0,1.0,1.0,True,True,True,True,False,False,
+58,2026-04-16,Distribuidora Alfa,REFRI COLA 2L PET,UN,1,3,False,pareamento,3.0,1.0,1.0,True,True,True,True,False,False,
+58,2026-04-16,Distribuidora Alfa,LEITE CONDENSADO DOCE 395G,CX,6,16,False,pareamento,16.0,1.0,1.0,True,True,True,True,False,False,
+58,2026-04-16,Distribuidora Alfa,FERM BIOL SECO 125G CX24,FD,24,19,False,pareamento,19.0,1.0,1.0,True,True,True,True,False,False,24.0
+58,2026-04-16,Distribuidora Alfa,BISCOITO RECH CHOC 120G,PCT,1,31,False,pareamento,31.0,1.0,1.0,True,True,True,True,False,False,
+58,2026-04-16,Distribuidora Alfa,CAFE TORRADO CAMPO BOM 500G CX12,FD,12,9,False,pareamento,9.0,0.917,0.917,True,True,True,True,False,False,12.0
+58,2026-04-16,Distribuidora Alfa,REFRI GUAR 350ML LT 6X,CX,6,4,False,pareamento,4.0,1.0,1.0,True,True,True,True,False,False,6.0
+59,2026-04-18,Distribuidora Alfa,LEITE COND DOCE 395G,PCT,1,16,False,pareamento,16.0,1.0,1.0,True,True,True,True,False,False,
+59,2026-04-18,Distribuidora Alfa,QUEIJO MINAS 500G,FD,24,27,False,pareamento,27.0,0.917,0.917,True,True,True,True,False,False,
+59,2026-04-18,Distribuidora Alfa,QUEIJO MINAS FRESCAL 500G,PCT,1,27,False,memoria,27.0,1.0,1.0,True,True,True,True,False,False,
+59,2026-04-18,Distribuidora Alfa,REQ CREM 200G,UN,1,26,False,memoria,26.0,1.0,1.0,True,True,True,True,False,False,
+59,2026-04-18,Distribuidora Alfa,BISC CREAM CRACKER DOCE VALE 400G,UN,1,30,False,pareamento,30.0,1.0,1.0,True,True,True,True,False,False,
+59,2026-04-18,Distribuidora Alfa,IOGURTE 170G COPO,UN,1,25,False,pareamento,25.0,1.0,1.0,True,True,True,True,False,False,
+59,2026-04-18,Distribuidora Alfa,PRES COZIDO FAT 200G 12X,FD,12,28,False,pareamento,28.0,1.0,1.0,True,True,True,True,False,False,12.0
+59,2026-04-18,Distribuidora Alfa,SACOLA PLASTICA BRANCA 40X50 PCT,PCT,1,35,False,pareamento,35.0,1.0,1.0,True,True,True,True,False,False,
+59,2026-04-18,Distribuidora Alfa,ACHOC PO DOCE VALE 400G C/6,FD,6,10,False,pareamento,10.0,1.0,1.0,True,True,True,True,False,False,6.0
+59,2026-04-18,Distribuidora Alfa,GUARDANAPO PAPEL 1000 FOLHAS PCT 6X,CX,6,37,False,pareamento,37.0,1.0,1.0,True,True,True,True,False,False,6.0
+59,2026-04-18,Distribuidora Alfa,COPO DESCARTAVEL 200ML,UN,1,36,False,pareamento,36.0,1.0,1.0,True,True,True,True,False,False,
+59,2026-04-18,Distribuidora Alfa,ACHOC PO DOCE VALE 400G,PCT,1,10,False,pareamento,10.0,1.0,1.0,True,True,True,True,False,False,
+59,2026-04-18,Distribuidora Alfa,REFR COLA ZERO 200ML VD,UN,1,1,False,memoria,1.0,1.0,1.0,True,True,True,True,False,False,
+60,2026-04-19,Comercial Gama,LEITE INTEG UHT SERRA AZUL 1L CAIXA C/12,CX,12,23,False,ambigua,,1.0,1.0,True,True,False,False,False,True,12.0
+60,2026-04-19,Comercial Gama,MARGARINA CREMOSA C/ SAL 500G POTE,FD,6,21,False,pareamento,21.0,1.0,1.0,True,True,True,True,False,False,
+60,2026-04-19,Comercial Gama,LEITE INTEG UHT SERRA AZUL 1L CAIXA,UN,1,23,False,memoria,23.0,1.0,1.0,True,True,True,True,False,True,
+60,2026-04-19,Comercial Gama,LEITE DESN UHT SERRA AZUL 1L CAIXA 12X,FD,12,24,False,ambigua,,1.0,1.0,False,True,False,False,False,True,12.0
+60,2026-04-19,Comercial Gama,BISC RECHEADO CHOCOLATE 120G CX24,CX,24,31,False,pareamento,31.0,1.0,1.0,True,True,True,True,False,False,24.0
+60,2026-04-19,Comercial Gama,CAFE TORRADO MOIDO BOM 500G PCT,UN,1,9,False,pareamento,9.0,1.0,1.0,True,True,True,True,False,False,
+60,2026-04-19,Comercial Gama,REFRIGERANTE GUARANA 2L PET C/12,CX,12,5,False,pareamento,5.0,1.0,1.0,True,True,True,True,False,False,12.0
+60,2026-04-19,Comercial Gama,BISCOITO RECHEADO CHOCOLATE 120G CX24,CX,24,31,False,pareamento,31.0,1.0,1.0,True,True,True,True,False,False,24.0
+60,2026-04-19,Comercial Gama,REFR COLA 350ML LATA,FD,12,2,False,pareamento,2.0,1.0,1.0,True,True,True,True,False,False,
+60,2026-04-19,Comercial Gama,REFRIGERANTE COLA 2L PET,UN,1,3,False,memoria,3.0,1.0,1.0,True,True,True,True,False,False,
+60,2026-04-19,Comercial Gama,LEITE DESNATADO UHT SERRA AZUL 1L CAIXA,PCT,1,24,False,ambigua,,1.0,1.0,False,True,False,False,False,True,
+60,2026-04-19,Comercial Gama,CREME LEITE SERRA AZUL 200G 12X,CX,12,17,False,pareamento,17.0,1.0,1.0,True,True,True,True,False,False,12.0
+60,2026-04-19,Comercial Gama,LEITE COND DOCE VALE 395G,FD,12,16,False,pareamento,16.0,1.0,1.0,True,True,True,True,False,False,
+60,2026-04-19,Comercial Gama,REFRIGERANTE COLA ZERO 200ML VIDRO,PCT,1,1,False,pareamento,1.0,1.0,1.0,True,True,True,True,False,False,
+61,2026-04-21,Mercantil Zeta,BISC CREAM CRACKER VALE 400G CX6,FD,6,30,False,pareamento,30.0,1.0,1.0,True,True,True,True,False,False,6.0
+61,2026-04-21,Mercantil Zeta,MANT SAL 200G,FD,6,22,False,pareamento,22.0,0.917,0.917,True,True,True,True,False,False,
+61,2026-04-21,Mercantil Zeta,FERM QUIM PO 100G,CX,24,20,False,pareamento,20.0,1.0,1.0,True,True,True,True,False,False,
+61,2026-04-21,Mercantil Zeta,FAR TRG 1 CAMPO 1KG,PCT,1,11,False,pareamento,11.0,0.85,0.85,True,True,True,True,False,False,
+61,2026-04-21,Mercantil Zeta,BOLACHA AGUA SAL 400G,PCT,1,34,False,pareamento,34.0,1.0,1.0,True,True,True,True,False,False,
+61,2026-04-21,Mercantil Zeta,SAL 1KG CX12,FD,12,14,False,pareamento,14.0,0.75,0.75,True,True,True,True,False,False,12.0
+61,2026-04-21,Mercantil Zeta,QUEIJO MINAS FRESCAL 500G,UN,1,27,False,memoria,27.0,1.0,1.0,True,True,True,True,False,False,
+61,2026-04-21,Mercantil Zeta,QUEIJO MINAS 500G 12X,FD,12,27,False,pareamento,27.0,0.917,0.917,True,True,True,True,False,False,12.0
+61,2026-04-21,Mercantil Zeta,SUCO LAR SERRA 1L CAIXA,UN,1,6,False,pareamento,6.0,1.0,1.0,True,True,True,True,False,False,
+62,2026-04-23,Laticinios Delta,MANT C/ 200G C/24,CX,24,22,False,pareamento,22.0,0.917,0.917,True,True,True,True,False,False,24.0
+62,2026-04-23,Laticinios Delta,REFRI COLA 350ML LATA CX6,FD,6,2,False,pareamento,2.0,1.0,1.0,True,True,True,True,False,False,6.0
+62,2026-04-23,Laticinios Delta,COPO DESCARTAVEL 200ML PCT,PCT,1,36,False,pareamento,36.0,1.0,1.0,True,True,True,True,False,False,
+62,2026-04-23,Laticinios Delta,QUEIJO MINAS FRESCAL 500G,UN,1,27,False,memoria,27.0,1.0,1.0,True,True,True,True,False,False,
+62,2026-04-23,Laticinios Delta,MANT C/ SAL 200G,PCT,1,22,False,pareamento,22.0,1.0,1.0,True,True,True,True,False,False,
+62,2026-04-23,Laticinios Delta,QUEIJO MUSSARELA FAT 200G,FD,24,29,False,pareamento,29.0,1.0,1.0,True,True,True,True,False,False,
+62,2026-04-23,Laticinios Delta,SAL 1KG,CX,12,14,False,pareamento,14.0,0.75,0.75,True,True,True,True,False,False,
+62,2026-04-23,Laticinios Delta,GUARDANAPO PAPEL 1000 FOLHAS PCT CX24,FD,24,37,False,pareamento,37.0,1.0,1.0,True,True,True,True,False,False,24.0
+62,2026-04-23,Laticinios Delta,REFRI 2L PET CX24,CX,24,3,False,ambigua,,1.0,1.0,True,True,False,False,False,True,24.0
+63,2026-04-25,Comercial Gama,REFR COLA 2L PET,PCT,1,3,False,pareamento,3.0,1.0,1.0,True,True,True,True,False,False,
+63,2026-04-25,Comercial Gama,AGUA MINERAL S/ GAS 500ML PET,UN,1,7,False,ambigua,,1.0,1.0,True,True,False,False,False,True,
+63,2026-04-25,Comercial Gama,REQ CREM 200G,PCT,1,26,False,pareamento,26.0,1.0,1.0,True,True,True,True,False,False,
+63,2026-04-25,Comercial Gama,GELEIA MORANGO DOCE 320G 12X,CX,12,1002,True,sem_sugestao,,0.0,0.0,,,False,False,False,True,12.0
+63,2026-04-25,Comercial Gama,BISCOITO POLVILHO 100G 6X,CX,6,33,False,pareamento,33.0,1.0,1.0,True,True,True,True,False,False,6.0
+63,2026-04-25,Comercial Gama,BISCOITO POLVILHO 100G CX12,FD,12,33,False,pareamento,33.0,1.0,1.0,True,True,True,True,False,False,12.0
+63,2026-04-25,Comercial Gama,CHOCOLATE EM PO 50% CACAU 200G,CX,24,18,False,pareamento,18.0,1.0,1.0,True,True,True,True,False,False,
+63,2026-04-25,Comercial Gama,BOLACHA AGUA SAL 400G,UN,1,34,False,pareamento,34.0,1.0,1.0,True,True,True,True,False,False,
+63,2026-04-25,Comercial Gama,FERMENTO SECO 125G,CX,12,19,False,pareamento,19.0,0.917,0.917,True,True,True,True,False,False,
+63,2026-04-25,Comercial Gama,OLEO SOJA 900ML PET 12X,CX,12,15,False,pareamento,15.0,1.0,1.0,True,True,True,True,False,False,12.0
+64,2026-04-26,Embalagens Epsilon,OLEO SOJA 900ML PET,PCT,1,15,False,memoria,15.0,1.0,1.0,True,True,True,True,False,False,
+64,2026-04-26,Embalagens Epsilon,FERMENTO BIOLOGICO SECO 125G 12X,FD,12,19,False,pareamento,19.0,1.0,1.0,True,True,True,True,False,False,12.0
+64,2026-04-26,Embalagens Epsilon,FERMENTO QUIMICO 100G,CX,6,20,False,pareamento,20.0,0.917,0.917,True,True,True,True,False,False,
+64,2026-04-26,Embalagens Epsilon,ACUCAR REF VALE 1KG,UN,1,12,False,pareamento,12.0,1.0,1.0,True,True,True,True,False,False,
+64,2026-04-26,Embalagens Epsilon,OLEO DE 900ML,PCT,1,15,False,pareamento,15.0,0.583,0.583,True,True,True,True,False,False,
+64,2026-04-26,Embalagens Epsilon,REFR COLA ZERO 200ML VD C/12,FD,12,1,False,pareamento,1.0,1.0,1.0,True,True,True,True,False,False,12.0
+64,2026-04-26,Embalagens Epsilon,PRES COZIDO FAT 200G,UN,1,28,False,pareamento,28.0,1.0,1.0,True,True,True,True,False,False,
+64,2026-04-26,Embalagens Epsilon,FARINHA TRIGO TIPO 1 CAMPO BOM 1KG,UN,1,11,False,pareamento,11.0,1.0,1.0,True,True,True,True,False,False,
+64,2026-04-26,Embalagens Epsilon,QUEIJO MINAS FRESCAL 500G 6X,FD,6,27,False,memoria,27.0,1.0,1.0,True,True,True,True,False,False,6.0
+64,2026-04-26,Embalagens Epsilon,CREME SERRA AZUL 200G,UN,1,17,False,pareamento,17.0,1.0,1.0,True,True,True,True,False,False,
+65,2026-04-27,Embalagens Epsilon,BISC CREAM CRACKER DOCE VALE 400G,FD,6,30,False,pareamento,30.0,1.0,1.0,True,True,True,True,False,False,
+65,2026-04-27,Embalagens Epsilon,FORMA ALUMINIO RETANGULAR 30CM,UN,1,1003,True,sem_sugestao,,0.0,0.0,,,False,False,False,True,
+65,2026-04-27,Embalagens Epsilon,CAFE TORRADO MOIDO CAMPO 500G PCT,PCT,1,9,False,pareamento,9.0,1.0,1.0,True,True,True,True,False,False,
+65,2026-04-27,Embalagens Epsilon,LEITE INTEG UHT SERRA AZUL 1L CAIXA,PCT,1,23,False,ambigua,,1.0,1.0,True,True,False,False,False,True,
+65,2026-04-27,Embalagens Epsilon,BOLACHA SAL 400G,PCT,1,34,False,pareamento,34.0,0.917,0.917,True,True,True,True,False,False,
+65,2026-04-27,Embalagens Epsilon,AC DOCE VALE 1KG,UN,1,12,False,pareamento,12.0,1.0,1.0,True,True,True,True,False,False,
+65,2026-04-27,Embalagens Epsilon,SACOLA PLASTICA BRANCA 40X50 PACOTE,FD,24,35,False,memoria,35.0,1.0,1.0,True,True,True,True,False,False,
+65,2026-04-27,Embalagens Epsilon,GELEIA MORANGO DOCE VALE 320G,PCT,1,1002,True,sem_sugestao,,0.0,0.0,,,False,False,False,True,
+65,2026-04-27,Embalagens Epsilon,CHOCOLATE 50% 200G,CX,24,18,False,pareamento,18.0,0.583,0.583,True,True,True,True,False,False,
+66,2026-04-30,Atacado Beta,ACHOC PO DOCE 400G 24X,CX,24,10,False,pareamento,10.0,1.0,1.0,True,True,True,True,False,False,24.0
+66,2026-04-30,Atacado Beta,CREME LEITE SERRA AZUL 200G,UN,1,17,False,pareamento,17.0,1.0,1.0,True,True,True,True,False,False,
+66,2026-04-30,Atacado Beta,BISCOITO MAISENA 350G C/24,FD,24,32,False,memoria,32.0,1.0,1.0,True,True,True,True,False,False,24.0
+66,2026-04-30,Atacado Beta,FAR TRIGO TIPO 1 CAMPO BOM 1KG,CX,12,11,False,pareamento,11.0,1.0,1.0,True,True,True,True,False,False,
+66,2026-04-30,Atacado Beta,BISCOITO RECHEADO CHOCOLATE 120G,PCT,1,31,False,pareamento,31.0,1.0,1.0,True,True,True,True,False,False,
+66,2026-04-30,Atacado Beta,LEITE CONDENSADO DOCE VALE 395G,PCT,1,16,False,memoria,16.0,1.0,1.0,True,True,True,True,False,False,
+66,2026-04-30,Atacado Beta,REQUEIJAO CREMOSO 200G,PCT,1,26,False,pareamento,26.0,1.0,1.0,True,True,True,True,False,False,
+66,2026-04-30,Atacado Beta,BISC POLVILHO 100G,CX,12,33,False,memoria,33.0,1.0,1.0,True,True,True,True,False,False,
+67,2026-05-02,Comercial Gama,GUARDANAPO PAPEL 1000 FOLHAS PCT,CX,24,37,False,pareamento,37.0,1.0,1.0,True,True,True,True,False,False,
+67,2026-05-02,Comercial Gama,CREME LEITE SERRA AZUL 200G,UN,1,17,False,pareamento,17.0,1.0,1.0,True,True,True,True,False,False,
+67,2026-05-02,Comercial Gama,LEITE CONDENSADO DOCE VALE 395G CX6,FD,6,16,False,pareamento,16.0,1.0,1.0,True,True,True,True,False,False,6.0
+67,2026-05-02,Comercial Gama,REFRIGERANTE COLA ZERO 200ML VIDRO CX6,FD,6,1,False,pareamento,1.0,1.0,1.0,True,True,True,True,False,False,6.0
+67,2026-05-02,Comercial Gama,GRANOLA TRADICIONAL CAMPO BOM 800G,PCT,1,1000,True,sem_sugestao,,0.0,0.0,,,False,False,False,True,
+67,2026-05-02,Comercial Gama,CHOC PO 50% CACAU 200G CX24,FD,24,18,False,pareamento,18.0,1.0,1.0,True,True,True,True,False,False,24.0
+67,2026-05-02,Comercial Gama,BISCOITO MAISENA 350G 12X,FD,12,32,False,pareamento,32.0,1.0,1.0,True,True,True,True,False,False,12.0
+67,2026-05-02,Comercial Gama,SAL REFINADO 1KG CX6,CX,6,14,False,pareamento,14.0,1.0,1.0,True,True,True,True,False,False,6.0
+67,2026-05-02,Comercial Gama,ACUCAR REFINADO DOCE VALE 1KG C/24,FD,24,12,False,pareamento,12.0,1.0,1.0,True,True,True,True,False,False,24.0
+68,2026-05-05,Laticinios Delta,AC REF DOCE VALE 1KG C/6,FD,6,12,False,pareamento,12.0,1.0,1.0,True,True,True,True,False,False,6.0
+68,2026-05-05,Laticinios Delta,REFRI COLA 2L PET,FD,12,3,False,memoria,3.0,1.0,1.0,True,True,True,True,False,False,
+68,2026-05-05,Laticinios Delta,LUVA DESCARTAVEL NITRILICA CAIXA,PCT,1,1004,True,sem_sugestao,,0.225,0.225,,,False,False,False,False,
+68,2026-05-05,Laticinios Delta,FORMA 30CM 24X,FD,24,1003,True,sem_sugestao,,0.0,0.0,,,False,False,False,True,24.0
+68,2026-05-05,Laticinios Delta,AGUA MIN C/ GAS 500ML PET C/24,FD,24,8,False,ambigua,,1.0,1.0,False,True,False,False,False,True,24.0
+68,2026-05-05,Laticinios Delta,MEL 280G POTE,UN,1,1001,True,sem_sugestao,,0.0,0.0,,,False,False,False,True,
+68,2026-05-05,Laticinios Delta,BISCOITO POLVILHO 100G CX24,FD,24,33,False,pareamento,33.0,1.0,1.0,True,True,True,True,False,False,24.0
+68,2026-05-05,Laticinios Delta,REFRI GUARANA 350ML LT,CX,6,4,False,pareamento,4.0,1.0,1.0,True,True,True,True,False,False,
+68,2026-05-05,Laticinios Delta,BISC MAISENA 350G,FD,24,32,False,memoria,32.0,1.0,1.0,True,True,True,True,False,False,
+69,2026-05-08,Mercantil Zeta,GRANOLA TRADICIONAL CAMPO BOM 800G,UN,1,1000,True,memoria,1000.0,1.0,0.0,,,True,True,False,True,
+69,2026-05-08,Mercantil Zeta,BISC 100G C/24,CX,24,33,False,pareamento,33.0,0.75,0.75,True,True,True,True,False,False,24.0
+69,2026-05-08,Mercantil Zeta,BISC CREAM CRACKER DOCE 400G,FD,6,30,False,pareamento,30.0,1.0,1.0,True,True,True,True,False,False,
+69,2026-05-08,Mercantil Zeta,FERM QUIM PO 100G CX24,FD,24,20,False,pareamento,20.0,1.0,1.0,True,True,True,True,False,False,24.0
+69,2026-05-08,Mercantil Zeta,SAL REF 1KG,UN,1,14,False,memoria,14.0,1.0,1.0,True,True,True,True,False,False,
+69,2026-05-08,Mercantil Zeta,LEITE INTEG SERRA AZUL 1L CAIXA 12X,FD,12,23,False,pareamento,23.0,1.0,1.0,True,True,True,True,False,False,12.0
+69,2026-05-08,Mercantil Zeta,MANT C/ SAL 200G C/12,CX,12,22,False,pareamento,22.0,1.0,1.0,True,True,True,True,False,False,12.0
+69,2026-05-08,Mercantil Zeta,SUCO LAR SERRA 1L CAIXA C/12,FD,12,6,False,pareamento,6.0,1.0,1.0,True,True,True,True,False,False,12.0
+69,2026-05-08,Mercantil Zeta,BISC 100G,FD,6,33,False,pareamento,33.0,0.75,0.75,True,True,True,True,False,False,
+69,2026-05-08,Mercantil Zeta,AC DOCE VALE 1KG,FD,6,12,False,pareamento,12.0,1.0,1.0,True,True,True,True,False,False,
+69,2026-05-08,Mercantil Zeta,OLEO SOJA 900ML 24X,CX,24,15,False,pareamento,15.0,0.917,0.917,True,True,True,True,False,False,24.0
+69,2026-05-08,Mercantil Zeta,BISC RECH CHOC 120G CX24,CX,24,31,False,pareamento,31.0,1.0,1.0,True,True,True,True,False,False,24.0
+70,2026-05-10,Laticinios Delta,SACOLA PLASTICA BRANCA 40X50 PACOTE CX6,FD,6,35,False,pareamento,35.0,1.0,1.0,True,True,True,True,False,False,6.0
+70,2026-05-10,Laticinios Delta,SUCO LARANJA AZUL 1L CAIXA C/12,CX,12,6,False,pareamento,6.0,1.0,1.0,True,True,True,True,False,False,12.0
+70,2026-05-10,Laticinios Delta,GUARDANAPO DE PAPEL 1000 PCT,PCT,1,37,False,pareamento,37.0,0.85,0.85,True,True,True,True,False,False,
+70,2026-05-10,Laticinios Delta,LEITE UHT SERRA AZUL 1L CAIXA,UN,1,23,False,ambigua,,1.0,1.0,True,True,False,False,False,True,
+70,2026-05-10,Laticinios Delta,GRANOLA TRADICIONAL BOM 800G,UN,1,1000,True,sem_sugestao,,0.0,0.0,,,False,False,False,True,
+70,2026-05-10,Laticinios Delta,REFRIGERANTE ZERO 200ML VD,UN,1,1,False,pareamento,1.0,1.0,1.0,True,True,True,True,False,False,
+70,2026-05-10,Laticinios Delta,OLEO SOJA 900ML 12X,CX,12,15,False,pareamento,15.0,0.917,0.917,True,True,True,True,False,False,12.0
+70,2026-05-10,Laticinios Delta,GUARDANAPO PAPEL 1000 FOLHAS PACOTE,CX,6,37,False,pareamento,37.0,1.0,1.0,True,True,True,True,False,False,
+70,2026-05-10,Laticinios Delta,REFR COLA ZERO 200ML VD C/6,FD,6,1,False,pareamento,1.0,1.0,1.0,True,True,True,True,False,False,6.0
+70,2026-05-10,Laticinios Delta,FORMA ALUMINIO RETANGULAR 30CM,PCT,1,1003,True,memoria,1003.0,1.0,0.0,,,True,True,False,True,
+70,2026-05-10,Laticinios Delta,MANT C/ SAL 200G,UN,1,22,False,memoria,22.0,1.0,1.0,True,True,True,True,False,False,
+70,2026-05-10,Laticinios Delta,LEITE DESN SERRA AZUL 1L CAIXA CX24,FD,24,24,False,pareamento,24.0,1.0,1.0,True,True,True,True,False,False,24.0
+71,2026-05-11,Mercantil Zeta,MEL 280G POTE,CX,6,1001,True,sem_sugestao,,0.0,0.0,,,False,False,False,True,
+71,2026-05-11,Mercantil Zeta,BISC MAISENA 350G,CX,24,32,False,memoria,32.0,1.0,1.0,True,True,True,True,False,False,
+71,2026-05-11,Mercantil Zeta,REFR COLA 2L PET CX12,CX,12,3,False,pareamento,3.0,1.0,1.0,True,True,True,True,False,False,12.0
+71,2026-05-11,Mercantil Zeta,CREME LEITE SERRA AZUL 200G 24X,CX,24,17,False,pareamento,17.0,1.0,1.0,True,True,True,True,False,False,24.0
+71,2026-05-11,Mercantil Zeta,REFRI GUAR 350ML,UN,1,4,False,pareamento,4.0,0.917,0.917,True,True,True,True,False,False,
+71,2026-05-11,Mercantil Zeta,CREME DE AZUL 200G,UN,1,17,False,pareamento,17.0,0.75,0.75,True,True,True,True,False,False,
+71,2026-05-11,Mercantil Zeta,CREME LEITE SERRA 200G C/6,CX,6,17,False,pareamento,17.0,1.0,1.0,True,True,True,True,False,False,6.0
+71,2026-05-11,Mercantil Zeta,REQ CREM 200G CX12,CX,12,26,False,pareamento,26.0,1.0,1.0,True,True,True,True,False,False,12.0
+71,2026-05-11,Mercantil Zeta,QUEIJO FRESCAL 500G,FD,12,27,False,pareamento,27.0,0.917,0.917,True,True,True,True,False,False,
+71,2026-05-11,Mercantil Zeta,OLEO SOJA 900ML PET,UN,1,15,False,pareamento,15.0,1.0,1.0,True,True,True,True,False,False,
+71,2026-05-11,Mercantil Zeta,AGUA MINERAL S/ GAS 500ML PET CX12,FD,12,7,False,ambigua,,1.0,1.0,True,True,False,False,False,True,12.0
+71,2026-05-11,Mercantil Zeta,SACOLA PLASTICA 40X50,PCT,1,35,False,sem_sugestao,,0.5,0.5,True,True,False,False,False,False,
+71,2026-05-11,Mercantil Zeta,CREME DE LEITE SERRA 200G,UN,1,17,False,pareamento,17.0,1.0,1.0,True,True,True,True,False,False,
+71,2026-05-11,Mercantil Zeta,ACHOC PO DOCE VALE 400G,PCT,1,10,False,memoria,10.0,1.0,1.0,True,True,True,True,False,False,
+72,2026-05-12,Atacado Beta,FARINHA TRIGO TIPO 1 CAMPO BOM 1KG,UN,1,11,False,pareamento,11.0,1.0,1.0,True,True,True,True,False,False,
+72,2026-05-12,Atacado Beta,CHOC PO 50% CACAU 200G,CX,12,18,False,pareamento,18.0,1.0,1.0,True,True,True,True,False,False,
+72,2026-05-12,Atacado Beta,BOLACHA AGUA SAL 400G,PCT,1,34,False,memoria,34.0,1.0,1.0,True,True,True,True,False,False,
+72,2026-05-12,Atacado Beta,MARG CREMOSA C/ SAL 500G POTE 6X,FD,6,21,False,pareamento,21.0,1.0,1.0,True,True,True,True,False,False,6.0
+72,2026-05-12,Atacado Beta,FERMENTO QUIMICO PO 100G,UN,1,20,False,pareamento,20.0,1.0,1.0,True,True,True,True,False,False,
+72,2026-05-12,Atacado Beta,LEITE DESN UHT SERRA AZUL 1L CAIXA,UN,1,24,False,ambigua,,1.0,1.0,False,True,False,False,False,True,
+72,2026-05-12,Atacado Beta,AGUA C/ GAS 500ML PET 6X,CX,6,8,False,pareamento,8.0,1.0,1.0,True,True,True,True,False,False,6.0
+72,2026-05-12,Atacado Beta,FERMENTO BIOLOGICO SECO 125G,FD,12,19,False,pareamento,19.0,1.0,1.0,True,True,True,True,False,False,
+72,2026-05-12,Atacado Beta,REFRIGERANTE COLA 2L PET,CX,6,3,False,memoria,3.0,1.0,1.0,True,True,True,True,False,False,
+72,2026-05-12,Atacado Beta,GELEIA MORANGO DOCE VALE 320G,UN,1,1002,True,sem_sugestao,,0.0,0.0,,,False,False,False,True,
+72,2026-05-12,Atacado Beta,REFRIGERANTE GUAR 2L PET,CX,24,5,False,pareamento,5.0,1.0,1.0,True,True,True,True,False,False,
+73,2026-05-14,Mercantil Zeta,COPO DESCARTAVEL 200ML PACOTE,PCT,1,36,False,pareamento,36.0,1.0,1.0,True,True,True,True,False,False,
+73,2026-05-14,Mercantil Zeta,REQ CREMOSO 200G C/24,CX,24,26,False,pareamento,26.0,1.0,1.0,True,True,True,True,False,False,24.0
+73,2026-05-14,Mercantil Zeta,BISC CREAM CRACKER DOCE 400G 24X,FD,24,30,False,pareamento,30.0,1.0,1.0,True,True,True,True,False,False,24.0
+73,2026-05-14,Mercantil Zeta,BISC 400G,CX,24,30,False,sem_sugestao,,0.45,0.45,True,True,False,False,False,False,
+73,2026-05-14,Mercantil Zeta,FERM SECO 125G,PCT,1,19,False,pareamento,19.0,0.917,0.917,True,True,True,True,False,False,
+73,2026-05-14,Mercantil Zeta,REFRIGERANTE GUAR 2L,PCT,1,5,False,pareamento,5.0,0.917,0.917,True,True,True,True,False,False,
+73,2026-05-14,Mercantil Zeta,AC REF VALE 1KG,PCT,1,12,False,memoria,12.0,1.0,1.0,True,True,True,True,False,False,
+74,2026-05-16,Embalagens Epsilon,COPO DESCARTAVEL 200ML PACOTE C/6,CX,6,36,False,pareamento,36.0,1.0,1.0,True,True,True,True,False,False,6.0
+74,2026-05-16,Embalagens Epsilon,BOLACHA AGUA SAL 400G,PCT,1,34,False,memoria,34.0,1.0,1.0,True,True,True,True,False,False,
+74,2026-05-16,Embalagens Epsilon,ACHOCOLATADO EM PO DOCE VALE 400G,PCT,1,10,False,memoria,10.0,1.0,1.0,True,True,True,True,False,False,
+74,2026-05-16,Embalagens Epsilon,FARINHA TRIGO TIPO 1 BOM 1KG,UN,1,11,False,pareamento,11.0,1.0,1.0,True,True,True,True,False,False,
+74,2026-05-16,Embalagens Epsilon,REFRIGERANTE COLA 2L PET,UN,1,3,False,memoria,3.0,1.0,1.0,True,True,True,True,False,False,
+74,2026-05-16,Embalagens Epsilon,REFRIGERANTE COLA 350ML LATA,UN,1,2,False,pareamento,2.0,1.0,1.0,True,True,True,True,False,False,
+74,2026-05-16,Embalagens Epsilon,SACOLA PLASTICA BRANCA 40X50 PCT CX24,CX,24,35,False,pareamento,35.0,1.0,1.0,True,True,True,True,False,False,24.0
+74,2026-05-16,Embalagens Epsilon,AGUA MIN S/ GAS 500ML PET,FD,24,7,False,memoria,7.0,1.0,1.0,True,True,True,True,False,True,
+74,2026-05-16,Embalagens Epsilon,AGUA GAS 500ML,UN,1,7,False,ambigua,,0.65,0.65,True,True,False,False,False,True,
+74,2026-05-16,Embalagens Epsilon,LEITE DESN UHT SERRA AZUL 1L CAIXA,PCT,1,24,False,ambigua,,1.0,1.0,False,True,False,False,False,True,
+75,2026-05-18,Distribuidora Alfa,REFR COLA 2L PET,PCT,1,3,False,memoria,3.0,1.0,1.0,True,True,True,True,False,False,
+75,2026-05-18,Distribuidora Alfa,COPO 200ML,PCT,1,36,False,pareamento,36.0,0.683,0.683,True,True,True,True,False,False,
+75,2026-05-18,Distribuidora Alfa,REFR COLA 350ML LT,FD,6,2,False,pareamento,2.0,1.0,1.0,True,True,True,True,False,False,
+75,2026-05-18,Distribuidora Alfa,LEITE UHT SERRA 1L CX24,CX,24,23,False,ambigua,,0.75,0.75,True,True,False,False,False,True,24.0
+75,2026-05-18,Distribuidora Alfa,GELEIA MORANGO VALE 320G,UN,1,1002,True,sem_sugestao,,0.0,0.0,,,False,False,False,True,
+75,2026-05-18,Distribuidora Alfa,AGUA MIN GAS 500ML,UN,1,8,False,ambigua,,0.85,0.85,False,True,False,False,False,True,
+76,2026-05-21,Embalagens Epsilon,MANTEIGA C/ SAL 200G,PCT,1,22,False,memoria,22.0,1.0,1.0,True,True,True,True,False,False,
+76,2026-05-21,Embalagens Epsilon,IOGURTE NAT 170G COPO,UN,1,25,False,memoria,25.0,1.0,1.0,True,True,True,True,False,False,
+76,2026-05-21,Embalagens Epsilon,CREME LEITE AZUL 200G,PCT,1,17,False,pareamento,17.0,1.0,1.0,True,True,True,True,False,False,
+76,2026-05-21,Embalagens Epsilon,BISCOITO CHOCOLATE 120G 12X,CX,12,31,False,pareamento,31.0,0.917,0.917,True,True,True,True,False,False,12.0
+76,2026-05-21,Embalagens Epsilon,FERMENTO QUIM PO 100G,UN,1,20,False,pareamento,20.0,1.0,1.0,True,True,True,True,False,False,
+76,2026-05-21,Embalagens Epsilon,BISCOITO RECH CHOC 120G,FD,6,31,False,pareamento,31.0,1.0,1.0,True,True,True,True,False,False,
+76,2026-05-21,Embalagens Epsilon,AC REF DOCE VALE 1KG,CX,6,12,False,memoria,12.0,1.0,1.0,True,True,True,True,False,False,
+76,2026-05-21,Embalagens Epsilon,AGUA MIN S/ GAS 500ML PET,FD,6,7,False,memoria,7.0,1.0,1.0,True,True,True,True,False,True,
+76,2026-05-21,Embalagens Epsilon,REFRIGERANTE GUAR 2L PET CX6,CX,6,5,False,pareamento,5.0,1.0,1.0,True,True,True,True,False,False,6.0
+76,2026-05-21,Embalagens Epsilon,AGUA MINERAL C/ GAS 500ML PET,PCT,1,8,False,ambigua,,1.0,1.0,False,True,False,False,False,True,
+76,2026-05-21,Embalagens Epsilon,GRANOLA TRADICIONAL CAMPO BOM 800G,CX,24,1000,True,memoria,1000.0,1.0,0.0,,,True,True,False,True,
+76,2026-05-21,Embalagens Epsilon,AGUA MINERAL S/ GAS 500ML PET,PCT,1,7,False,ambigua,,1.0,1.0,True,True,False,False,False,True,
+76,2026-05-21,Embalagens Epsilon,REFRIGERANTE GUAR 350ML LT C/12,FD,12,4,False,pareamento,4.0,1.0,1.0,True,True,True,True,False,False,12.0
+76,2026-05-21,Embalagens Epsilon,AC REF DOCE VALE 1KG,CX,24,12,False,memoria,12.0,1.0,1.0,True,True,True,True,False,False,
+77,2026-05-24,Comercial Gama,SACOLA PLASTICA BRANCA 40X50,FD,12,35,False,pareamento,35.0,0.75,0.75,True,True,True,True,False,False,
+77,2026-05-24,Comercial Gama,AGUA MINERAL C/ GAS 500ML PET C/24,FD,24,8,False,ambigua,,1.0,1.0,False,True,False,False,False,True,24.0
+77,2026-05-24,Comercial Gama,MEL PURO 280G POTE,UN,1,1001,True,memoria,1001.0,1.0,0.0,,,True,True,False,True,
+77,2026-05-24,Comercial Gama,GUARDANAPO DE PAPEL 1000 FOLHAS PACOTE,PCT,1,37,False,pareamento,37.0,1.0,1.0,True,True,True,True,False,False,
+77,2026-05-24,Comercial Gama,CAFE TORRADO MOIDO CAMPO BOM 500G PACOTE,UN,1,9,False,memoria,9.0,1.0,1.0,True,True,True,True,False,False,
+77,2026-05-24,Comercial Gama,MANTEIGA C/ SAL 200G CX6,FD,6,22,False,pareamento,22.0,1.0,1.0,True,True,True,True,False,False,6.0
+77,2026-05-24,Comercial Gama,FARINHA TRG TIPO 1 CAMPO BOM 1KG,UN,1,11,False,pareamento,11.0,1.0,1.0,True,True,True,True,False,False,
+77,2026-05-24,Comercial Gama,REFRI GUAR 350ML LATA 24X,FD,24,4,False,pareamento,4.0,1.0,1.0,True,True,True,True,False,False,24.0
+77,2026-05-24,Comercial Gama,GUARDANAPO PAPEL 1000 FOLHAS PACOTE CX6,CX,6,37,False,pareamento,37.0,1.0,1.0,True,True,True,True,False,False,6.0
+78,2026-05-25,Atacado Beta,ACHOCOLATADO PO DOCE VALE 400G,PCT,1,10,False,memoria,10.0,1.0,1.0,True,True,True,True,False,False,
+78,2026-05-25,Atacado Beta,OLEO SOJA 900ML PET CX6,FD,6,15,False,pareamento,15.0,1.0,1.0,True,True,True,True,False,False,6.0
+78,2026-05-25,Atacado Beta,OLEO 900ML PET,PCT,1,15,False,pareamento,15.0,1.0,1.0,True,True,True,True,False,False,
+78,2026-05-25,Atacado Beta,BOLACHA AGUA SAL 400G,PCT,1,34,False,memoria,34.0,1.0,1.0,True,True,True,True,False,False,
+78,2026-05-25,Atacado Beta,BISC RECHEADO CHOCOLATE 120G,PCT,1,31,False,pareamento,31.0,1.0,1.0,True,True,True,True,False,False,
+78,2026-05-25,Atacado Beta,REFRIGERANTE GUAR 350ML LATA,PCT,1,4,False,pareamento,4.0,1.0,1.0,True,True,True,True,False,False,
+78,2026-05-25,Atacado Beta,LEITE INTEGRAL UHT SERRA AZUL 1L CAIXA,UN,1,23,False,ambigua,,1.0,1.0,True,True,False,False,False,True,
+79,2026-05-26,Laticinios Delta,AC 5KG CX24,CX,24,13,False,pareamento,13.0,0.75,0.75,True,True,True,True,False,False,24.0
+79,2026-05-26,Laticinios Delta,FERMENTO BIOLOGICO SECO 125G,UN,1,19,False,pareamento,19.0,1.0,1.0,True,True,True,True,False,False,
+79,2026-05-26,Laticinios Delta,COPO DESCARTAVEL 200ML PCT 6X,CX,6,36,False,pareamento,36.0,1.0,1.0,True,True,True,True,False,False,6.0
+79,2026-05-26,Laticinios Delta,OLEO DE SOJA 900ML,FD,12,15,False,pareamento,15.0,0.917,0.917,True,True,True,True,False,False,
+79,2026-05-26,Laticinios Delta,SUCO LAR AZUL 1L CAIXA,FD,24,6,False,pareamento,6.0,1.0,1.0,True,True,True,True,False,False,
+79,2026-05-26,Laticinios Delta,COPO DESCARTAVEL 200ML PACOTE C/6,FD,6,36,False,pareamento,36.0,1.0,1.0,True,True,True,True,False,False,6.0
+79,2026-05-26,Laticinios Delta,PRES COZIDO FAT 200G CX12,FD,12,28,False,pareamento,28.0,1.0,1.0,True,True,True,True,False,False,12.0
+79,2026-05-26,Laticinios Delta,BOLACHA AGUA SAL 400G,PCT,1,34,False,memoria,34.0,1.0,1.0,True,True,True,True,False,False,
+79,2026-05-26,Laticinios Delta,FERMENTO QUIM PO 100G CX12,CX,12,20,False,pareamento,20.0,1.0,1.0,True,True,True,True,False,False,12.0
+79,2026-05-26,Laticinios Delta,LEITE INTEG UHT SERRA AZUL 1L CAIXA 6X,CX,6,23,False,ambigua,,1.0,1.0,True,True,False,False,False,True,6.0
+80,2026-05-28,Mercantil Zeta,FERM BIOL SECO 125G,PCT,1,19,False,memoria,19.0,1.0,1.0,True,True,True,True,False,False,
+80,2026-05-28,Mercantil Zeta,FERMENTO QUIMICO PO 100G 12X,FD,12,20,False,pareamento,20.0,1.0,1.0,True,True,True,True,False,False,12.0
+80,2026-05-28,Mercantil Zeta,PRES FAT 200G C/24,CX,24,28,False,pareamento,28.0,0.917,0.917,True,True,True,True,False,False,24.0
+80,2026-05-28,Mercantil Zeta,FERM QUIM PO 100G,UN,1,20,False,memoria,20.0,1.0,1.0,True,True,True,True,False,False,
+80,2026-05-28,Mercantil Zeta,LEITE INTEG UHT SERRA AZUL 1L CAIXA,FD,12,23,False,memoria,23.0,1.0,1.0,True,True,True,True,False,True,
+80,2026-05-28,Mercantil Zeta,AC CRISTAL 5KG,FD,12,13,False,pareamento,13.0,1.0,1.0,True,True,True,True,False,False,
+80,2026-05-28,Mercantil Zeta,OLEO DE SOJA 900ML PET C/6,CX,6,15,False,pareamento,15.0,1.0,1.0,True,True,True,True,False,False,6.0
+80,2026-05-28,Mercantil Zeta,QUEIJO MUSS FAT 200G,FD,24,29,False,pareamento,29.0,1.0,1.0,True,True,True,True,False,False,
+80,2026-05-28,Mercantil Zeta,BISCOITO POLVILHO 100G 6X,CX,6,33,False,pareamento,33.0,1.0,1.0,True,True,True,True,False,False,6.0
+80,2026-05-28,Mercantil Zeta,MEL PURO 280G POTE,CX,6,1001,True,sem_sugestao,,0.0,0.0,,,False,False,False,True,
+81,2026-05-30,Embalagens Epsilon,QUEIJO MINAS FRESCAL 500G C/12,CX,12,27,False,pareamento,27.0,1.0,1.0,True,True,True,True,False,False,12.0
+81,2026-05-30,Embalagens Epsilon,GUARDANAPO PAPEL 1000 FOLHAS PACOTE,UN,1,37,False,pareamento,37.0,1.0,1.0,True,True,True,True,False,False,
+81,2026-05-30,Embalagens Epsilon,QUEIJO MINAS FRESCAL 500G CX24,CX,24,27,False,pareamento,27.0,1.0,1.0,True,True,True,True,False,False,24.0
+81,2026-05-30,Embalagens Epsilon,CAFE MOIDO CAMPO 500G PACOTE,CX,24,9,False,pareamento,9.0,1.0,1.0,True,True,True,True,False,False,
+81,2026-05-30,Embalagens Epsilon,IOGURTE 170G COPO 24X,FD,24,25,False,pareamento,25.0,1.0,1.0,True,True,True,True,False,False,24.0
+81,2026-05-30,Embalagens Epsilon,GUARDANAPO PAPEL 1000 FOLHAS PCT CX24,CX,24,37,False,pareamento,37.0,1.0,1.0,True,True,True,True,False,False,24.0
+82,2026-05-31,Distribuidora Alfa,IOGURTE NATURAL 170G COPO CX24,CX,24,25,False,pareamento,25.0,1.0,1.0,True,True,True,True,False,False,24.0
+82,2026-05-31,Distribuidora Alfa,MARG SAL 500G POTE,UN,1,21,False,pareamento,21.0,0.95,0.95,True,True,True,True,False,False,
+82,2026-05-31,Distribuidora Alfa,FAR TRG TIPO 1 CAMPO BOM 1KG,PCT,1,11,False,memoria,11.0,1.0,1.0,True,True,True,True,False,False,
+82,2026-05-31,Distribuidora Alfa,SAL 1KG,UN,1,14,False,pareamento,14.0,0.75,0.75,True,True,True,True,False,False,
+82,2026-05-31,Distribuidora Alfa,AGUA MIN 500ML PET,FD,12,8,False,ambigua,,0.95,0.95,False,True,False,False,False,True,
+82,2026-05-31,Distribuidora Alfa,SACOLA PLASTICA BRANCA 40X50,UN,1,35,False,memoria,35.0,1.0,0.75,True,True,True,True,False,False,
+82,2026-05-31,Distribuidora Alfa,OLEO SOJA 900ML PET,CX,6,15,False,memoria,15.0,1.0,1.0,True,True,True,True,False,False,
+82,2026-05-31,Distribuidora Alfa,CAFE TORRADO CAMPO 500G PCT,PCT,1,9,False,pareamento,9.0,1.0,1.0,True,True,True,True,False,False,
+83,2026-06-02,Mercantil Zeta,REFR COLA ZERO 200ML VD 6X,FD,6,1,False,pareamento,1.0,1.0,1.0,True,True,True,True,False,False,6.0
+83,2026-06-02,Mercantil Zeta,LEITE CONDENSADO DOCE VALE 395G,PCT,1,16,False,pareamento,16.0,1.0,1.0,True,True,True,True,False,False,
+83,2026-06-02,Mercantil Zeta,MARG CREMOSA C/ SAL 500G POTE CX6,FD,6,21,False,pareamento,21.0,1.0,1.0,True,True,True,True,False,False,6.0
+83,2026-06-02,Mercantil Zeta,AC REF VALE 1KG,PCT,1,12,False,memoria,12.0,1.0,1.0,True,True,True,True,False,False,
+83,2026-06-02,Mercantil Zeta,QUEIJO MUSS 200G 6X,FD,6,29,False,pareamento,29.0,0.917,0.917,True,True,True,True,False,False,6.0
+83,2026-06-02,Mercantil Zeta,AC 5KG CX24,CX,24,13,False,pareamento,13.0,0.75,0.75,True,True,True,True,False,False,24.0
+83,2026-06-02,Mercantil Zeta,SACOLA PLASTICA BRANCA 40X50,PCT,1,35,False,pareamento,35.0,0.75,0.75,True,True,True,True,False,False,
+84,2026-06-03,Mercantil Zeta,MEL PURO 280G POTE 24X,CX,24,1001,True,memoria,1001.0,1.0,0.0,,,True,True,False,True,24.0
+84,2026-06-03,Mercantil Zeta,REQUEIJAO CREM 200G,UN,1,26,False,memoria,26.0,1.0,1.0,True,True,True,True,False,False,
+84,2026-06-03,Mercantil Zeta,BISC MAISENA 350G 12X,CX,12,32,False,pareamento,32.0,1.0,1.0,True,True,True,True,False,False,12.0
+84,2026-06-03,Mercantil Zeta,IOGURTE NAT 170G COPO C/6,CX,6,25,False,pareamento,25.0,1.0,1.0,True,True,True,True,False,False,6.0
+84,2026-06-03,Mercantil Zeta,BISC CREAM CRACKER VALE 400G CX6,FD,6,30,False,memoria,30.0,1.0,1.0,True,True,True,True,False,False,6.0
+84,2026-06-03,Mercantil Zeta,COPO DESCARTAVEL 200ML,PCT,1,36,False,pareamento,36.0,1.0,1.0,True,True,True,True,False,False,
+84,2026-06-03,Mercantil Zeta,IOGURTE NATURAL 170G COPO,PCT,1,25,False,pareamento,25.0,1.0,1.0,True,True,True,True,False,False,
+84,2026-06-03,Mercantil Zeta,IOGURTE NAT 170G COPO,UN,1,25,False,memoria,25.0,1.0,1.0,True,True,True,True,False,False,
+84,2026-06-03,Mercantil Zeta,SUCO DE LAR SERRA AZUL 1L CAIXA,FD,6,6,False,pareamento,6.0,1.0,1.0,True,True,True,True,False,False,
+84,2026-06-03,Mercantil Zeta,FERM QUIM PO 100G CX24,FD,24,20,False,memoria,20.0,1.0,1.0,True,True,True,True,False,False,24.0
+84,2026-06-03,Mercantil Zeta,SAL REF 1KG,PCT,1,14,False,memoria,14.0,1.0,1.0,True,True,True,True,False,False,
+84,2026-06-03,Mercantil Zeta,BISC RECHEADO 120G 6X,CX,6,31,False,pareamento,31.0,0.917,0.917,True,True,True,True,False,False,6.0
+85,2026-06-05,Laticinios Delta,GELEIA DE MORANGO DOCE VALE 320G CX12,FD,12,1002,True,sem_sugestao,,0.0,0.0,,,False,False,False,True,12.0
+85,2026-06-05,Laticinios Delta,SUCO LAR SERRA 1L CAIXA,UN,1,6,False,pareamento,6.0,1.0,1.0,True,True,True,True,False,False,
+85,2026-06-05,Laticinios Delta,REFR COLA ZERO 200ML VD,PCT,1,1,False,memoria,1.0,1.0,1.0,True,True,True,True,False,False,
+85,2026-06-05,Laticinios Delta,QUEIJO MINAS FRESCAL 500G,PCT,1,27,False,memoria,27.0,1.0,1.0,True,True,True,True,False,False,
+85,2026-06-05,Laticinios Delta,BISCOITO 350G 12X,CX,12,32,False,pareamento,32.0,0.75,0.75,True,True,True,True,False,False,12.0
+85,2026-06-05,Laticinios Delta,MARGARINA CREMOSA C/ SAL 500G POTE C/6,CX,6,21,False,pareamento,21.0,1.0,1.0,True,True,True,True,False,False,6.0
+86,2026-06-06,Distribuidora Alfa,AC DOCE VALE 1KG,UN,1,12,False,pareamento,12.0,1.0,1.0,True,True,True,True,False,False,
+86,2026-06-06,Distribuidora Alfa,QUEIJO MUSS FAT 200G C/6,FD,6,29,False,pareamento,29.0,1.0,1.0,True,True,True,True,False,False,6.0
+86,2026-06-06,Distribuidora Alfa,LUVA CAIXA,PCT,1,1004,True,sem_sugestao,,0.267,0.267,,,False,False,False,False,
+86,2026-06-06,Distribuidora Alfa,BISC MAISENA 350G 6X,CX,6,32,False,pareamento,32.0,1.0,1.0,True,True,True,True,False,False,6.0
+86,2026-06-06,Distribuidora Alfa,COPO DESCARTAVEL 200ML C/12,FD,12,36,False,pareamento,36.0,1.0,1.0,True,True,True,True,False,False,12.0
+86,2026-06-06,Distribuidora Alfa,REFR 350ML LATA,PCT,1,4,False,ambigua,,1.0,1.0,False,True,False,False,False,True,
+86,2026-06-06,Distribuidora Alfa,LEITE CONDENSADO DOCE VALE 395G CX12,FD,12,16,False,pareamento,16.0,1.0,1.0,True,True,True,True,False,False,12.0
+86,2026-06-06,Distribuidora Alfa,REQUEIJAO CREMOSO 200G C/24,FD,24,26,False,pareamento,26.0,1.0,1.0,True,True,True,True,False,False,24.0
+86,2026-06-06,Distribuidora Alfa,LEITE INTEG UHT SERRA AZUL 1L CAIXA C/24,CX,24,23,False,ambigua,,1.0,1.0,True,True,False,False,False,True,24.0
+87,2026-06-09,Comercial Gama,SUCO LAR SERRA AZUL 1L CAIXA,PCT,1,6,False,pareamento,6.0,1.0,1.0,True,True,True,True,False,False,
+87,2026-06-09,Comercial Gama,BISCOITO RECHEADO CHOCOLATE 120G,PCT,1,31,False,pareamento,31.0,1.0,1.0,True,True,True,True,False,False,
+87,2026-06-09,Comercial Gama,SAL REFINADO 1KG,PCT,1,14,False,memoria,14.0,1.0,1.0,True,True,True,True,False,False,
+87,2026-06-09,Comercial Gama,AGUA MINERAL GAS 500ML PET,PCT,1,8,False,ambigua,,1.0,1.0,False,True,False,False,False,True,
+87,2026-06-09,Comercial Gama,SUCO LAR SERRA AZUL 1L CAIXA,CX,24,6,False,memoria,6.0,1.0,1.0,True,True,True,True,False,False,
+87,2026-06-09,Comercial Gama,GUARDANAPO PAPEL 1000 FOLHAS PACOTE,FD,24,37,False,memoria,37.0,1.0,1.0,True,True,True,True,False,False,
+87,2026-06-09,Comercial Gama,BISCOITO MAISENA 350G 6X,FD,6,32,False,pareamento,32.0,1.0,1.0,True,True,True,True,False,False,6.0
+87,2026-06-09,Comercial Gama,LUVA DESCARTAVEL NITRILICA CAIXA,PCT,1,1004,True,sem_sugestao,,0.225,0.225,,,False,False,False,False,
+87,2026-06-09,Comercial Gama,LUVA DESCARTAVEL NITRILICA CAIXA,CX,12,1004,True,memoria,1004.0,1.0,0.225,,,True,True,False,False,
+87,2026-06-09,Comercial Gama,BISCOITO CREAM CRACKER DOCE VALE 400G CX6,FD,6,30,False,pareamento,30.0,1.0,1.0,True,True,True,True,False,False,6.0
+87,2026-06-09,Comercial Gama,LEITE DESN UHT SERRA AZUL 1L CAIXA,PCT,1,24,False,ambigua,,1.0,1.0,False,True,False,False,False,True,
+87,2026-06-09,Comercial Gama,MEL PURO 280G POTE,PCT,1,1001,True,memoria,1001.0,1.0,0.0,,,True,True,False,True,
+88,2026-06-10,Laticinios Delta,CHOCOLATE EM PO 50% CACAU 200G,UN,1,18,False,pareamento,18.0,1.0,1.0,True,True,True,True,False,False,
+88,2026-06-10,Laticinios Delta,REFRI COLA 200ML VIDRO 6X,CX,6,1,False,pareamento,1.0,1.0,1.0,True,True,True,True,False,False,6.0
+88,2026-06-10,Laticinios Delta,OLEO SOJA 900ML PET,CX,6,15,False,memoria,15.0,1.0,1.0,True,True,True,True,False,False,
+88,2026-06-10,Laticinios Delta,FAR TRG TIPO 1 CAMPO 1KG,PCT,1,11,False,pareamento,11.0,1.0,1.0,True,True,True,True,False,False,
+88,2026-06-10,Laticinios Delta,SUCO SERRA AZUL 1L CAIXA 6X,CX,6,6,False,pareamento,6.0,1.0,1.0,True,True,True,True,False,False,6.0
+88,2026-06-10,Laticinios Delta,IOGURTE NAT 170G COPO 6X,CX,6,25,False,pareamento,25.0,1.0,1.0,True,True,True,True,False,False,6.0
+88,2026-06-10,Laticinios Delta,PRESUNTO COZIDO FAT 200G,UN,1,28,False,memoria,28.0,1.0,1.0,True,True,True,True,False,False,
+88,2026-06-10,Laticinios Delta,FERM QUIM 100G CX24,CX,24,20,False,pareamento,20.0,0.917,0.917,True,True,True,True,False,False,24.0
+88,2026-06-10,Laticinios Delta,AGUA S/ GAS 500ML PET,UN,1,7,False,pareamento,7.0,1.0,1.0,True,True,True,True,False,False,
+88,2026-06-10,Laticinios Delta,GRANOLA TRADICIONAL CAMPO BOM 800G C/6,FD,6,1000,True,memoria,1000.0,1.0,0.0,,,True,True,False,True,6.0
+89,2026-06-12,Laticinios Delta,LEITE INTEG UHT SERRA 1L CX12,CX,12,23,False,pareamento,23.0,0.917,0.917,True,True,True,True,False,False,12.0
+89,2026-06-12,Laticinios Delta,GELEIA MORANGO DOCE VALE 320G,UN,1,1002,True,sem_sugestao,,0.0,0.0,,,False,False,False,True,
+89,2026-06-12,Laticinios Delta,REFR 350ML LT,PCT,1,2,False,ambigua,,1.0,1.0,True,True,False,False,False,True,
+89,2026-06-12,Laticinios Delta,PRES COZIDO FATIADO 200G,CX,12,28,False,pareamento,28.0,1.0,1.0,True,True,True,True,False,False,
+89,2026-06-12,Laticinios Delta,BISC POLVILHO 100G,UN,1,33,False,pareamento,33.0,1.0,1.0,True,True,True,True,False,False,
+89,2026-06-12,Laticinios Delta,AC REFINADO DOCE VALE 1KG C/6,FD,6,12,False,pareamento,12.0,1.0,1.0,True,True,True,True,False,False,6.0
+90,2026-06-13,Laticinios Delta,ACHOCOLATADO PO 400G,UN,1,10,False,pareamento,10.0,0.75,0.75,True,True,True,True,False,False,
+90,2026-06-13,Laticinios Delta,PRESUNTO COZIDO FAT 200G 24X,CX,24,28,False,pareamento,28.0,1.0,1.0,True,True,True,True,False,False,24.0
+90,2026-06-13,Laticinios Delta,FAR TRG TIPO 1 CAMPO BOM 1KG,CX,12,11,False,pareamento,11.0,1.0,1.0,True,True,True,True,False,False,
+90,2026-06-13,Laticinios Delta,FERM BIOL SECO 125G,UN,1,19,False,memoria,19.0,1.0,1.0,True,True,True,True,False,False,
+90,2026-06-13,Laticinios Delta,QUEIJO MINAS FRESCAL 500G,FD,12,27,False,memoria,27.0,1.0,1.0,True,True,True,True,False,False,
+90,2026-06-13,Laticinios Delta,PRESUNTO COZIDO FAT 200G,UN,1,28,False,memoria,28.0,1.0,1.0,True,True,True,True,False,False,
+90,2026-06-13,Laticinios Delta,FARINHA TRG TIPO 1 CAMPO BOM 1KG,CX,12,11,False,memoria,11.0,1.0,1.0,True,True,True,True,False,False,
+90,2026-06-13,Laticinios Delta,SUCO LAR SERRA AZUL 1L CX6,CX,6,6,False,pareamento,6.0,1.0,1.0,True,True,True,True,False,False,6.0
+90,2026-06-13,Laticinios Delta,AGUA MIN C/ GAS 500ML PET,FD,24,8,False,ambigua,,1.0,1.0,False,True,False,False,False,True,
+90,2026-06-13,Laticinios Delta,REFRIGERANTE ZERO 200ML VIDRO C/6,FD,6,1,False,pareamento,1.0,1.0,1.0,True,True,True,True,False,False,6.0
+91,2026-06-14,Distribuidora Alfa,QUEIJO FRESCAL 500G,UN,1,27,False,pareamento,27.0,0.917,0.917,True,True,True,True,False,False,
+91,2026-06-14,Distribuidora Alfa,BISC CREAM DOCE VALE 400G CX6,CX,6,30,False,pareamento,30.0,1.0,1.0,True,True,True,True,False,False,6.0
+91,2026-06-14,Distribuidora Alfa,BOLACHA AGUA SAL 400G,PCT,1,34,False,memoria,34.0,1.0,1.0,True,True,True,True,False,False,
+91,2026-06-14,Distribuidora Alfa,SACOLA PLASTICA 40X50 PCT 24X,FD,24,35,False,pareamento,35.0,0.85,0.85,True,True,True,True,False,False,24.0
+91,2026-06-14,Distribuidora Alfa,MARG CREMOSA C/ 500G POTE,FD,24,21,False,pareamento,21.0,1.0,1.0,True,True,True,True,False,False,
+91,2026-06-14,Distribuidora Alfa,AGUA MIN C/ GAS 500ML PET,UN,1,8,False,memoria,8.0,1.0,1.0,False,True,True,True,False,True,
+91,2026-06-14,Distribuidora Alfa,LEITE INTEG SERRA AZUL 1L CAIXA,FD,6,23,False,pareamento,23.0,1.0,1.0,True,True,True,True,False,False,
+91,2026-06-14,Distribuidora Alfa,REFR COLA 350ML LATA,FD,6,2,False,pareamento,2.0,1.0,1.0,True,True,True,True,False,False,
+91,2026-06-14,Distribuidora Alfa,SAL 1KG 12X,FD,12,14,False,pareamento,14.0,0.75,0.75,True,True,True,True,False,False,12.0
+92,2026-06-15,Distribuidora Alfa,BISCOITO CREAM CRACKER VALE 400G,PCT,1,30,False,pareamento,30.0,1.0,1.0,True,True,True,True,False,False,
+92,2026-06-15,Distribuidora Alfa,CAFE TORRADO MOIDO CAMPO BOM 500G PCT,UN,1,9,False,memoria,9.0,1.0,1.0,True,True,True,True,False,False,
+92,2026-06-15,Distribuidora Alfa,PRES COZIDO FATIADO 200G,FD,6,28,False,memoria,28.0,1.0,1.0,True,True,True,True,False,False,
+92,2026-06-15,Distribuidora Alfa,REFR GUAR 2L PET,FD,6,5,False,pareamento,5.0,1.0,1.0,True,True,True,True,False,False,
+92,2026-06-15,Distribuidora Alfa,REFR 2L PET CX6,CX,6,5,False,ambigua,,1.0,1.0,False,True,False,False,False,True,6.0
+92,2026-06-15,Distribuidora Alfa,REFRI COLA ZERO 200ML,FD,24,1,False,pareamento,1.0,1.0,1.0,True,True,True,True,False,False,
+92,2026-06-15,Distribuidora Alfa,IOGURTE NAT 170G,FD,6,25,False,pareamento,25.0,0.917,0.917,True,True,True,True,False,False,
+92,2026-06-15,Distribuidora Alfa,ACHOC EM PO DOCE VALE 400G,PCT,1,10,False,pareamento,10.0,1.0,1.0,True,True,True,True,False,False,
+92,2026-06-15,Distribuidora Alfa,ACUCAR CRISTAL 5KG CX6,FD,6,13,False,pareamento,13.0,1.0,1.0,True,True,True,True,False,False,6.0
+92,2026-06-15,Distribuidora Alfa,QUEIJO MINAS 500G 6X,CX,6,27,False,pareamento,27.0,0.917,0.917,True,True,True,True,False,False,6.0
+92,2026-06-15,Distribuidora Alfa,SAL REF 1KG,UN,1,14,False,memoria,14.0,1.0,1.0,True,True,True,True,False,False,
+92,2026-06-15,Distribuidora Alfa,COPO 200ML PCT,UN,1,36,False,pareamento,36.0,1.0,1.0,True,True,True,True,False,False,
+92,2026-06-15,Distribuidora Alfa,LEITE DESNATADO UHT SERRA 1L,PCT,1,24,False,pareamento,24.0,0.917,0.917,True,True,True,True,False,False,
+92,2026-06-15,Distribuidora Alfa,PRES COZIDO FAT 200G,PCT,1,28,False,memoria,28.0,1.0,1.0,True,True,True,True,False,False,
+93,2026-06-17,Comercial Gama,SAL REFINADO 1KG,UN,1,14,False,memoria,14.0,1.0,1.0,True,True,True,True,False,False,
+93,2026-06-17,Comercial Gama,BOLACHA AGUA SAL 400G CX24,CX,24,34,False,pareamento,34.0,1.0,1.0,True,True,True,True,False,False,24.0
+93,2026-06-17,Comercial Gama,AGUA MIN C/ GAS 500ML PET C/12,CX,12,8,False,ambigua,,1.0,1.0,False,True,False,False,False,True,12.0
+93,2026-06-17,Comercial Gama,AGUA MINERAL C/ 500ML PET,PCT,1,8,False,pareamento,8.0,1.0,1.0,True,True,True,True,False,False,
+93,2026-06-17,Comercial Gama,REFRI COLA 350ML LATA,UN,1,2,False,pareamento,2.0,1.0,1.0,True,True,True,True,False,False,
+93,2026-06-17,Comercial Gama,CREME DE LEITE SERRA 200G,UN,1,17,False,pareamento,17.0,1.0,1.0,True,True,True,True,False,False,
+93,2026-06-17,Comercial Gama,BISCOITO DE POLVILHO 100G,FD,6,33,False,pareamento,33.0,1.0,1.0,True,True,True,True,False,False,
+93,2026-06-17,Comercial Gama,BISCOITO POLVILHO 100G,UN,1,33,False,pareamento,33.0,1.0,1.0,True,True,True,True,False,False,
+93,2026-06-17,Comercial Gama,BISCOITO RECHEADO CHOCOLATE 120G 12X,CX,12,31,False,pareamento,31.0,1.0,1.0,True,True,True,True,False,False,12.0
+93,2026-06-17,Comercial Gama,IOGURTE NATURAL 170G COPO 6X,FD,6,25,False,pareamento,25.0,1.0,1.0,True,True,True,True,False,False,6.0
+94,2026-06-19,Atacado Beta,LEITE INTEGRAL SERRA AZUL 1L CAIXA,FD,6,23,False,pareamento,23.0,1.0,1.0,True,True,True,True,False,False,
+94,2026-06-19,Atacado Beta,CREME DE LEITE SERRA AZUL 200G,UN,1,17,False,pareamento,17.0,1.0,1.0,True,True,True,True,False,False,
+94,2026-06-19,Atacado Beta,FORMA ALUMINIO RETANGULAR 30CM,UN,1,1003,True,memoria,1003.0,1.0,0.0,,,True,True,False,True,
+94,2026-06-19,Atacado Beta,REFRIGERANTE COLA ZERO 200ML C/12,FD,12,1,False,pareamento,1.0,1.0,1.0,True,True,True,True,False,False,12.0
+94,2026-06-19,Atacado Beta,REFRI GUAR 350ML LATA,UN,1,4,False,pareamento,4.0,1.0,1.0,True,True,True,True,False,False,
+94,2026-06-19,Atacado Beta,CAFE TORRADO CAMPO BOM 500G PCT,PCT,1,9,False,pareamento,9.0,1.0,1.0,True,True,True,True,False,False,
+94,2026-06-19,Atacado Beta,GUARDANAPO PAPEL 1000 FOLHAS PCT,PCT,1,37,False,memoria,37.0,1.0,1.0,True,True,True,True,False,False,
+94,2026-06-19,Atacado Beta,BISC MAISENA 350G,UN,1,32,False,pareamento,32.0,1.0,1.0,True,True,True,True,False,False,
+94,2026-06-19,Atacado Beta,PRES 200G,UN,1,28,False,pareamento,28.0,0.583,0.583,True,True,True,True,False,False,
+95,2026-06-22,Comercial Gama,FERMENTO BIOLOGICO SECO 125G C/24,FD,24,19,False,pareamento,19.0,1.0,1.0,True,True,True,True,False,False,24.0
+95,2026-06-22,Comercial Gama,MARGARINA CREMOSA C/ SAL 500G POTE,UN,1,21,False,memoria,21.0,1.0,1.0,True,True,True,True,False,False,
+95,2026-06-22,Comercial Gama,REFRI COLA 350ML LATA CX12,CX,12,2,False,pareamento,2.0,1.0,1.0,True,True,True,True,False,False,12.0
+95,2026-06-22,Comercial Gama,FERMENTO EM PO 100G C/6,CX,6,20,False,pareamento,20.0,0.917,0.917,True,True,True,True,False,False,6.0
+95,2026-06-22,Comercial Gama,MEL PURO 280G POTE C/6,CX,6,1001,True,sem_sugestao,,0.0,0.0,,,False,False,False,True,6.0
+95,2026-06-22,Comercial Gama,REFRIGERANTE GUARANA 2L PET CX24,FD,24,5,False,pareamento,5.0,1.0,1.0,True,True,True,True,False,False,24.0
+95,2026-06-22,Comercial Gama,MARGARINA CREMOSA C/ SAL 500G POTE,PCT,1,21,False,memoria,21.0,1.0,1.0,True,True,True,True,False,False,
+95,2026-06-22,Comercial Gama,GUARDANAPO PAPEL 1000 FOLHAS PACOTE 12X,CX,12,37,False,pareamento,37.0,1.0,1.0,True,True,True,True,False,False,12.0
+95,2026-06-22,Comercial Gama,GRANOLA TRADICIONAL CAMPO BOM 800G,PCT,1,1000,True,memoria,1000.0,1.0,0.0,,,True,True,False,True,
+95,2026-06-22,Comercial Gama,LEITE CONDENSADO DOCE VALE 395G 24X,FD,24,16,False,pareamento,16.0,1.0,1.0,True,True,True,True,False,False,24.0
+95,2026-06-22,Comercial Gama,PRESUNTO COZIDO FATIADO 200G C/6,FD,6,28,False,memoria,28.0,1.0,1.0,True,True,True,True,False,False,6.0
+95,2026-06-22,Comercial Gama,REFRI GUAR 2L PET,PCT,1,5,False,pareamento,5.0,1.0,1.0,True,True,True,True,False,False,
+95,2026-06-22,Comercial Gama,CAFE TORRADO CAMPO BOM 500G PACOTE C/24,FD,24,9,False,pareamento,9.0,1.0,1.0,True,True,True,True,False,False,24.0
+96,2026-06-25,Laticinios Delta,COPO DESCARTAVEL 200ML PACOTE,FD,12,36,False,pareamento,36.0,1.0,1.0,True,True,True,True,False,False,
+96,2026-06-25,Laticinios Delta,MANT C/ SAL 200G 12X,CX,12,22,False,pareamento,22.0,1.0,1.0,True,True,True,True,False,False,12.0
+96,2026-06-25,Laticinios Delta,LEITE DESN UHT AZUL 1L CAIXA 12X,FD,12,24,False,pareamento,24.0,1.0,1.0,True,True,True,True,False,False,12.0
+96,2026-06-25,Laticinios Delta,CAFE CAMPO BOM 500G PCT,PCT,1,9,False,pareamento,9.0,1.0,1.0,True,True,True,True,False,False,
+96,2026-06-25,Laticinios Delta,GELEIA MORANGO DOCE VALE 320G,PCT,1,1002,True,memoria,1002.0,1.0,0.0,,,True,True,False,True,
+96,2026-06-25,Laticinios Delta,FERM QUIM PO 100G,FD,12,20,False,pareamento,20.0,1.0,1.0,True,True,True,True,False,False,
+96,2026-06-25,Laticinios Delta,REFR COLA ZERO 200ML VD,PCT,1,1,False,memoria,1.0,1.0,1.0,True,True,True,True,False,False,
+96,2026-06-25,Laticinios Delta,BISCOITO DE POLVILHO 100G 12X,FD,12,33,False,pareamento,33.0,1.0,1.0,True,True,True,True,False,False,12.0
+96,2026-06-25,Laticinios Delta,LEITE COND DOCE VALE 395G C/12,CX,12,16,False,pareamento,16.0,1.0,1.0,True,True,True,True,False,False,12.0
+96,2026-06-25,Laticinios Delta,ACHOC PO DOCE VALE 400G,UN,1,10,False,pareamento,10.0,1.0,1.0,True,True,True,True,False,False,
+96,2026-06-25,Laticinios Delta,FERM SECO 125G,UN,1,19,False,pareamento,19.0,0.917,0.917,True,True,True,True,False,False,
+96,2026-06-25,Laticinios Delta,LUVA DESCARTAVEL NITRILICA CAIXA,PCT,1,1004,True,memoria,1004.0,1.0,0.225,,,True,True,False,False,
+96,2026-06-25,Laticinios Delta,LEITE INTEGRAL UHT SERRA AZUL 1L CAIXA 6X,CX,6,23,False,ambigua,,1.0,1.0,True,True,False,False,False,True,6.0
+96,2026-06-25,Laticinios Delta,REQ CREM 200G,UN,1,26,False,pareamento,26.0,1.0,1.0,True,True,True,True,False,False,
+97,2026-06-27,Atacado Beta,LEITE DESNATADO UHT SERRA AZUL 1L CAIXA,PCT,1,24,False,ambigua,,1.0,1.0,False,True,False,False,False,True,
+97,2026-06-27,Atacado Beta,AC REFINADO DOCE 1KG,PCT,1,12,False,pareamento,12.0,1.0,1.0,True,True,True,True,False,False,
+97,2026-06-27,Atacado Beta,FERM QUIM PO 100G CX6,CX,6,20,False,pareamento,20.0,1.0,1.0,True,True,True,True,False,False,6.0
+97,2026-06-27,Atacado Beta,FERMENTO QUIMICO PO 100G,UN,1,20,False,memoria,20.0,1.0,1.0,True,True,True,True,False,False,
+97,2026-06-27,Atacado Beta,SAL REFINADO 1KG,CX,24,14,False,pareamento,14.0,1.0,1.0,True,True,True,True,False,False,
+97,2026-06-27,Atacado Beta,AGUA MINERAL GAS 500ML PET CX12,CX,12,7,False,ambigua,,1.0,1.0,True,True,False,False,False,True,12.0
+97,2026-06-27,Atacado Beta,SAL REF 1KG,PCT,1,14,False,memoria,14.0,1.0,1.0,True,True,True,True,False,False,
+97,2026-06-27,Atacado Beta,GELEIA MORANGO DOCE VALE 320G 12X,FD,12,1002,True,sem_sugestao,,0.0,0.0,,,False,False,False,True,12.0
+97,2026-06-27,Atacado Beta,CHOCOLATE PO 50% CACAU 200G CX12,FD,12,18,False,pareamento,18.0,1.0,1.0,True,True,True,True,False,False,12.0
+97,2026-06-27,Atacado Beta,REFR GUAR 2L PET C/24,CX,24,5,False,pareamento,5.0,1.0,1.0,True,True,True,True,False,False,24.0
+98,2026-06-28,Laticinios Delta,ACHOCOLATADO PO DOCE VALE 400G C/6,CX,6,10,False,pareamento,10.0,1.0,1.0,True,True,True,True,False,False,6.0
+98,2026-06-28,Laticinios Delta,ACHOC DOCE VALE 400G,UN,1,10,False,pareamento,10.0,1.0,1.0,True,True,True,True,False,False,
+98,2026-06-28,Laticinios Delta,BISC MAISENA 350G,UN,1,32,False,memoria,32.0,1.0,1.0,True,True,True,True,False,False,
+98,2026-06-28,Laticinios Delta,LEITE COND DOCE VALE 395G,CX,24,16,False,pareamento,16.0,1.0,1.0,True,True,True,True,False,False,
+98,2026-06-28,Laticinios Delta,SUCO LAR SERRA AZUL 1L CAIXA,CX,6,6,False,pareamento,6.0,1.0,1.0,True,True,True,True,False,False,
+98,2026-06-28,Laticinios Delta,REFRIGERANTE GUAR 350ML LT,PCT,1,4,False,pareamento,4.0,1.0,1.0,True,True,True,True,False,False,
+98,2026-06-28,Laticinios Delta,BISC POLVILHO 100G,CX,12,33,False,memoria,33.0,1.0,1.0,True,True,True,True,False,False,
+98,2026-06-28,Laticinios Delta,CAFE TORRADO MOIDO CAMPO BOM 500G PCT,FD,12,9,False,pareamento,9.0,1.0,1.0,True,True,True,True,False,False,
+98,2026-06-28,Laticinios Delta,LEITE CONDENSADO DOCE VALE 395G,UN,1,16,False,pareamento,16.0,1.0,1.0,True,True,True,True,False,False,
+98,2026-06-28,Laticinios Delta,MARG CREMOSA C/ SAL 500G POTE 12X,FD,12,21,False,pareamento,21.0,1.0,1.0,True,True,True,True,False,False,12.0
+98,2026-06-28,Laticinios Delta,BISCOITO CREAM CRACKER DOCE VALE 400G C/24,CX,24,30,False,pareamento,30.0,1.0,1.0,True,True,True,True,False,False,24.0
+98,2026-06-28,Laticinios Delta,FORMA ALUMINIO RETANGULAR 30CM 24X,CX,24,1003,True,sem_sugestao,,0.0,0.0,,,False,False,False,True,24.0
+98,2026-06-28,Laticinios Delta,FORMA DE ALUMINIO 30CM,CX,12,1003,True,sem_sugestao,,0.0,0.0,,,False,False,False,True,
+98,2026-06-28,Laticinios Delta,REFR COLA 2L PET CX6,CX,6,3,False,pareamento,3.0,1.0,1.0,True,True,True,True,False,False,6.0
+99,2026-06-29,Comercial Gama,MARGARINA CREMOSA C/ SAL 500G POTE,PCT,1,21,False,memoria,21.0,1.0,1.0,True,True,True,True,False,False,
+99,2026-06-29,Comercial Gama,ACHOCOLATADO PO DOCE VALE 400G,PCT,1,10,False,memoria,10.0,1.0,1.0,True,True,True,True,False,False,
+99,2026-06-29,Comercial Gama,PRES COZIDO FAT 200G,FD,24,28,False,pareamento,28.0,1.0,1.0,True,True,True,True,False,False,
+99,2026-06-29,Comercial Gama,BISCOITO CREAM CRACKER DOCE VALE 400G C/12,CX,12,30,False,pareamento,30.0,1.0,1.0,True,True,True,True,False,False,12.0
+99,2026-06-29,Comercial Gama,MARGARINA CREMOSA C/ SAL 500G POTE,PCT,1,21,False,memoria,21.0,1.0,1.0,True,True,True,True,False,False,
+99,2026-06-29,Comercial Gama,LEITE INTEGRAL UHT SERRA AZUL 1L CAIXA 6X,CX,6,23,False,ambigua,,1.0,1.0,True,True,False,False,False,True,6.0
+99,2026-06-29,Comercial Gama,BISCOITO POLVILHO 100G,FD,12,33,False,memoria,33.0,1.0,1.0,True,True,True,True,False,False,
+99,2026-06-29,Comercial Gama,FERMENTO BIOLOGICO SECO 125G CX6,FD,6,19,False,pareamento,19.0,1.0,1.0,True,True,True,True,False,False,6.0
+99,2026-06-29,Comercial Gama,REFRIGERANTE COLA 2L PET,FD,24,3,False,memoria,3.0,1.0,1.0,True,True,True,True,False,False,
+99,2026-06-29,Comercial Gama,FARINHA DE TRIGO TIPO 1 CAMPO BOM 1KG CX6,FD,6,11,False,pareamento,11.0,1.0,1.0,True,True,True,True,False,False,6.0
+99,2026-06-29,Comercial Gama,GELEIA MORANGO DOCE VALE 320G C/6,CX,6,1002,True,sem_sugestao,,0.0,0.0,,,False,False,False,True,6.0
+100,2026-07-01,Atacado Beta,FERMENTO BIOLOGICO SECO 125G,UN,1,19,False,memoria,19.0,1.0,1.0,True,True,True,True,False,False,
+100,2026-07-01,Atacado Beta,PRESUNTO COZIDO FAT 200G CX12,FD,12,28,False,pareamento,28.0,1.0,1.0,True,True,True,True,False,False,12.0
+100,2026-07-01,Atacado Beta,BISC POLVILHO 100G C/6,FD,6,33,False,pareamento,33.0,1.0,1.0,True,True,True,True,False,False,6.0
+100,2026-07-01,Atacado Beta,LEITE DESN UHT AZUL 1L CAIXA C/6,CX,6,24,False,pareamento,24.0,1.0,1.0,True,True,True,True,False,False,6.0
+100,2026-07-01,Atacado Beta,LEITE INTEGRAL UHT SERRA 1L CAIXA,PCT,1,23,False,pareamento,23.0,1.0,1.0,True,True,True,True,False,False,
+100,2026-07-01,Atacado Beta,FERMENTO QUIM PO 100G,PCT,1,20,False,pareamento,20.0,1.0,1.0,True,True,True,True,False,False,
+100,2026-07-01,Atacado Beta,FERM QUIMICO EM 100G C/12,FD,12,20,False,pareamento,20.0,0.917,0.917,True,True,True,True,False,False,12.0
+100,2026-07-01,Atacado Beta,GUARDANAPO DE PAPEL 1000 FOLHAS PCT,UN,1,37,False,pareamento,37.0,1.0,1.0,True,True,True,True,False,False,
+100,2026-07-01,Atacado Beta,IOGURTE NAT 170G,PCT,1,25,False,pareamento,25.0,0.917,0.917,True,True,True,True,False,False,
+100,2026-07-01,Atacado Beta,ACHOCOLATADO PO DOCE VALE 400G CX12,CX,12,10,False,pareamento,10.0,1.0,1.0,True,True,True,True,False,False,12.0
+100,2026-07-01,Atacado Beta,SUCO DE LAR SERRA AZUL 1L CAIXA,CX,24,6,False,pareamento,6.0,1.0,1.0,True,True,True,True,False,False,
+100,2026-07-01,Atacado Beta,QUEIJO MUSSARELA FATIADO 200G C/12,CX,12,29,False,pareamento,29.0,1.0,1.0,True,True,True,True,False,False,12.0
+101,2026-07-03,Embalagens Epsilon,LEITE DESN UHT SERRA AZUL 1L CAIXA CX6,CX,6,24,False,ambigua,,1.0,1.0,False,True,False,False,False,True,6.0
+101,2026-07-03,Embalagens Epsilon,BOLACHA SAL 400G 12X,CX,12,34,False,pareamento,34.0,0.917,0.917,True,True,True,True,False,False,12.0
+101,2026-07-03,Embalagens Epsilon,ACHOCOLATADO EM PO DOCE VALE 400G C/24,CX,24,10,False,pareamento,10.0,1.0,1.0,True,True,True,True,False,False,24.0
+101,2026-07-03,Embalagens Epsilon,ACUCAR CRISTAL 5KG,PCT,1,13,False,pareamento,13.0,1.0,1.0,True,True,True,True,False,False,
+101,2026-07-03,Embalagens Epsilon,REFR GUARANA 350ML LATA C/24,CX,24,4,False,pareamento,4.0,1.0,1.0,True,True,True,True,False,False,24.0
+101,2026-07-03,Embalagens Epsilon,BISCOITO CREAM CRACKER DOCE VALE 400G CX6,CX,6,30,False,pareamento,30.0,1.0,1.0,True,True,True,True,False,False,6.0
+101,2026-07-03,Embalagens Epsilon,BISCOITO CREAM CRACKER DOCE VALE 400G C/12,CX,12,30,False,pareamento,30.0,1.0,1.0,True,True,True,True,False,False,12.0
+102,2026-07-05,Embalagens Epsilon,BISC POLVILHO 100G,PCT,1,33,False,pareamento,33.0,1.0,1.0,True,True,True,True,False,False,
+102,2026-07-05,Embalagens Epsilon,REFR COLA 2L PET,CX,6,3,False,pareamento,3.0,1.0,1.0,True,True,True,True,False,False,
+102,2026-07-05,Embalagens Epsilon,QUEIJO MUSS FAT 200G CX6,CX,6,29,False,pareamento,29.0,1.0,1.0,True,True,True,True,False,False,6.0
+102,2026-07-05,Embalagens Epsilon,COPO DESCARTAVEL 200ML 24X,FD,24,36,False,pareamento,36.0,1.0,1.0,True,True,True,True,False,False,24.0
+102,2026-07-05,Embalagens Epsilon,REFRIGERANTE 350ML LT,PCT,1,4,False,ambigua,,1.0,1.0,False,True,False,False,False,True,
+102,2026-07-05,Embalagens Epsilon,PRESUNTO FAT 200G,UN,1,28,False,memoria,28.0,1.0,0.917,True,True,True,True,False,False,
+102,2026-07-05,Embalagens Epsilon,SACOLA PLASTICA BRANCA 40X50 PCT CX24,FD,24,35,False,memoria,35.0,1.0,1.0,True,True,True,True,False,False,24.0
+102,2026-07-05,Embalagens Epsilon,BOLACHA AGUA SAL 400G,UN,1,34,False,memoria,34.0,1.0,1.0,True,True,True,True,False,False,
+102,2026-07-05,Embalagens Epsilon,CHOC PO 50% CACAU 200G,UN,1,18,False,memoria,18.0,1.0,1.0,True,True,True,True,False,False,
+102,2026-07-05,Embalagens Epsilon,LEITE COND DOCE VALE 395G C/6,CX,6,16,False,pareamento,16.0,1.0,1.0,True,True,True,True,False,False,6.0
+102,2026-07-05,Embalagens Epsilon,FERM BIOLOGICO SECO 125G,UN,1,19,False,pareamento,19.0,1.0,1.0,True,True,True,True,False,False,
+102,2026-07-05,Embalagens Epsilon,FORMA ALUMINIO RETANGULAR 30CM,PCT,1,1003,True,memoria,1003.0,1.0,0.0,,,True,True,False,True,
+102,2026-07-05,Embalagens Epsilon,QUEIJO MUSS FAT 200G 24X,FD,24,29,False,pareamento,29.0,1.0,1.0,True,True,True,True,False,False,24.0
+103,2026-07-06,Comercial Gama,REFR COLA 2L PET C/6,CX,6,3,False,pareamento,3.0,1.0,1.0,True,True,True,True,False,False,6.0
+103,2026-07-06,Comercial Gama,GELEIA MORANGO DOCE 320G,UN,1,1002,True,sem_sugestao,,0.0,0.0,,,False,False,False,True,
+103,2026-07-06,Comercial Gama,LEITE CONDENSADO DOCE VALE 395G,PCT,1,16,False,pareamento,16.0,1.0,1.0,True,True,True,True,False,False,
+103,2026-07-06,Comercial Gama,FARINHA TRIGO TIPO 1 CAMPO BOM 1KG 24X,CX,24,11,False,pareamento,11.0,1.0,1.0,True,True,True,True,False,False,24.0
+103,2026-07-06,Comercial Gama,SUCO LARANJA SERRA AZUL 1L,PCT,1,6,False,pareamento,6.0,1.0,1.0,True,True,True,True,False,False,
+103,2026-07-06,Comercial Gama,SACOLA PLASTICA BRANCA 40X50 PACOTE 24X,FD,24,35,False,memoria,35.0,1.0,1.0,True,True,True,True,False,False,24.0
+103,2026-07-06,Comercial Gama,REFRIGERANTE GUAR 350ML LATA C/24,FD,24,4,False,pareamento,4.0,1.0,1.0,True,True,True,True,False,False,24.0
+103,2026-07-06,Comercial Gama,GUARDANAPO PAPEL 1000 FOLHAS PACOTE,UN,1,37,False,memoria,37.0,1.0,1.0,True,True,True,True,False,False,
+103,2026-07-06,Comercial Gama,REFRIGERANTE COLA 2L,UN,1,3,False,pareamento,3.0,0.917,0.917,True,True,True,True,False,False,
+103,2026-07-06,Comercial Gama,GRANOLA TRADICIONAL CAMPO BOM 800G,PCT,1,1000,True,memoria,1000.0,1.0,0.0,,,True,True,False,True,
+103,2026-07-06,Comercial Gama,BISCOITO MAISENA 350G C/12,CX,12,32,False,pareamento,32.0,1.0,1.0,True,True,True,True,False,False,12.0
+104,2026-07-08,Comercial Gama,CREME LEITE SERRA AZUL 200G CX6,FD,6,17,False,pareamento,17.0,1.0,1.0,True,True,True,True,False,False,6.0
+104,2026-07-08,Comercial Gama,LEITE DESNATADO UHT SERRA AZUL 1L CAIXA,CX,6,24,False,memoria,24.0,1.0,1.0,False,True,True,True,False,True,
+104,2026-07-08,Comercial Gama,LEITE DESNATADO UHT SERRA AZUL 1L CAIXA CX6,FD,6,24,False,ambigua,,1.0,1.0,False,True,False,False,False,True,6.0
+104,2026-07-08,Comercial Gama,BOLACHA AGUA SAL 400G,CX,24,34,False,memoria,34.0,1.0,1.0,True,True,True,True,False,False,
+104,2026-07-08,Comercial Gama,IOGURTE NATURAL 170G COPO,UN,1,25,False,memoria,25.0,1.0,1.0,True,True,True,True,False,False,
+104,2026-07-08,Comercial Gama,FARINHA TRIGO TIPO 1 CAMPO BOM 1KG,UN,1,11,False,pareamento,11.0,1.0,1.0,True,True,True,True,False,False,
+104,2026-07-08,Comercial Gama,FARINHA TRIGO TIPO 1 CAMPO BOM 1KG,PCT,1,11,False,memoria,11.0,1.0,1.0,True,True,True,True,False,False,
+104,2026-07-08,Comercial Gama,GELEIA MORANGO DOCE VALE 320G C/6,FD,6,1002,True,memoria,1002.0,1.0,0.0,,,True,True,False,True,6.0
+104,2026-07-08,Comercial Gama,REFRIGERANTE COLA 2L PET,CX,24,3,False,memoria,3.0,1.0,1.0,True,True,True,True,False,False,
+104,2026-07-08,Comercial Gama,REFRIGERANTE GUARANA 350ML LATA,PCT,1,4,False,pareamento,4.0,1.0,1.0,True,True,True,True,False,False,
+104,2026-07-08,Comercial Gama,AGUA MINERAL C/ GAS 500ML PET CX24,CX,24,8,False,ambigua,,1.0,1.0,False,True,False,False,False,True,24.0
+104,2026-07-08,Comercial Gama,COPO DESCARTAVEL 200ML PACOTE,FD,6,36,False,pareamento,36.0,1.0,1.0,True,True,True,True,False,False,
+104,2026-07-08,Comercial Gama,GELEIA MORANGO DOCE VALE 320G C/6,CX,6,1002,True,memoria,1002.0,1.0,0.0,,,True,True,False,True,6.0
+105,2026-07-11,Distribuidora Alfa,FORMA ALUMINIO RETANGULAR 30CM,PCT,1,1003,True,memoria,1003.0,1.0,0.0,,,True,True,False,True,
+105,2026-07-11,Distribuidora Alfa,FERM 100G,UN,1,20,False,pareamento,20.0,0.583,0.583,True,True,True,True,False,False,
+105,2026-07-11,Distribuidora Alfa,ACUCAR REF VALE 1KG CX12,CX,12,12,False,pareamento,12.0,1.0,1.0,True,True,True,True,False,False,12.0
+105,2026-07-11,Distribuidora Alfa,SAL REFINADO 1KG,PCT,1,14,False,pareamento,14.0,1.0,1.0,True,True,True,True,False,False,
+105,2026-07-11,Distribuidora Alfa,IOGURTE NAT 170G,PCT,1,25,False,memoria,25.0,1.0,0.917,True,True,True,True,False,False,
+105,2026-07-11,Distribuidora Alfa,GRANOLA TRADICIONAL CAMPO BOM 800G 12X,CX,12,1000,True,sem_sugestao,,0.0,0.0,,,False,False,False,True,12.0
+105,2026-07-11,Distribuidora Alfa,GELEIA DE MORANGO DOCE VALE 320G,UN,1,1002,True,sem_sugestao,,0.0,0.0,,,False,False,False,True,
+105,2026-07-11,Distribuidora Alfa,REFRI GUARANA 350ML LT CX24,FD,24,4,False,pareamento,4.0,1.0,1.0,True,True,True,True,False,False,24.0
+105,2026-07-11,Distribuidora Alfa,GELEIA DOCE 320G 6X,FD,6,1002,True,sem_sugestao,,0.0,0.0,,,False,False,False,True,6.0
+105,2026-07-11,Distribuidora Alfa,GUARDANAPO 1000 C/24,FD,24,37,False,sem_sugestao,,0.25,0.25,True,True,False,False,False,False,24.0
+106,2026-07-14,Comercial Gama,BISCOITO POLVILHO 100G,PCT,1,33,False,memoria,33.0,1.0,1.0,True,True,True,True,False,False,
+106,2026-07-14,Comercial Gama,SACOLA PLASTICA BRANCA 40X50 PCT,UN,1,35,False,pareamento,35.0,1.0,1.0,True,True,True,True,False,False,
+106,2026-07-14,Comercial Gama,REFRIGERANTE COLA 350ML LATA,UN,1,2,False,pareamento,2.0,1.0,1.0,True,True,True,True,False,False,
+106,2026-07-14,Comercial Gama,LEITE INTEGRAL UHT SERRA AZUL 1L CAIXA,PCT,1,23,False,ambigua,,1.0,1.0,True,True,False,False,False,True,
+106,2026-07-14,Comercial Gama,CREME LEITE AZUL 200G 6X,FD,6,17,False,pareamento,17.0,1.0,1.0,True,True,True,True,False,False,6.0
+106,2026-07-14,Comercial Gama,ACUCAR CRISTAL 5KG,PCT,1,13,False,memoria,13.0,1.0,1.0,True,True,True,True,False,False,
+106,2026-07-14,Comercial Gama,LEITE DESNATADO UHT SERRA AZUL 1L CAIXA,PCT,1,24,False,memoria,24.0,1.0,1.0,False,True,True,True,False,True,
+106,2026-07-14,Comercial Gama,PRESUNTO COZIDO FATIADO 200G,CX,24,28,False,memoria,28.0,1.0,1.0,True,True,True,True,False,False,
+106,2026-07-14,Comercial Gama,LEITE INTEGRAL UHT AZUL 1L CAIXA,PCT,1,23,False,memoria,23.0,1.0,1.0,True,True,True,True,False,False,
+106,2026-07-14,Comercial Gama,MEL PURO 280G POTE CX6,FD,6,1001,True,sem_sugestao,,0.0,0.0,,,False,False,False,True,6.0
+106,2026-07-14,Comercial Gama,REFRI GUARANA 350ML LATA CX12,CX,12,4,False,pareamento,4.0,1.0,1.0,True,True,True,True,False,False,12.0
+106,2026-07-14,Comercial Gama,BISC MAISENA 350G,FD,24,32,False,pareamento,32.0,1.0,1.0,True,True,True,True,False,False,
+106,2026-07-14,Comercial Gama,SAL REFINADO 1KG C/6,FD,6,14,False,pareamento,14.0,1.0,1.0,True,True,True,True,False,False,6.0
+107,2026-07-15,Laticinios Delta,SUCO DE LAR SERRA AZUL 1L CAIXA,UN,1,6,False,pareamento,6.0,1.0,1.0,True,True,True,True,False,False,
+107,2026-07-15,Laticinios Delta,SUCO DE LAR SERRA 1L CAIXA 12X,FD,12,6,False,pareamento,6.0,1.0,1.0,True,True,True,True,False,False,12.0
+107,2026-07-15,Laticinios Delta,CHOC PO 50% CACAU 200G,CX,12,18,False,pareamento,18.0,1.0,1.0,True,True,True,True,False,False,
+107,2026-07-15,Laticinios Delta,BISC 350G 6X,CX,6,32,False,pareamento,32.0,0.75,0.75,True,True,True,True,False,False,6.0
+107,2026-07-15,Laticinios Delta,BISC CREAM CRACKER DOCE VALE 400G,PCT,1,30,False,memoria,30.0,1.0,1.0,True,True,True,True,False,False,
+107,2026-07-15,Laticinios Delta,LEITE DESNATADO UHT SERRA AZUL 1L CAIXA,PCT,1,24,False,ambigua,,1.0,1.0,False,True,False,False,False,True,
+107,2026-07-15,Laticinios Delta,REFRIGERANTE GUAR 2L,PCT,1,5,False,pareamento,5.0,0.917,0.917,True,True,True,True,False,False,
+107,2026-07-15,Laticinios Delta,SUCO LAR SERRA AZUL 1L CAIXA 24X,FD,24,6,False,pareamento,6.0,1.0,1.0,True,True,True,True,False,False,24.0
+107,2026-07-15,Laticinios Delta,ACUCAR REF DOCE VALE 1KG C/12,FD,12,12,False,pareamento,12.0,1.0,1.0,True,True,True,True,False,False,12.0
+107,2026-07-15,Laticinios Delta,QUEIJO MUSS FAT 200G,UN,1,29,False,memoria,29.0,1.0,1.0,True,True,True,True,False,False,
+107,2026-07-15,Laticinios Delta,PRESUNTO COZIDO FAT 200G 6X,CX,6,28,False,pareamento,28.0,1.0,1.0,True,True,True,True,False,False,6.0
+108,2026-07-16,Laticinios Delta,GELEIA MORANGO DOCE VALE 320G,UN,1,1002,True,memoria,1002.0,1.0,0.0,,,True,True,False,True,
+108,2026-07-16,Laticinios Delta,CHOC EM PO 50% CACAU 200G,PCT,1,18,False,pareamento,18.0,1.0,1.0,True,True,True,True,False,False,
+108,2026-07-16,Laticinios Delta,FAR TRG TIPO 1 CAMPO BOM 1KG,UN,1,11,False,memoria,11.0,1.0,1.0,True,True,True,True,False,False,
+108,2026-07-16,Laticinios Delta,CHOC PO 50% CACAU 200G 12X,FD,12,18,False,pareamento,18.0,1.0,1.0,True,True,True,True,False,False,12.0
+108,2026-07-16,Laticinios Delta,REFRI COLA 350ML C/6,FD,6,2,False,pareamento,2.0,0.917,0.917,True,True,True,True,False,False,6.0
+108,2026-07-16,Laticinios Delta,MANT C/ SAL 200G,PCT,1,22,False,memoria,22.0,1.0,1.0,True,True,True,True,False,False,
+108,2026-07-16,Laticinios Delta,AGUA MIN 500ML PET,CX,6,7,False,ambigua,,0.95,0.95,True,True,False,False,False,True,
+108,2026-07-16,Laticinios Delta,MANT C/ SAL 200G C/24,CX,24,22,False,pareamento,22.0,1.0,1.0,True,True,True,True,False,False,24.0
+108,2026-07-16,Laticinios Delta,GUARDANAPO PAPEL 1000 FOLHAS PACOTE,UN,1,37,False,memoria,37.0,1.0,1.0,True,True,True,True,False,False,
+108,2026-07-16,Laticinios Delta,IOGURTE NAT 170G,PCT,1,25,False,pareamento,25.0,0.917,0.917,True,True,True,True,False,False,
+109,2026-07-18,Laticinios Delta,REFRI COLA 2L,UN,1,3,False,pareamento,3.0,0.917,0.917,True,True,True,True,False,False,
+109,2026-07-18,Laticinios Delta,SUCO LARANJA SERRA AZUL 1L CAIXA,UN,1,6,False,pareamento,6.0,1.0,1.0,True,True,True,True,False,False,
+109,2026-07-18,Laticinios Delta,LEITE COND DOCE 395G 6X,CX,6,16,False,pareamento,16.0,1.0,1.0,True,True,True,True,False,False,6.0
+109,2026-07-18,Laticinios Delta,FORMA ALUMINIO RETANGULAR 30CM,UN,1,1003,True,memoria,1003.0,1.0,0.0,,,True,True,False,True,
+109,2026-07-18,Laticinios Delta,CHOC PO 50% 200G,UN,1,18,False,pareamento,18.0,0.917,0.917,True,True,True,True,False,False,
+109,2026-07-18,Laticinios Delta,FAR TRG TIPO 1 CAMPO 1KG,UN,1,11,False,memoria,11.0,1.0,1.0,True,True,True,True,False,False,
+109,2026-07-18,Laticinios Delta,COPO 200ML PACOTE,UN,1,36,False,pareamento,36.0,1.0,1.0,True,True,True,True,False,False,
+109,2026-07-18,Laticinios Delta,REFR 350ML LT C/6,CX,6,2,False,ambigua,,1.0,1.0,True,True,False,False,False,True,6.0
+109,2026-07-18,Laticinios Delta,ACUCAR CRISTAL 5KG,UN,1,13,False,pareamento,13.0,1.0,1.0,True,True,True,True,False,False,
+109,2026-07-18,Laticinios Delta,SUCO LAR SERRA AZUL 1L CAIXA,PCT,1,6,False,memoria,6.0,1.0,1.0,True,True,True,True,False,False,
+109,2026-07-18,Laticinios Delta,QUEIJO MUSS FATIADO 200G,PCT,1,29,False,pareamento,29.0,1.0,1.0,True,True,True,True,False,False,
+109,2026-07-18,Laticinios Delta,AC REF DOCE VALE 1KG CX6,FD,6,12,False,pareamento,12.0,1.0,1.0,True,True,True,True,False,False,6.0
+109,2026-07-18,Laticinios Delta,CAFE TORRADO MOIDO BOM 500G PCT CX24,CX,24,9,False,pareamento,9.0,1.0,1.0,True,True,True,True,False,False,24.0
+110,2026-07-19,Comercial Gama,FARINHA TRG TIPO 1 CAMPO BOM 1KG 6X,CX,6,11,False,pareamento,11.0,1.0,1.0,True,True,True,True,False,False,6.0
+110,2026-07-19,Comercial Gama,FERMENTO BIOLOGICO SECO 125G C/6,CX,6,19,False,pareamento,19.0,1.0,1.0,True,True,True,True,False,False,6.0
+110,2026-07-19,Comercial Gama,MARG CREMOSA C/ SAL 500G POTE C/12,FD,12,21,False,pareamento,21.0,1.0,1.0,True,True,True,True,False,False,12.0
+110,2026-07-19,Comercial Gama,REFRIGERANTE COLA 350ML LATA C/12,CX,12,2,False,pareamento,2.0,1.0,1.0,True,True,True,True,False,False,12.0
+110,2026-07-19,Comercial Gama,IOGURTE NATURAL 170G COPO,UN,1,25,False,memoria,25.0,1.0,1.0,True,True,True,True,False,False,
+110,2026-07-19,Comercial Gama,BISCOITO RECHEADO CHOC 120G CX6,FD,6,31,False,pareamento,31.0,1.0,1.0,True,True,True,True,False,False,6.0
+110,2026-07-19,Comercial Gama,SACOLA PLASTICA BRANCA 40X50 PCT,UN,1,35,False,memoria,35.0,1.0,1.0,True,True,True,True,False,False,
+110,2026-07-19,Comercial Gama,COPO DESCARTAVEL 200ML PACOTE,UN,1,36,False,memoria,36.0,1.0,1.0,True,True,True,True,False,False,
+110,2026-07-19,Comercial Gama,FERMENTO BIOLOGICO SECO 125G 12X,FD,12,19,False,pareamento,19.0,1.0,1.0,True,True,True,True,False,False,12.0
+110,2026-07-19,Comercial Gama,OLEO SOJA 900ML PET,UN,1,15,False,memoria,15.0,1.0,1.0,True,True,True,True,False,False,
+110,2026-07-19,Comercial Gama,CAFE TORRADO MOIDO CAMPO BOM 500G PACOTE,UN,1,9,False,memoria,9.0,1.0,1.0,True,True,True,True,False,False,
+110,2026-07-19,Comercial Gama,ACUCAR REFINADO DOCE VALE 1KG,CX,6,12,False,pareamento,12.0,1.0,1.0,True,True,True,True,False,False,
+110,2026-07-19,Comercial Gama,SACOLA PLASTICA BRANCA 40X50 PACOTE,UN,1,35,False,pareamento,35.0,1.0,1.0,True,True,True,True,False,False,
+111,2026-07-21,Comercial Gama,BISCOITO RECH CHOC 120G,UN,1,31,False,pareamento,31.0,1.0,1.0,True,True,True,True,False,False,
+111,2026-07-21,Comercial Gama,AGUA MINERAL C/ 500ML PET,FD,6,8,False,memoria,8.0,1.0,1.0,True,True,True,True,False,False,
+111,2026-07-21,Comercial Gama,SAL REFINADO 1KG,PCT,1,14,False,memoria,14.0,1.0,1.0,True,True,True,True,False,False,
+111,2026-07-21,Comercial Gama,LEITE CONDENSADO DOCE VALE 395G,PCT,1,16,False,memoria,16.0,1.0,1.0,True,True,True,True,False,False,
+111,2026-07-21,Comercial Gama,SUCO DE LARANJA SERRA AZUL 1L CAIXA,UN,1,6,False,pareamento,6.0,1.0,1.0,True,True,True,True,False,False,
+111,2026-07-21,Comercial Gama,REQUEIJAO CREMOSO 200G CX6,FD,6,26,False,pareamento,26.0,1.0,1.0,True,True,True,True,False,False,6.0
+111,2026-07-21,Comercial Gama,SUCO DE LAR SERRA AZUL 1L CAIXA C/24,FD,24,6,False,pareamento,6.0,1.0,1.0,True,True,True,True,False,False,24.0
+111,2026-07-21,Comercial Gama,CHOCOLATE PO 50% CACAU 200G 12X,FD,12,18,False,memoria,18.0,1.0,1.0,True,True,True,True,False,False,12.0
+111,2026-07-21,Comercial Gama,REFRIGERANTE COLA 2L PET,UN,1,3,False,memoria,3.0,1.0,1.0,True,True,True,True,False,False,
+111,2026-07-21,Comercial Gama,REQUEIJAO CREMOSO 200G 12X,CX,12,26,False,pareamento,26.0,1.0,1.0,True,True,True,True,False,False,12.0
+112,2026-07-23,Laticinios Delta,REFRIGERANTE GUARANA 350ML LATA,PCT,1,4,False,pareamento,4.0,1.0,1.0,True,True,True,True,False,False,
+112,2026-07-23,Laticinios Delta,FAR TRIGO 1 BOM 1KG CX6,CX,6,11,False,pareamento,11.0,0.85,0.85,True,True,True,True,False,False,6.0
+112,2026-07-23,Laticinios Delta,QUEIJO MUSS FAT 200G 6X,CX,6,29,False,pareamento,29.0,1.0,1.0,True,True,True,True,False,False,6.0
+112,2026-07-23,Laticinios Delta,ACUCAR REF DOCE VALE 1KG,UN,1,12,False,pareamento,12.0,1.0,1.0,True,True,True,True,False,False,
+112,2026-07-23,Laticinios Delta,BOLACHA AGUA 400G CX12,CX,12,34,False,pareamento,34.0,0.917,0.917,True,True,True,True,False,False,12.0
+112,2026-07-23,Laticinios Delta,ACHOC PO DOCE VALE 400G C/6,CX,6,10,False,pareamento,10.0,1.0,1.0,True,True,True,True,False,False,6.0
+112,2026-07-23,Laticinios Delta,AGUA S/ GAS 500ML PET,UN,1,7,False,memoria,7.0,1.0,1.0,True,True,True,True,False,False,
+112,2026-07-23,Laticinios Delta,MARG CREMOSA C/ SAL 500G POTE,PCT,1,21,False,pareamento,21.0,1.0,1.0,True,True,True,True,False,False,
+113,2026-07-26,Comercial Gama,GELEIA DE MORANGO DOCE VALE 320G,UN,1,1002,True,sem_sugestao,,0.0,0.0,,,False,False,False,True,
+113,2026-07-26,Comercial Gama,SACOLA PLASTICA BRANCA 40X50 PACOTE,PCT,1,35,False,memoria,35.0,1.0,1.0,True,True,True,True,False,False,
+113,2026-07-26,Comercial Gama,MANT C/ SAL 200G,PCT,1,22,False,pareamento,22.0,1.0,1.0,True,True,True,True,False,False,
+113,2026-07-26,Comercial Gama,CHOCOLATE PO 50% CACAU 200G,CX,12,18,False,memoria,18.0,1.0,1.0,True,True,True,True,False,False,
+113,2026-07-26,Comercial Gama,BISCOITO POLVILHO 100G C/24,CX,24,33,False,pareamento,33.0,1.0,1.0,True,True,True,True,False,False,24.0
+113,2026-07-26,Comercial Gama,REFRIGERANTE GUARANA 2L PET,UN,1,5,False,memoria,5.0,1.0,1.0,True,True,True,True,False,False,
+113,2026-07-26,Comercial Gama,GUARDANAPO PAPEL 1000 FOLHAS PCT,PCT,1,37,False,memoria,37.0,1.0,1.0,True,True,True,True,False,False,
+113,2026-07-26,Comercial Gama,REFRI COLA 350ML LT,PCT,1,2,False,pareamento,2.0,1.0,1.0,True,True,True,True,False,False,
+114,2026-07-29,Laticinios Delta,IOGURTE NAT 170G COPO C/24,CX,24,25,False,pareamento,25.0,1.0,1.0,True,True,True,True,False,False,24.0
+114,2026-07-29,Laticinios Delta,BISC POLVILHO 100G,UN,1,33,False,memoria,33.0,1.0,1.0,True,True,True,True,False,False,
+114,2026-07-29,Laticinios Delta,QUEIJO MINAS FRESCAL 500G,UN,1,27,False,memoria,27.0,1.0,1.0,True,True,True,True,False,False,
+114,2026-07-29,Laticinios Delta,FAR TRG TIPO 1 CAMPO BOM 1KG CX6,FD,6,11,False,pareamento,11.0,1.0,1.0,True,True,True,True,False,False,6.0
+114,2026-07-29,Laticinios Delta,REQ CREM 200G,UN,1,26,False,memoria,26.0,1.0,1.0,True,True,True,True,False,False,
+114,2026-07-29,Laticinios Delta,QUEIJO MINAS FRESCAL 500G,UN,1,27,False,memoria,27.0,1.0,1.0,True,True,True,True,False,False,
+115,2026-08-01,Distribuidora Alfa,MEL 280G POTE,PCT,1,1001,True,sem_sugestao,,0.0,0.0,,,False,False,False,True,
+115,2026-08-01,Distribuidora Alfa,SACOLA PLASTICA BRANCA 40X50 PCT 6X,FD,6,35,False,pareamento,35.0,1.0,1.0,True,True,True,True,False,False,6.0
+115,2026-08-01,Distribuidora Alfa,SACOLA PLASTICA BRANCA 40X50,FD,24,35,False,memoria,35.0,1.0,0.75,True,True,True,True,False,False,
+115,2026-08-01,Distribuidora Alfa,BOLACHA AGUA E 400G,UN,1,34,False,pareamento,34.0,0.917,0.917,True,True,True,True,False,False,
+115,2026-08-01,Distribuidora Alfa,LEITE COND DOCE VALE 395G,PCT,1,16,False,pareamento,16.0,1.0,1.0,True,True,True,True,False,False,
+115,2026-08-01,Distribuidora Alfa,CREME LEITE SERRA AZUL 200G,UN,1,17,False,pareamento,17.0,1.0,1.0,True,True,True,True,False,False,
+116,2026-08-03,Laticinios Delta,BISCOITO POLVILHO 100G,UN,1,33,False,pareamento,33.0,1.0,1.0,True,True,True,True,False,False,
+116,2026-08-03,Laticinios Delta,AC REF DOCE VALE 1KG CX6,FD,6,12,False,memoria,12.0,1.0,1.0,True,True,True,True,False,False,6.0
+116,2026-08-03,Laticinios Delta,BISC CREAM CRACKER DOCE VALE 400G 6X,FD,6,30,False,pareamento,30.0,1.0,1.0,True,True,True,True,False,False,6.0
+116,2026-08-03,Laticinios Delta,QUEIJO MINAS FRESCAL 500G,PCT,1,27,False,memoria,27.0,1.0,1.0,True,True,True,True,False,False,
+116,2026-08-03,Laticinios Delta,BOLACHA AGUA SAL 400G,PCT,1,34,False,memoria,34.0,1.0,1.0,True,True,True,True,False,False,
+116,2026-08-03,Laticinios Delta,LUVA DESCARTAVEL NITRILICA CAIXA CX12,CX,12,1004,True,sem_sugestao,,0.225,0.225,,,False,False,False,False,12.0
+116,2026-08-03,Laticinios Delta,GRANOLA TRADICIONAL CAMPO BOM 800G,FD,6,1000,True,memoria,1000.0,1.0,0.0,,,True,True,False,True,
+116,2026-08-03,Laticinios Delta,BISC RECHEADO CHOC 120G,PCT,1,31,False,memoria,31.0,1.0,1.0,True,True,True,True,False,False,
+116,2026-08-03,Laticinios Delta,LEITE INTEGRAL UHT SERRA AZUL 1L CAIXA,PCT,1,23,False,ambigua,,1.0,1.0,True,True,False,False,False,True,
+116,2026-08-03,Laticinios Delta,PRES COZIDO FAT 200G,PCT,1,28,False,memoria,28.0,1.0,1.0,True,True,True,True,False,False,
+117,2026-08-06,Distribuidora Alfa,CREME LEITE SERRA AZUL 200G,PCT,1,17,False,memoria,17.0,1.0,1.0,True,True,True,True,False,False,
+117,2026-08-06,Distribuidora Alfa,MANT C/ 200G,UN,1,22,False,pareamento,22.0,0.917,0.917,True,True,True,True,False,False,
+117,2026-08-06,Distribuidora Alfa,CHOCOLATE PO 50% CACAU 200G CX12,FD,12,18,False,pareamento,18.0,1.0,1.0,True,True,True,True,False,False,12.0
+117,2026-08-06,Distribuidora Alfa,ACHOC EM PO DOCE VALE 400G 24X,CX,24,10,False,pareamento,10.0,1.0,1.0,True,True,True,True,False,False,24.0
+117,2026-08-06,Distribuidora Alfa,REQ CREMOSO 200G,UN,1,26,False,pareamento,26.0,1.0,1.0,True,True,True,True,False,False,
+117,2026-08-06,Distribuidora Alfa,AC 5KG,PCT,1,13,False,pareamento,13.0,0.75,0.75,True,True,True,True,False,False,
+118,2026-08-09,Distribuidora Alfa,CHOC PO 50% CACAU 200G,UN,1,18,False,memoria,18.0,1.0,1.0,True,True,True,True,False,False,
+118,2026-08-09,Distribuidora Alfa,LEITE COND DOCE VALE 395G CX24,FD,24,16,False,pareamento,16.0,1.0,1.0,True,True,True,True,False,False,24.0
+118,2026-08-09,Distribuidora Alfa,IOGURTE NAT 170G COPO,UN,1,25,False,memoria,25.0,1.0,1.0,True,True,True,True,False,False,
+118,2026-08-09,Distribuidora Alfa,LEITE INTEG UHT SERRA AZUL 1L CAIXA C/6,CX,6,23,False,ambigua,,1.0,1.0,True,True,False,False,False,True,6.0
+118,2026-08-09,Distribuidora Alfa,BISCOITO RECH CHOC 120G CX24,CX,24,31,False,pareamento,31.0,1.0,1.0,True,True,True,True,False,False,24.0
+118,2026-08-09,Distribuidora Alfa,AGUA MIN S/ GAS 500ML PET,FD,6,7,False,ambigua,,1.0,1.0,True,True,False,False,False,True,
+118,2026-08-09,Distribuidora Alfa,LEITE INTEG UHT SERRA AZUL 1L CAIXA,PCT,1,23,False,ambigua,,1.0,1.0,True,True,False,False,False,True,
+118,2026-08-09,Distribuidora Alfa,AGUA MIN S/ GAS 500ML PET,UN,1,7,False,memoria,7.0,1.0,1.0,True,True,True,True,False,True,
+118,2026-08-09,Distribuidora Alfa,REFR GUAR 2L,UN,1,5,False,memoria,5.0,1.0,0.917,True,True,True,True,False,False,
+118,2026-08-09,Distribuidora Alfa,CREME LEITE AZUL 200G,CX,24,17,False,pareamento,17.0,1.0,1.0,True,True,True,True,False,False,
+118,2026-08-09,Distribuidora Alfa,REFR 2L PET,FD,6,3,False,ambigua,,1.0,1.0,True,True,False,False,False,True,
+118,2026-08-09,Distribuidora Alfa,LEITE INTEG SERRA AZUL 1L CAIXA CX6,FD,6,23,False,pareamento,23.0,1.0,1.0,True,True,True,True,False,False,6.0
+119,2026-08-11,Distribuidora Alfa,LEITE INTEGRAL UHT AZUL 1L CAIXA,UN,1,23,False,pareamento,23.0,1.0,1.0,True,True,True,True,False,False,
+119,2026-08-11,Distribuidora Alfa,OLEO SOJA 900ML,UN,1,15,False,pareamento,15.0,0.917,0.917,True,True,True,True,False,False,
+119,2026-08-11,Distribuidora Alfa,BISC CREAM CRACKER DOCE VALE 400G,UN,1,30,False,memoria,30.0,1.0,1.0,True,True,True,True,False,False,
+119,2026-08-11,Distribuidora Alfa,QUEIJO FRESCAL 500G,UN,1,27,False,memoria,27.0,1.0,0.917,True,True,True,True,False,False,
+119,2026-08-11,Distribuidora Alfa,OLEO 900ML PET 12X,CX,12,15,False,pareamento,15.0,1.0,1.0,True,True,True,True,False,False,12.0
+119,2026-08-11,Distribuidora Alfa,MARGARINA C/ SAL 500G POTE,CX,12,21,False,pareamento,21.0,1.0,1.0,True,True,True,True,False,False,
+119,2026-08-11,Distribuidora Alfa,REFRI GUAR 2L PET,PCT,1,5,False,pareamento,5.0,1.0,1.0,True,True,True,True,False,False,
+119,2026-08-11,Distribuidora Alfa,LEITE INTEG UHT 1L CAIXA,UN,1,23,False,pareamento,23.0,1.0,1.0,True,True,True,True,False,False,
+119,2026-08-11,Distribuidora Alfa,AC CRISTAL 5KG,PCT,1,13,False,pareamento,13.0,1.0,1.0,True,True,True,True,False,False,
+119,2026-08-11,Distribuidora Alfa,REFR 2L PET,UN,1,5,False,memoria,3.0,1.0,1.0,False,True,True,False,False,True,
+120,2026-08-13,Embalagens Epsilon,REFRI COLA 2L PET CX24,CX,24,3,False,pareamento,3.0,1.0,1.0,True,True,True,True,False,False,24.0
+120,2026-08-13,Embalagens Epsilon,BISC RECHEADO CHOCOLATE 120G,PCT,1,31,False,memoria,31.0,1.0,1.0,True,True,True,True,False,False,
+120,2026-08-13,Embalagens Epsilon,FERM EM PO 100G CX6,FD,6,20,False,pareamento,20.0,0.917,0.917,True,True,True,True,False,False,6.0
+120,2026-08-13,Embalagens Epsilon,REFRIGERANTE COLA 2L PET,FD,12,3,False,memoria,3.0,1.0,1.0,True,True,True,True,False,False,
+120,2026-08-13,Embalagens Epsilon,MARG CREMOSA SAL 500G POTE 24X,FD,24,21,False,pareamento,21.0,1.0,1.0,True,True,True,True,False,False,24.0
+120,2026-08-13,Embalagens Epsilon,LEITE UHT SERRA AZUL 1L CAIXA,UN,1,24,False,ambigua,,1.0,1.0,False,True,False,False,False,True,
+120,2026-08-13,Embalagens Epsilon,BISCOITO POLVILHO 100G,PCT,1,33,False,pareamento,33.0,1.0,1.0,True,True,True,True,False,False,

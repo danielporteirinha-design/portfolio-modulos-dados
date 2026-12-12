@@ -1,0 +1,41 @@
+produto_id,produto,categoria,custo_inicial,unidades_semana,preco_inicial
+1,Produto fictício 01,Bebidas,3.49,25,5.9
+2,Produto fictício 02,Mercearia,7.18,147,12.9
+3,Produto fictício 03,Frios e laticínios,5.94,148,9.9
+4,Produto fictício 04,Limpeza e descartáveis,11.32,90,21.9
+5,Produto fictício 05,Bebidas,12.79,164,19.9
+6,Produto fictício 06,Mercearia,9.56,55,16.9
+7,Produto fictício 07,Frios e laticínios,5.02,53,8.9
+8,Produto fictício 08,Limpeza e descartáveis,12.97,213,24.9
+9,Produto fictício 09,Bebidas,9.34,140,14.9
+10,Produto fictício 10,Mercearia,7.79,170,13.9
+11,Produto fictício 11,Frios e laticínios,11.77,151,19.9
+12,Produto fictício 12,Limpeza e descartáveis,5.54,109,10.9
+13,Produto fictício 13,Bebidas,4.76,49,7.9
+14,Produto fictício 14,Mercearia,7.93,65,13.9
+15,Produto fictício 15,Frios e laticínios,6.72,74,10.9
+16,Produto fictício 16,Limpeza e descartáveis,1.36,152,2.9
+17,Produto fictício 17,Bebidas,6.93,218,10.9
+18,Produto fictício 18,Mercearia,3.7,93,6.9
+19,Produto fictício 19,Frios e laticínios,8.81,85,14.9
+20,Produto fictício 20,Limpeza e descartáveis,5.04,107,9.9
+21,Produto fictício 21,Bebidas,3.88,207,5.9
+22,Produto fictício 22,Mercearia,11.41,194,19.9
+23,Produto fictício 23,Frios e laticínios,8.97,61,14.9
+24,Produto fictício 24,Limpeza e descartáveis,13.32,89,24.9
+25,Produto fictício 25,Bebidas,8.41,139,12.9
+26,Produto fictício 26,Mercearia,12.73,106,21.9
+27,Produto fictício 27,Frios e laticínios,5.29,101,8.9
+28,Produto fictício 28,Limpeza e descartáveis,5.22,159,9.9
+29,Produto fictício 29,Bebidas,4.55,41,6.9
+30,Produto fictício 30,Mercearia,4.12,160,7.9
+31,Produto fictício 31,Frios e laticínios,7.51,114,12.9
+32,Produto fictício 32,Limpeza e descartáveis,3.62,136,6.9
+33,Produto fictício 33,Bebidas,10.56,214,16.9
+34,Produto fictício 34,Mercearia,9.16,129,15.9
+35,Produto fictício 35,Frios e laticínios,5.96,91,9.9
+36,Produto fictício 36,Limpeza e descartáveis,7.53,104,14.9
+37,Produto fictício 37,Bebidas,7.22,26,11.9
+38,Produto fictício 38,Mercearia,8.59,155,14.9
+39,Produto fictício 39,Frios e laticínios,6.53,179,10.9
+40,Produto fictício 40,Limpeza e descartáveis,11.36,20,21.9

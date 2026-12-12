@@ -1,0 +1,96 @@
+{
+  "aviso": "Registro gerado de uma simulacao: decisoes humanas simuladas, dados sinteticos.",
+  "eventos": 1175,
+  "cadeia_integra": true,
+  "hash_final": "7940139be20a61d96dd412a8daca6c53c15410cf20c098b43becc73aea8f6e3d",
+  "limite_correcao_mensal": 0.03,
+  "meses_com_alerta": [],
+  "por_mes": [
+    {
+      "mes": "2026-01",
+      "itens": 137,
+      "exibidas": 115,
+      "corrigidas": 0,
+      "ambiguas": 10,
+      "novos": 12,
+      "taxa_correcao": 0.0,
+      "alerta": false
+    },
+    {
+      "mes": "2026-02",
+      "itens": 151,
+      "exibidas": 127,
+      "corrigidas": 0,
+      "ambiguas": 10,
+      "novos": 14,
+      "taxa_correcao": 0.0,
+      "alerta": false
+    },
+    {
+      "mes": "2026-03",
+      "itens": 191,
+      "exibidas": 168,
+      "corrigidas": 0,
+      "ambiguas": 12,
+      "novos": 11,
+      "taxa_correcao": 0.0,
+      "alerta": false
+    },
+    {
+      "mes": "2026-04",
+      "itens": 157,
+      "exibidas": 138,
+      "corrigidas": 0,
+      "ambiguas": 10,
+      "novos": 9,
+      "taxa_correcao": 0.0,
+      "alerta": false
+    },
+    {
+      "mes": "2026-05",
+      "itens": 154,
+      "exibidas": 129,
+      "corrigidas": 0,
+      "ambiguas": 14,
+      "novos": 11,
+      "taxa_correcao": 0.0,
+      "alerta": false
+    },
+    {
+      "mes": "2026-06",
+      "itens": 176,
+      "exibidas": 155,
+      "corrigidas": 0,
+      "ambiguas": 12,
+      "novos": 9,
+      "taxa_correcao": 0.0,
+      "alerta": false
+    },
+    {
+      "mes": "2026-07",
+      "itens": 158,
+      "exibidas": 143,
+      "corrigidas": 0,
+      "ambiguas": 8,
+      "novos": 7,
+      "taxa_correcao": 0.0,
+      "alerta": false
+    },
+    {
+      "mes": "2026-08",
+      "itens": 51,
+      "exibidas": 43,
+      "corrigidas": 1,
+      "ambiguas": 6,
+      "novos": 2,
+      "taxa_correcao": 0.0233,
+      "alerta": false
+    }
+  ],
+  "decisoes": {
+    "confirmou": 1017,
+    "corrigiu": 1,
+    "escolheu": 82,
+    "cadastrou_novo": 75
+  }
+}

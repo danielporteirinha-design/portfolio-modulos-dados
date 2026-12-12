@@ -1,0 +1,402 @@
+[
+ {
+  "corte": "2025-04-06",
+  "valor": 9000.0,
+  "parcelas": 3,
+  "juros_mes": 0.02,
+  "parcela": 3120.79,
+  "custo_extra_juros": 362.38,
+  "colchao": 900.0,
+  "a_vista": {
+   "menor_saldo": 3134.15,
+   "dias_abaixo_colchao": 0,
+   "dias_negativos": 0
+  },
+  "parcelado": {
+   "menor_saldo": 11568.62,
+   "dias_abaixo_colchao": 0,
+   "dias_negativos": 0
+  },
+  "veredito": "À vista: o caixa suporta a compra com folga no período projetado."
+ },
+ {
+  "corte": "2025-04-06",
+  "valor": 4500.0,
+  "parcelas": 6,
+  "juros_mes": 0.0,
+  "parcela": 750.0,
+  "custo_extra_juros": 0.0,
+  "colchao": 500.0,
+  "a_vista": {
+   "menor_saldo": 7634.15,
+   "dias_abaixo_colchao": 0,
+   "dias_negativos": 0
+  },
+  "parcelado": {
+   "menor_saldo": 12134.15,
+   "dias_abaixo_colchao": 0,
+   "dias_negativos": 0
+  },
+  "veredito": "À vista: o caixa suporta a compra com folga no período projetado."
+ },
+ {
+  "corte": "2025-04-06",
+  "valor": 20000.0,
+  "parcelas": 10,
+  "juros_mes": 0.035,
+  "parcela": 2404.83,
+  "custo_extra_juros": 4048.27,
+  "colchao": 2000.0,
+  "a_vista": {
+   "menor_saldo": -7865.85,
+   "dias_abaixo_colchao": 8,
+   "dias_negativos": 4
+  },
+  "parcelado": {
+   "menor_saldo": 12134.15,
+   "dias_abaixo_colchao": 0,
+   "dias_negativos": 0
+  },
+  "veredito": "Parcelar: à vista aperta o caixa e o parcelado não."
+ },
+ {
+  "corte": "2025-04-06",
+  "valor": 1500.0,
+  "parcelas": 2,
+  "juros_mes": 0.015,
+  "parcela": 766.92,
+  "custo_extra_juros": 33.83,
+  "colchao": 500.0,
+  "a_vista": {
+   "menor_saldo": 10634.15,
+   "dias_abaixo_colchao": 0,
+   "dias_negativos": 0
+  },
+  "parcelado": {
+   "menor_saldo": 12134.15,
+   "dias_abaixo_colchao": 0,
+   "dias_negativos": 0
+  },
+  "veredito": "À vista: o caixa suporta a compra com folga no período projetado."
+ },
+ {
+  "corte": "2025-04-06",
+  "valor": 12000.0,
+  "parcelas": 12,
+  "juros_mes": 0.025,
+  "parcela": 1169.85,
+  "custo_extra_juros": 2038.15,
+  "colchao": 1200.0,
+  "a_vista": {
+   "menor_saldo": 134.15,
+   "dias_abaixo_colchao": 1,
+   "dias_negativos": 0
+  },
+  "parcelado": {
+   "menor_saldo": 12134.15,
+   "dias_abaixo_colchao": 0,
+   "dias_negativos": 0
+  },
+  "veredito": "Parcelar: à vista aperta o caixa e o parcelado não."
+ },
+ {
+  "corte": "2025-08-03",
+  "valor": 9000.0,
+  "parcelas": 3,
+  "juros_mes": 0.02,
+  "parcela": 3120.79,
+  "custo_extra_juros": 362.38,
+  "colchao": 900.0,
+  "a_vista": {
+   "menor_saldo": -26491.28,
+   "dias_abaixo_colchao": 41,
+   "dias_negativos": 36
+  },
+  "parcelado": {
+   "menor_saldo": -23732.87,
+   "dias_abaixo_colchao": 28,
+   "dias_negativos": 28
+  },
+  "veredito": "As duas opções apertam o caixa; a que aperta menos é parcelado."
+ },
+ {
+  "corte": "2025-08-03",
+  "valor": 4500.0,
+  "parcelas": 6,
+  "juros_mes": 0.0,
+  "parcela": 750.0,
+  "custo_extra_juros": 0.0,
+  "colchao": 500.0,
+  "a_vista": {
+   "menor_saldo": -21991.28,
+   "dias_abaixo_colchao": 31,
+   "dias_negativos": 29
+  },
+  "parcelado": {
+   "menor_saldo": -18991.28,
+   "dias_abaixo_colchao": 22,
+   "dias_negativos": 22
+  },
+  "veredito": "As duas opções apertam o caixa; a que aperta menos é parcelado."
+ },
+ {
+  "corte": "2025-08-03",
+  "valor": 20000.0,
+  "parcelas": 10,
+  "juros_mes": 0.035,
+  "parcela": 2404.83,
+  "custo_extra_juros": 4048.27,
+  "colchao": 2000.0,
+  "a_vista": {
+   "menor_saldo": -37491.28,
+   "dias_abaixo_colchao": 75,
+   "dias_negativos": 73
+  },
+  "parcelado": {
+   "menor_saldo": -22300.94,
+   "dias_abaixo_colchao": 29,
+   "dias_negativos": 27
+  },
+  "veredito": "As duas opções apertam o caixa; a que aperta menos é parcelado."
+ },
+ {
+  "corte": "2025-08-03",
+  "valor": 1500.0,
+  "parcelas": 2,
+  "juros_mes": 0.015,
+  "parcela": 766.92,
+  "custo_extra_juros": 33.83,
+  "colchao": 500.0,
+  "a_vista": {
+   "menor_saldo": -18991.28,
+   "dias_abaixo_colchao": 22,
+   "dias_negativos": 22
+  },
+  "parcelado": {
+   "menor_saldo": -19025.12,
+   "dias_abaixo_colchao": 22,
+   "dias_negativos": 22
+  },
+  "veredito": "As duas opções apertam o caixa; a que aperta menos é à vista."
+ },
+ {
+  "corte": "2025-08-03",
+  "valor": 12000.0,
+  "parcelas": 12,
+  "juros_mes": 0.025,
+  "parcela": 1169.85,
+  "custo_extra_juros": 2038.15,
+  "colchao": 1200.0,
+  "a_vista": {
+   "menor_saldo": -29491.28,
+   "dias_abaixo_colchao": 53,
+   "dias_negativos": 51
+  },
+  "parcelado": {
+   "menor_saldo": -19830.97,
+   "dias_abaixo_colchao": 26,
+   "dias_negativos": 22
+  },
+  "veredito": "As duas opções apertam o caixa; a que aperta menos é parcelado."
+ },
+ {
+  "corte": "2025-11-30",
+  "valor": 9000.0,
+  "parcelas": 3,
+  "juros_mes": 0.02,
+  "parcela": 3120.79,
+  "custo_extra_juros": 362.38,
+  "colchao": 900.0,
+  "a_vista": {
+   "menor_saldo": -14164.59,
+   "dias_abaixo_colchao": 21,
+   "dias_negativos": 21
+  },
+  "parcelado": {
+   "menor_saldo": -14526.97,
+   "dias_abaixo_colchao": 13,
+   "dias_negativos": 13
+  },
+  "veredito": "As duas opções apertam o caixa; a que aperta menos é à vista."
+ },
+ {
+  "corte": "2025-11-30",
+  "valor": 4500.0,
+  "parcelas": 6,
+  "juros_mes": 0.0,
+  "parcela": 750.0,
+  "custo_extra_juros": 0.0,
+  "colchao": 500.0,
+  "a_vista": {
+   "menor_saldo": -9664.59,
+   "dias_abaixo_colchao": 13,
+   "dias_negativos": 11
+  },
+  "parcelado": {
+   "menor_saldo": -7414.59,
+   "dias_abaixo_colchao": 7,
+   "dias_negativos": 6
+  },
+  "veredito": "As duas opções apertam o caixa; a que aperta menos é parcelado."
+ },
+ {
+  "corte": "2025-11-30",
+  "valor": 20000.0,
+  "parcelas": 10,
+  "juros_mes": 0.035,
+  "parcela": 2404.83,
+  "custo_extra_juros": 4048.27,
+  "colchao": 2000.0,
+  "a_vista": {
+   "menor_saldo": -25164.59,
+   "dias_abaixo_colchao": 53,
+   "dias_negativos": 47
+  },
+  "parcelado": {
+   "menor_saldo": -12379.08,
+   "dias_abaixo_colchao": 14,
+   "dias_negativos": 13
+  },
+  "veredito": "As duas opções apertam o caixa; a que aperta menos é parcelado."
+ },
+ {
+  "corte": "2025-11-30",
+  "valor": 1500.0,
+  "parcelas": 2,
+  "juros_mes": 0.015,
+  "parcela": 766.92,
+  "custo_extra_juros": 33.83,
+  "colchao": 500.0,
+  "a_vista": {
+   "menor_saldo": -6664.59,
+   "dias_abaixo_colchao": 7,
+   "dias_negativos": 7
+  },
+  "parcelado": {
+   "menor_saldo": -6698.43,
+   "dias_abaixo_colchao": 6,
+   "dias_negativos": 6
+  },
+  "veredito": "As duas opções apertam o caixa; a que aperta menos é à vista."
+ },
+ {
+  "corte": "2025-11-30",
+  "valor": 12000.0,
+  "parcelas": 12,
+  "juros_mes": 0.025,
+  "parcela": 1169.85,
+  "custo_extra_juros": 2038.15,
+  "colchao": 1200.0,
+  "a_vista": {
+   "menor_saldo": -17164.59,
+   "dias_abaixo_colchao": 29,
+   "dias_negativos": 24
+  },
+  "parcelado": {
+   "menor_saldo": -8674.13,
+   "dias_abaixo_colchao": 10,
+   "dias_negativos": 7
+  },
+  "veredito": "As duas opções apertam o caixa; a que aperta menos é parcelado."
+ },
+ {
+  "corte": "2026-03-22",
+  "valor": 9000.0,
+  "parcelas": 3,
+  "juros_mes": 0.02,
+  "parcela": 3120.79,
+  "custo_extra_juros": 362.38,
+  "colchao": 900.0,
+  "a_vista": {
+   "menor_saldo": -8822.39,
+   "dias_abaixo_colchao": 6,
+   "dias_negativos": 4
+  },
+  "parcelado": {
+   "menor_saldo": 177.61,
+   "dias_abaixo_colchao": 1,
+   "dias_negativos": 0
+  },
+  "veredito": "As duas opções apertam o caixa; a que aperta menos é parcelado."
+ },
+ {
+  "corte": "2026-03-22",
+  "valor": 4500.0,
+  "parcelas": 6,
+  "juros_mes": 0.0,
+  "parcela": 750.0,
+  "custo_extra_juros": 0.0,
+  "colchao": 500.0,
+  "a_vista": {
+   "menor_saldo": -4322.39,
+   "dias_abaixo_colchao": 2,
+   "dias_negativos": 2
+  },
+  "parcelado": {
+   "menor_saldo": 177.61,
+   "dias_abaixo_colchao": 1,
+   "dias_negativos": 0
+  },
+  "veredito": "As duas opções apertam o caixa; a que aperta menos é parcelado."
+ },
+ {
+  "corte": "2026-03-22",
+  "valor": 20000.0,
+  "parcelas": 10,
+  "juros_mes": 0.035,
+  "parcela": 2404.83,
+  "custo_extra_juros": 4048.27,
+  "colchao": 2000.0,
+  "a_vista": {
+   "menor_saldo": -19822.39,
+   "dias_abaixo_colchao": 27,
+   "dias_negativos": 25
+  },
+  "parcelado": {
+   "menor_saldo": 177.61,
+   "dias_abaixo_colchao": 1,
+   "dias_negativos": 0
+  },
+  "veredito": "As duas opções apertam o caixa; a que aperta menos é parcelado."
+ },
+ {
+  "corte": "2026-03-22",
+  "valor": 1500.0,
+  "parcelas": 2,
+  "juros_mes": 0.015,
+  "parcela": 766.92,
+  "custo_extra_juros": 33.83,
+  "colchao": 500.0,
+  "a_vista": {
+   "menor_saldo": -1322.39,
+   "dias_abaixo_colchao": 1,
+   "dias_negativos": 1
+  },
+  "parcelado": {
+   "menor_saldo": 177.61,
+   "dias_abaixo_colchao": 1,
+   "dias_negativos": 0
+  },
+  "veredito": "As duas opções apertam o caixa; a que aperta menos é parcelado."
+ },
+ {
+  "corte": "2026-03-22",
+  "valor": 12000.0,
+  "parcelas": 12,
+  "juros_mes": 0.025,
+  "parcela": 1169.85,
+  "custo_extra_juros": 2038.15,
+  "colchao": 1200.0,
+  "a_vista": {
+   "menor_saldo": -11822.39,
+   "dias_abaixo_colchao": 8,
+   "dias_negativos": 8
+  },
+  "parcelado": {
+   "menor_saldo": 177.61,
+   "dias_abaixo_colchao": 1,
+   "dias_negativos": 0
+  },
+  "veredito": "As duas opções apertam o caixa; a que aperta menos é parcelado."
+ }
+]

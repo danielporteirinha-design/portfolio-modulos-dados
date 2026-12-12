@@ -1,0 +1,71 @@
+{
+  "aviso": "Notas e fornecedores sintéticos (nomes fictícios); não representam documentos fiscais reais.",
+  "notas": 120,
+  "itens": 1175,
+  "itens_novos_cadastro": 93,
+  "pareamento_sem_memoria": {
+    "top1": 0.9584,
+    "top3": 1.0
+  },
+  "sugestoes_exibidas": {
+    "cobertura": 0.8664,
+    "precisao": 0.999,
+    "por_memoria": 0.1906,
+    "por_pareamento": 0.6757,
+    "sem_sugestao": 0.0638,
+    "ambigua_mostra_opcoes": 0.0698
+  },
+  "itens_pre_preenchidos_corretamente": {
+    "primeira_metade_das_notas": 0.8603,
+    "segunda_metade_das_notas": 0.8707,
+    "sugestoes_erradas_primeira_metade": 0.0,
+    "sugestoes_erradas_segunda_metade": 0.0017
+  },
+  "itens_novos_primeira_aparicao": {
+    "quantidade": 5,
+    "sem_sugestao_errada": 1.0
+  },
+  "fator_de_caixa": {
+    "itens_com_caixa_ou_fardo": 615,
+    "com_dica_na_descricao": 443,
+    "extracao_correta": 1.0
+  },
+  "limiar_sugestao": 0.55,
+  "regra_de_empate": {
+    "regra": "Se o 1o e o 2o candidatos empatam na pontuacao, o item NAO vem pre-preenchido: o operador escolhe entre as opcoes.",
+    "motivo": "Na primeira medicao a pontuacao saturava em 1,00 e todas as sugestoes erradas eram empates no topo; a pontuacao sozinha nao separava o certo do ambiguo.",
+    "sem_a_regra": {
+      "sugestoes_exibidas": {
+        "cobertura": 0.9362,
+        "precisao": 0.9627,
+        "por_memoria": 0.1906,
+        "por_pareamento": 0.7455,
+        "sem_sugestao": 0.0638,
+        "ambigua_mostra_opcoes": 0.0
+      },
+      "pre_preenchidos": {
+        "primeira_metade_das_notas": 0.8927,
+        "segunda_metade_das_notas": 0.9099,
+        "sugestoes_erradas_primeira_metade": 0.0341,
+        "sugestoes_erradas_segunda_metade": 0.0357
+      }
+    },
+    "com_a_regra": {
+      "sugestoes_exibidas": {
+        "cobertura": 0.8664,
+        "precisao": 0.999,
+        "por_memoria": 0.1906,
+        "por_pareamento": 0.6757,
+        "sem_sugestao": 0.0638,
+        "ambigua_mostra_opcoes": 0.0698
+      },
+      "pre_preenchidos": {
+        "primeira_metade_das_notas": 0.8603,
+        "segunda_metade_das_notas": 0.8707,
+        "sugestoes_erradas_primeira_metade": 0.0,
+        "sugestoes_erradas_segunda_metade": 0.0017
+      }
+    }
+  },
+  "como_medir": "O operador simulado confirma o item certo a cada linha; o sistema memoriza (fornecedor, descrição). Comparam-se as metades inicial e final."
+}

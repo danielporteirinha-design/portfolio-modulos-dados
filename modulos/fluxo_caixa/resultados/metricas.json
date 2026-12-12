@@ -1,0 +1,50 @@
+{
+  "aviso": "Dados sintéticos gerados com semente fixa; não representam empresa real.",
+  "metricas_backtest": {
+    "periodo_backtest": [
+      "2025-04-06",
+      "2026-06-21"
+    ],
+    "semanas_avaliadas": 64,
+    "wape_vendas_semanal": 0.0321,
+    "wape_vendas_diario": 0.0663,
+    "acerto_previsao_semanal": 0.9679,
+    "erro_medio_absoluto_saldo_fim_semana_brl": 1666.69,
+    "erro_saldo_sobre_venda_semanal_media": 0.035,
+    "vies_saldo_fim_semana_brl": -4.33,
+    "cobertura_faixa_cenarios": 0.5781,
+    "semanas_com_alerta_saldo_negativo": 10,
+    "semanas_com_saldo_negativo_real": 7,
+    "alertas_corretos": 7,
+    "precisao_alerta": 0.7,
+    "revocacao_alerta": 1.0
+  },
+  "data_demonstracao": "2026-04-12",
+  "data_demonstracao_simulador": "2026-02-15",
+  "destaque_fluxo": {
+    "menor_saldo_cauteloso": 659.4464216191336,
+    "data_menor_saldo": "2026-04-25",
+    "menor_saldo_provavel": 3991.7348964411976,
+    "menor_saldo_otimista": 7324.023371263265
+  },
+  "simulador": {
+    "valor_compra": 9000.0,
+    "parcelas": 3,
+    "juros_ao_mes": 0.02,
+    "parcela": 3120.79,
+    "custo_extra_juros": 362.38,
+    "colchao": 900.0,
+    "a_vista": {
+      "menor_saldo": -6049.84,
+      "dias_abaixo_colchao": 7,
+      "dias_negativos": 6
+    },
+    "parcelado": {
+      "menor_saldo": 1667.71,
+      "dias_abaixo_colchao": 0,
+      "dias_negativos": 0
+    },
+    "veredito": "Parcelar: à vista aperta o caixa e o parcelado não."
+  },
+  "como_medir": "Backtest semanal: no domingo, prevê a semana seguinte com os dados disponíveis até aquele dia e compara com o realizado."
+}

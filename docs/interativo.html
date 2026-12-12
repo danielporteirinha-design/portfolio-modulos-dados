@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Experimente: projeção de caixa e simulador de compra</title>
+<meta name="description" content="Filtros de projeção de fluxo de caixa e simulador de compra à vista ou parcelada, com dados sintéticos, direto no navegador.">
+<meta name="theme-color" content="#481512"><meta name="color-scheme" content="light">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="img/icone_192.png"><link rel="apple-touch-icon" href="img/icone_180.png">
+<link rel="stylesheet" href="css/site.css"><link rel="stylesheet" href="css/interativo.css">
+<style>.aparelhos{display:grid;gap:1rem;margin:1rem 0}.aparelho{margin:0}.aparelho img{width:100%;height:auto;display:block;border:1px solid var(--border);border-radius:10px;background:#fff}
+.moldura{border:2px solid var(--choc);border-radius:14px;overflow:hidden;background:#fff}.moldura.cel{max-width:300px;margin:0 auto;border-radius:22px;border-width:6px}.moldura img{border:0;border-radius:0}
+.cel-rolagem{max-height:560px;overflow-y:auto}.aparelho figcaption{font-weight:600;color:var(--text);margin-top:.5rem}
+@media(min-width:760px){.aparelhos.dupla{grid-template-columns:2fr 1fr;align-items:start}}</style></head><body>
+<a class="pular" href="#projecao">Ir para a projeção</a>
+<header><h1>Experimente</h1><p class="sub">Projeção de fluxo de caixa e simulador de compra, direto no navegador</p>
+<p class="aviso">Dados sintéticos. O cálculo roda no seu navegador e nada é enviado a nenhum servidor.</p></header>
+<nav aria-label="Seções"><a href="index.html">← Portfólio</a><a href="#projecao">Projeção</a><a href="#simulador">Simulador de compra</a><a href="#telas">Telas do sistema</a><a href="#verificacao">Como foi verificado</a></nav>
+<main>
+<p id="carregando" class="nota">Carregando os dados…</p>
+<div id="app" hidden>
+<section id="projecao">
+<h2><span class="n">1</span><span>Projeção do caixa por semana de corte</span></h2>
+<p class="lead">Escolha uma semana do passado e veja o que o modelo projetaria naquele dia. Ligue “comparar com o realizado” para conferir a projeção contra o que de fato aconteceu.</p>
+<div class="painel">
+<div class="campo"><label for="semana">Semana de corte: <strong id="semana-rotulo"></strong></label><input id="semana" type="range" min="0" max="50" step="1" value="30"></div>
+<div class="grade2">
+<div class="campo"><label for="horizonte">Horizonte da projeção</label><select id="horizonte"><option value="14">14 dias</option><option value="21">21 dias</option><option value="28" selected>28 dias</option></select></div>
+<fieldset class="campo"><legend>Cenários</legend><div class="opcoes">
+<label class="opcao"><input id="c-cauteloso" type="checkbox" checked><i style="background:#EF6C33"></i>Cauteloso (−5%)</label>
+<label class="opcao"><input id="c-provavel" type="checkbox" checked><i style="background:#2563EB"></i>Provável</label>
+<label class="opcao"><input id="c-otimista" type="checkbox" checked><i style="background:#1E7E34"></i>Otimista (+5%)</label>
+<label class="opcao"><input id="comparar" type="checkbox"><i style="background:#1F2937"></i>Comparar com o realizado</label></div></fieldset>
+</div></div>
+<p><span id="situacao" class="selo verde" role="status"></span></p>
+<svg id="grafico-proj" class="grafico" role="img" aria-label="Gráfico do saldo realizado e projetado por cenário"></svg>
+<div id="legenda-proj" class="legenda"></div><p id="dica-proj" class="dica" aria-live="polite"></p>
+<div id="cartoes-proj" class="cartoes"></div>
+<p class="nota">Cauteloso e otimista variam as vendas previstas em 5% para baixo e para cima. O cenário provável usa a média dos mesmos dias da semana nas últimas 4 semanas. O realizado só existe porque os dados são sintéticos e já conhecemos o “futuro”.</p>
+</section>
+
+<section id="simulador">
+<h2><span class="n">2</span><span>Simulador de compra: à vista ou parcelado?</span></h2>
+<p class="lead">Usa a projeção provável da semana de corte escolhida acima (100 dias). A compra começa 3 dias depois do corte; a 1ª parcela vence 30 dias depois, e as demais de 30 em 30 dias.</p>
+<div class="painel"><div class="grade2">
+<div class="campo"><label for="valor">Valor à vista (R$)</label><input id="valor" type="number" inputmode="decimal" min="1" step="100" value="9000"></div>
+<div class="campo"><label for="parcelas">Parcelas</label><select id="parcelas"><option>2</option><option selected>3</option><option>4</option><option>5</option><option>6</option><option>8</option><option>10</option><option>12</option></select></div>
+<div class="campo"><label for="juros">Juros do parcelado (% ao mês)</label><input id="juros" type="number" inputmode="decimal" min="0" max="20" step="0.1" value="2"></div>
+</div><p id="erro-sim" class="erro" role="alert"></p></div>
+<div id="cartoes-sim" class="cartoes"></div><p id="veredito" class="veredito" role="status"></p>
+<svg id="grafico-sim" class="grafico" role="img" aria-label="Saldo projetado em 100 dias sem a compra, à vista e parcelado"></svg>
+<div class="legenda"><span><i style="background:#6B7280"></i>sem a compra</span><span><i style="background:#C0392B"></i>à vista</span><span><i style="background:#A9764F"></i>parcelado</span></div>
+<p id="dica-sim" class="dica" aria-live="polite"></p>
+<p class="nota">A reserva mínima de segurança é o maior valor entre R$ 500 e 10% da compra. O veredito compara quantos dias cada opção fica abaixo dessa reserva. Não considera o rendimento do dinheiro parado nem o custo de oportunidade.</p>
+</section>
+</div>
+
+<section id="telas">
+<h2><span class="n">3</span><span>Como fica no sistema (telas reais, dados fictícios)</span></h2>
+<p class="lead">As capturas abaixo são da interface real do sistema de gestão que originou o módulo, no computador e no celular, populada só com dados inventados. A marca da empresa foi coberta com tarja.</p>
+<h3>Fluxo de caixa</h3>
+<div class="aparelhos dupla">
+<figure class="aparelho"><div class="moldura"><a href="img/sistema/fluxo_desktop.webp"><img src="img/sistema/fluxo_desktop.webp" alt="Tela de fluxo de caixa no computador: menor saldo provável, situação verde e previsão contra vendido nas últimas 4 semanas" loading="lazy"></a></div><figcaption>Computador: menor saldo provável, semáforo e “a previsão está acertando?”.</figcaption></figure>
+<figure class="aparelho"><div class="moldura cel"><div class="cel-rolagem"><a href="img/sistema/fluxo_mobile.webp"><img src="img/sistema/fluxo_mobile.webp" alt="Tela de fluxo de caixa no celular com os mesmos indicadores" loading="lazy"></a></div></div><figcaption>Celular: mesma tela em coluna única (role dentro da moldura).</figcaption></figure>
+</div>
+<div class="aparelhos dupla">
+<figure class="aparelho"><div class="moldura"><a href="img/sistema/fluxo_grafico_desktop.webp"><img src="img/sistema/fluxo_grafico_desktop.webp" alt="Gráfico de saldo previsto em 4 semanas com três cenários e filtros de semanas, projeção e previsto contra realizado" loading="lazy"></a></div><figcaption>Filtros do gráfico: horizonte em semanas, projeção ou previsto × realizado, linhas dos cenários.</figcaption></figure>
+<figure class="aparelho"><div class="moldura cel"><div class="cel-rolagem"><a href="img/sistema/fluxo_grafico_mobile.webp"><img src="img/sistema/fluxo_grafico_mobile.webp" alt="Gráfico de saldo previsto no celular" loading="lazy"></a></div></div><figcaption>Os mesmos filtros no celular.</figcaption></figure>
+</div>
+<h3>Simulador de compra</h3>
+<div class="aparelhos dupla">
+<figure class="aparelho"><div class="moldura"><a href="img/sistema/simulador_comparacao_desktop.webp"><img src="img/sistema/simulador_comparacao_desktop.webp" alt="Simulador no computador: à vista deixa 5 dias no vermelho e o parcelado em 3x deixa 3" loading="lazy"></a></div><figcaption>Computador: à vista contra parcelado no dia mais apertado.</figcaption></figure>
+<figure class="aparelho"><div class="moldura cel"><div class="cel-rolagem"><a href="img/sistema/simulador_comparacao_mobile.webp"><img src="img/sistema/simulador_comparacao_mobile.webp" alt="Simulador no celular com o mesmo resultado" loading="lazy"></a></div></div><figcaption>Celular.</figcaption></figure>
+</div>
+<div class="aparelhos dupla">
+<figure class="aparelho"><div class="moldura"><a href="img/sistema/simulador_custo_desktop.webp"><img src="img/sistema/simulador_custo_desktop.webp" alt="Quanto custa parcelar: valor a mais, juros reais e desconto embutido" loading="lazy"></a></div><figcaption>O sistema calcula os juros reais embutidos no parcelamento.</figcaption></figure>
+<figure class="aparelho"><div class="moldura cel"><div class="cel-rolagem"><a href="img/sistema/simulador_custo_mobile.webp"><img src="img/sistema/simulador_custo_mobile.webp" alt="Custo de parcelar no celular" loading="lazy"></a></div></div><figcaption>Celular.</figcaption></figure>
+</div>
+<p class="nota">Estas telas usam outro conjunto de dados fictícios que o simulador acima, então os números não coincidem. As capturas mostram a apresentação ao usuário; a medição de resultado está nos módulos. Como foram geradas: descrito no repositório em <code>comum/telas_do_sistema.md</code>.</p>
+</section>
+
+<section id="verificacao">
+<h2><span class="n">4</span><span>Como foi verificado</span></h2>
+<ul>
+<li>O simulador em JavaScript é uma reescrita do simulador em Python. Um teste automatizado compara os dois em 20 casos (4 semanas de corte × 5 combinações de valor, parcelas e juros): parcela, custo dos juros, menor saldo, dias no vermelho, dias abaixo da reserva e texto do veredito.</li>
+<li>A projeção por cenário vem do modelo em Python (que tem teste de “sem vazamento do futuro”), exportada para um arquivo JSON. O navegador só desenha e compara; não reprojeta.</li>
+<li>Limites: são 51 semanas de corte de dados sintéticos; o juros é informado por você (o sistema real também calcula os juros embutidos a partir do preço parcelado); o modelo não conhece sazonalidade de datas comemorativas.</li>
+</ul>
+<p><a class="voltar" href="index.html">← Voltar ao portfólio</a></p>
+</section>
+</main>
+<footer><p>Daniel Sarmento · <a href="https://www.linkedin.com/in/daniel-sarmento-4a50b0169">LinkedIn</a></p><p>Dados sintéticos. Não é aconselhamento financeiro, fiscal ou contábil.</p></footer>
+<script src="js/fluxo_modelo.js"></script><script src="js/fluxo_interativo.js"></script>
+</body></html>

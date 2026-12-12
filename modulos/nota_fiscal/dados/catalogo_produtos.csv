@@ -1,0 +1,38 @@
+id,nome,categoria
+1,Refrigerante Cola Zero 200ml vidro,Bebidas
+2,Refrigerante Cola 350ml lata,Bebidas
+3,Refrigerante Cola 2l pet,Bebidas
+4,Refrigerante Guaraná 350ml lata,Bebidas
+5,Refrigerante Guaraná 2l pet,Bebidas
+6,Suco de Laranja Serra Azul 1l caixa,Bebidas
+7,Água Mineral sem Gás 500ml pet,Bebidas
+8,Água Mineral com Gás 500ml pet,Bebidas
+9,Café Torrado Moído Campo Bom 500g pacote,Bebidas
+10,Achocolatado em Pó Doce Vale 400g,Bebidas
+11,Farinha de Trigo Tipo 1 Campo Bom 1kg,Mercearia
+12,Açúcar Refinado Doce Vale 1kg,Mercearia
+13,Açúcar Cristal 5kg,Mercearia
+14,Sal Refinado 1kg,Mercearia
+15,Óleo de Soja 900ml pet,Mercearia
+16,Leite Condensado Doce Vale 395g,Mercearia
+17,Creme de Leite Serra Azul 200g,Mercearia
+18,Chocolate em Pó 50% Cacau 200g,Mercearia
+19,Fermento Biológico Seco 125g,Mercearia
+20,Fermento Químico em Pó 100g,Mercearia
+21,Margarina Cremosa com Sal 500g pote,Mercearia
+22,Manteiga com Sal 200g,Mercearia
+23,Leite Integral UHT Serra Azul 1l caixa,Laticínios
+24,Leite Desnatado UHT Serra Azul 1l caixa,Laticínios
+25,Iogurte Natural 170g copo,Laticínios
+26,Requeijão Cremoso 200g,Laticínios
+27,Queijo Minas Frescal 500g,Laticínios
+28,Presunto Cozido Fatiado 200g,Laticínios
+29,Queijo Mussarela Fatiado 200g,Laticínios
+30,Biscoito Cream Cracker Doce Vale 400g,Biscoitos
+31,Biscoito Recheado Chocolate 120g,Biscoitos
+32,Biscoito Maisena 350g,Biscoitos
+33,Biscoito de Polvilho 100g,Biscoitos
+34,Bolacha Água e Sal 400g,Biscoitos
+35,Sacola Plástica Branca 40x50 pacote,Descartáveis
+36,Copo Descartável 200ml pacote,Descartáveis
+37,Guardanapo de Papel 1000 folhas pacote,Descartáveis

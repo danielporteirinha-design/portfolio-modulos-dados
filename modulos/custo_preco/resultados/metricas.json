@@ -1,0 +1,42 @@
+{
+  "aviso": "Dados e comportamento do operador sintéticos; o resultado mostra o método de medição, não o desempenho de uma empresa real.",
+  "premissas": {
+    "inflacao_semanal_custo": 0.002,
+    "choques_de_fornecedor": "+8% a +14% em 3 semanas fixas (14, 29 e 41), atingindo 60% dos produtos da categoria sorteada",
+    "frequencia_nota_por_produto": "uma nota a cada 2 semanas, em media",
+    "politica_A": "revisao manual a cada 13 semanas, reprecificando todos os itens para a margem alvo",
+    "politica_B": "proposta a cada nota; operador confirma 85% dos reajustes com 1 semana de atraso; 'acompanhar' e 'manter' nao mudam o preco",
+    "erros_de_embalagem_injetados": "2% das notas chegam com custo multiplicado por 12 (caixa lançada como unidade)",
+    "volume": "constante por produto (isola o efeito do preco)",
+    "limite_da_politica_A": "A conhece o custo real de todos os itens no dia da revisão (na prática exigiria reler todas as notas do trimestre); é um adversário favorecido de propósito"
+  },
+  "produtos": 40,
+  "semanas": 52,
+  "meta_media_ponderada": 0.3377,
+  "politicas": {
+    "A_revisao_manual_trimestral": {
+      "margem_media": 0.3477,
+      "produtos_abaixo_da_minima_media": 0.0,
+      "receita_nao_capturada_brl_ano": 71415.0,
+      "alteracoes_de_preco": 45
+    },
+    "B1_proposta_por_nota_age_abaixo_do_minimo": {
+      "margem_media": 0.3318,
+      "produtos_abaixo_da_minima_media": 0.0149,
+      "receita_nao_capturada_brl_ano": 163338.0,
+      "alteracoes_de_preco": 13
+    },
+    "B2_proposta_por_nota_age_abaixo_da_meta": {
+      "margem_media": 0.3433,
+      "produtos_abaixo_da_minima_media": 0.001,
+      "receita_nao_capturada_brl_ano": 97843.0,
+      "alteracoes_de_preco": 38
+    }
+  },
+  "erros_de_embalagem": {
+    "injetados": 23,
+    "detectados_pela_regra": 23
+  },
+  "nota_de_transparencia": "A primeira versão do experimento só tinha A e B1, e B1 teve margem menor que A (B1 só age abaixo do mínimo; A reprecifica tudo para a meta a cada 13 semanas). B2 foi acrescentada depois de ver esse resultado, para separar o efeito da regra de gatilho do efeito da frequência. As três políticas são publicadas.",
+  "como_medir": "Margem semanal ponderada por volume; % de produtos abaixo da margem mínima; receita não capturada = soma de (preço-meta - preço praticado) x unidades quando o preço está abaixo da meta."
+}

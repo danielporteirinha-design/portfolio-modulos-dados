@@ -1,0 +1,43 @@
+{
+  "aviso": "Dados sintéticos; silhuetas abstratas; nenhuma imagem de pessoa real. Não existe reconhecimento facial neste repositório.",
+  "anonimizacao": {
+    "verificacao_cena_exemplo": {
+      "detalhe_fino_restante_nas_caixas": 0.1201,
+      "fora_das_caixas_identico": true
+    },
+    "cobertura_margem_20pct": {
+      "recall_90%": 0.9121,
+      "recall_95%": 0.9684,
+      "recall_99%": 0.9886
+    },
+    "erro_de_posicao_simulado": 0.06,
+    "licao": "A margem corrige erro de posição; pessoa não detectada (falso negativo) não é coberta por nenhuma margem."
+  },
+  "fila": {
+    "alerta_minutos": {
+      "1_caixa": 187,
+      "2_caixas": 7
+    },
+    "espera_media_min": {
+      "1_caixa": 8.29,
+      "2_caixas": 0.32
+    },
+    "espera_p90_min": {
+      "1_caixa": 30.76,
+      "2_caixas": 0.96
+    },
+    "horas_com_mais_alerta_1_caixa": [
+      8,
+      9,
+      7
+    ]
+  },
+  "verificacao_por_foto": {
+    "limite": 0.7,
+    "cobertura": 0.6013,
+    "erro_entre_decididas": 0.0402,
+    "erro_sem_limite": 0.1463,
+    "premissa": "modelo hipotetico, acerto bruto de 85%"
+  },
+  "como_medir": "Anonimização: pixels de pessoa (gabarito) cobertos / pixels de pessoa. Fila: minutos acima do limite e espera por cliente na mesma série de chegadas. Verificação: cobertura x erro ao variar o limite."
+}
