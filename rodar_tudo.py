@@ -11,7 +11,7 @@ import sys
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent
-MODULOS = ("fluxo_caixa", "nota_fiscal", "custo_preco", "cameras")
+MODULOS = ("nota_fiscal", "custo_preco", "cameras")
 
 
 def rodar(cmd: list[str], pasta: Path) -> int:
@@ -30,8 +30,6 @@ def main() -> int:
             print(f"=== {nome}: regenerando metricas e imagens")
             if subprocess.run([sys.executable, "-I", "executar.py"], cwd=pasta, stdout=subprocess.DEVNULL).returncode:
                 falhas.append(f"{nome} (executar)")
-            if nome == "fluxo_caixa" and subprocess.run([sys.executable, "-I", "exportar_interativo.py"], cwd=pasta, stdout=subprocess.DEVNULL).returncode:
-                falhas.append(f"{nome} (exportar_interativo)")
             if nome == "nota_fiscal":
                 for extra in ("gerar_tela.py", "gerar_historico.py", "gerar_quadros.py"):  # a ordem importa: quadros leem o historico
                     if subprocess.run([sys.executable, "-I", extra], cwd=pasta, stdout=subprocess.DEVNULL).returncode:

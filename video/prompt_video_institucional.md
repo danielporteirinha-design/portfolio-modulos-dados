@@ -1,6 +1,6 @@
 # Vídeo institucional do portfólio (70 segundos)
 
-> Aviso: o módulo de cadastro de imagem foi removido do portfólio. Revise a contagem de módulos, a numeração das cenas e o tempo total antes de gravar.
+> Aviso: os módulos de cadastro de imagem e de fluxo de caixa sintético foram removidos do portfólio. Revise a contagem de módulos, a numeração das cenas e o tempo total antes de gravar.
 
 Arquivo para produzir o vídeo. Contém: decisões de produção, roteiro cena a cena, narração, prompt para ferramenta de IA, prompt negativo e checklist de conformidade.
 Todos os números da narração vêm de `modulos/*/resultados/metricas.json` (dados sintéticos). Se rodar `python rodar_tudo.py` e os números mudarem, atualize a narração.
@@ -31,7 +31,6 @@ Recomendação: usar o caminho A para as cenas 2 a 7 (animar os PNGs com zoom e 
 |---|---|---|---|---|---|
 | 1 | 0–7 s | Fundo tinta `#0F172A` com título animado | Entrada suave das palavras | “Planilhas. Notas fiscais. Câmeras.” → “Dados viram decisão. Sem perder o controle.” | “Planilhas, notas fiscais, câmeras. Em uma padaria, tudo vira dado. O desafio é transformar isso em decisão sem perder o controle.” |
 | 2 | 7–12 s | Grade com as miniaturas das 5 imagens principais | Zoom-out revelando as cinco | “5 módulos · dados sintéticos · testes · medição” | “Este portfólio reúne cinco módulos, todos reconstruídos com dados sintéticos.” |
-| 3 | 12–22 s | `modulos/fluxo_caixa/imagens/fluxo_projetado_28_dias.png` | Zoom lento na faixa de cenários | “1 · Fluxo de caixa” / “28 dias, 3 cenários” / “Previsão conferida semana a semana” | “Um: fluxo de caixa. O saldo dos próximos vinte e oito dias em três cenários, com a previsão conferida semana a semana.” |
 | 4 | 22–32 s | `modulos/nota_fiscal/imagens/tela_conferencia_da_nota.png` | Pan da esquerda para a direita, parando em “Operador escolhe” | “2 · Nota fiscal” / “Preço e custo nunca vêm da IA” / “Empate: a pessoa escolhe” | “Dois: nota fiscal. O sistema sugere o produto, mas preço e custo nunca vêm da IA. Se há empate, quem escolhe é a pessoa.” |
 | 5 | 32–42 s | `modulos/custo_preco/imagens/tela_proposta_de_preco.png` | Zoom na linha “Revisar custo” | “3 · Custo e preço” / “23 de 23 erros de embalagem barrados” | “Três: custo e preço. Erro de embalagem na nota? Vinte e três de vinte e três barrados antes de virar preço.” |
 | 7 | 51–61 s | `modulos/cameras/imagens/anonimizacao_antes_depois.png` | Cortes entre os três quadros | “5 · Câmeras com privacidade por padrão” / “Anonimização local” / “Sem reconhecimento facial” | “Cinco: câmeras com privacidade por padrão. Pessoas anonimizadas no próprio computador, e nenhum reconhecimento facial.” |

@@ -96,3 +96,14 @@ h2 .n::before{content:none}
 .mais{border-top:0}.mais>summary{background:var(--bg);border:1px solid var(--border);border-radius:999px;padding:0 1.1rem}
 .ctrl button{background:#fff;border:1px solid var(--border);border-radius:999px}
 .atualizado{color:var(--muted)}
+.ver{display:inline-flex;align-items:center;gap:.4rem;margin-top:.5rem;font-size:.85rem;font-weight:600;color:var(--brand-dark)}
+/* telas maiores: os cards deixam de rolar e viram grade, para ver todos de uma vez */
+@media(min-width:640px){
+.trabalhos{max-width:860px}
+.carrossel{margin:1rem 0 0}
+.trilho{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem;overflow:visible;scroll-snap-type:none;padding:.3rem 0 1rem}
+.cartao-t{flex:auto;max-width:none}
+.cartao-t:hover{border-color:var(--brand);box-shadow:0 6px 18px rgba(15,23,42,.10)}
+.ctrl{display:none}
+}
+@media(min-width:960px){.trabalhos{max-width:1100px}.trilho{grid-template-columns:repeat(3,1fr)}}

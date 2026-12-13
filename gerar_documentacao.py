@@ -19,8 +19,8 @@ AVISO = "Todos os dados deste repositório são **sintéticos** (gerados com sem
 
 
 # Materiais seguros (nao aparecem no site, README raiz nem textos do LinkedIn). Esvazie para voltar a publicar.
-SEGURADOS = {"fluxo_caixa"}
-HOLD_FLUXO = "fluxo_caixa" in SEGURADOS
+SEGURADOS = set()
+HOLD_FLUXO = True  # modulo antigo de fluxo de caixa e pagina interativa removidos do repositorio
 OCULTOS = set()
 
 URL_SITE = "https://danielporteirinha-design.github.io/portfolio-modulos-dados/"
@@ -39,8 +39,7 @@ def carregar(nome: str) -> dict:
 
 
 def montar() -> list[dict]:
-    f, n, c, k = (carregar(x) for x in ("fluxo_caixa", "nota_fiscal", "custo_preco", "cameras"))
-    b, s = f["metricas_backtest"], f["simulador"]
+    n, c, k = (carregar(x) for x in ("nota_fiscal", "custo_preco", "cameras"))
     nr = n["regra_de_empate"]
     sem, com = nr["sem_a_regra"], nr["com_a_regra"]
     pol = c["politicas"]
@@ -49,50 +48,6 @@ def montar() -> list[dict]:
     cob = an["cobertura_margem_20pct"]
 
     return [
-        {
-            "pasta": "fluxo_caixa", "numero": 1, "titulo": "Fluxo de caixa projetado com conferência da previsão",
-            "resumo": "Projeta o saldo dos próximos 28 dias em três cenários, mede quanto a previsão errou semana a semana e simula uma compra à vista contra parcelada.",
-            "problema": "Saber se o caixa aguenta as próximas semanas, e quanto confiar nessa previsão. Uma projeção sem erro medido é só uma opinião com gráfico.",
-            "faz": [
-                "Projeta o saldo diário a partir de recebíveis por forma de pagamento (prazo e taxa vêm de cadastro, não do código), compras previstas e despesas de calendário.",
-                "Gera três cenários: cauteloso (−5% nas vendas), provável e otimista (+5%).",
-                "**Conferência da previsão:** a cada domingo, prevê a semana seguinte só com os dados disponíveis até ali e compara com o realizado (backtest).",
-                "Simulador de compra: compara pagar à vista ou parcelado sobre o saldo projetado, com o menor saldo, os dias no vermelho e um veredito em uma frase.",
-                "**Versão interativa** (`docs/interativo.html`): o visitante escolhe a semana de corte, o horizonte e os cenários, compara com o realizado e simula uma compra, tudo no navegador. O simulador em JavaScript é testado contra o Python (20 casos).",
-                "**Telas reais do sistema** (computador e celular), geradas com dados fictícios: ver `comum/telas_do_sistema.md`.",
-            ],
-            "regras": [
-                "Venda prevista de um dia = média dos mesmos dias da semana nas 4 últimas semanas (regra simples e auditável).",
-                "**Sem vazamento de futuro:** há um teste automático que altera os dados posteriores ao corte e exige que a projeção não mude.",
-                "Horizonte além do calendário conhecido e histórico insuficiente geram erro com mensagem clara, não um número inventado.",
-                "O simulador só lê e calcula: não grava nada.",
-            ],
-            "medicao": f["como_medir"],
-            "resultados": [
-                ("Semanas avaliadas no backtest", f"{b['semanas_avaliadas']}"),
-                ("Acerto da previsão de vendas (semanal)", pct(b["acerto_previsao_semanal"])),
-                ("Erro da previsão de vendas (diário, WAPE)", pct(b["wape_vendas_diario"])),
-                ("Erro médio absoluto do saldo no fim da semana", f"{brl(b['erro_medio_absoluto_saldo_fim_semana_brl'])} ({pct(b['erro_saldo_sobre_venda_semanal_media'])} das vendas semanais)"),
-                ("Viés do saldo (média dos erros)", brl(b["vies_saldo_fim_semana_brl"])),
-                ("Saldos reais dentro da faixa cauteloso–otimista", pct(b["cobertura_faixa_cenarios"])),
-                ("Alertas de saldo negativo emitidos / ocorridos", f"{b['semanas_com_alerta_saldo_negativo']} / {b['semanas_com_saldo_negativo_real']} (precisão {pct(b['precisao_alerta'], 0)}, revocação {pct(b['revocacao_alerta'], 0)})"),
-                (f"Simulador: compra de {brl(s['valor_compra'])} em {s['parcelas']}x a {pct(s['juros_ao_mes'], 0)} a.m.", f"à vista: menor saldo {brl(s['a_vista']['menor_saldo'])} ({s['a_vista']['dias_negativos']} dias negativos); parcelado: menor saldo {brl(s['parcelado']['menor_saldo'])}. Veredito: {s['veredito']}"),
-            ],
-            "destaques": [(pct(b["acerto_previsao_semanal"]), "acerto da previsão semanal de vendas"), (brl(b["erro_medio_absoluto_saldo_fim_semana_brl"]), "erro médio do saldo no fim da semana"), (f"{b['revocacao_alerta']:.0%}".replace(".", ","), "dos saldos negativos reais foram alertados")],
-            "imagens": [
-                ("fluxo_projetado_28_dias.png", "Fluxo de caixa projetado em 28 dias com três cenários", "Uso: saldo realizado, projeção provável e faixa cauteloso–otimista, com o menor saldo destacado."),
-                ("previsao_vs_realizado.png", "Previsão de vendas contra realizado por semana", "Medição: previsão contra realizado, semana a semana."),
-                ("erro_saldo_fim_semana.png", "Erro do saldo projetado no fim da semana", "Medição: erro do saldo projetado, em reais, a cada semana do backtest."),
-                ("simulador_compra.png", "Simulador de compra à vista contra parcelada", "Uso: efeito da compra à vista e da parcelada sobre o saldo projetado."),
-            ],
-            "limitacoes": [
-                f"**A data do gráfico e a do simulador foram escolhidas para ilustrar** (a do fluxo é a de menor saldo cauteloso entre as 8 últimas semanas; a do simulador é uma em que a decisão muda, {f['data_demonstracao_simulador']}). Não são datas típicas. As métricas de backtest, ao contrário, cobrem todas as {b['semanas_avaliadas']} semanas.",
-                f"A faixa cauteloso–otimista (±5%) é estreita: contém só {pct(b['cobertura_faixa_cenarios'], 0)} dos saldos reais. Uma faixa calibrada pelo erro histórico seria o próximo passo.",
-                f"Dos {b['semanas_com_alerta_saldo_negativo']} alertas de saldo negativo, {b['semanas_com_alerta_saldo_negativo'] - b['alertas_corretos']} foram falsos alarmes (precisão {pct(b['precisao_alerta'], 0)}).",
-                "Dados sintéticos com sazonalidade semanal simples; não modela feriados, festas nem mudanças de preço.",
-            ],
-            "stack": "Python, pandas, NumPy, Matplotlib, pytest",
-        },
         {
             "pasta": "nota_fiscal", "numero": 2, "titulo": "Leitura de nota fiscal: pareamento de itens com o cadastro",
             "resumo": "Casa cada item da nota com o produto do cadastro, aprende o que o operador confirma e se recusa a chutar quando há dúvida.",
@@ -295,7 +250,7 @@ def site(ms: list[dict]) -> str:
     hoje = datetime.date.today().strftime("%d/%m/%Y")
     def cartao_v(href, img, alt, rotulo, titulo, eager=False):
         return (f'<a class="cartao-t" href="{href}"><img src="{img}" alt="{alt}" width="1080" height="1350" loading="{"eager" if eager else "lazy"}">'
-                f'<span class="cx"><small>{rotulo}</small><strong>{titulo}</strong></span></a>')
+                f'<span class="cx"><small>{rotulo}</small><strong>{titulo}</strong><span class="ver">Abrir <span aria-hidden="true">→</span></span></span></a>')
     cartoes_carrossel = (
         cartao_v("leitura_documentos.html", "img/cards/card_documento_preco.webp", "Do documento ao preço: entrada, leitura e pareamento, conferência, custo e preço, gravação", "Estudo de caso", "Do documento ao preço", True)
         + cartao_v("fluxo_caixa_caso.html", "img/cards/card_fluxo_caixa.webp", "Em que dia o caixa aperta: saldo, entradas, saídas, cenários e sugestão", "Estudo de caso", "Fluxo de caixa projetado")
@@ -449,6 +404,17 @@ h2 .n::before{content:none}
 .mais{border-top:0}.mais>summary{background:var(--bg);border:1px solid var(--border);border-radius:999px;padding:0 1.1rem}
 .ctrl button{background:#fff;border:1px solid var(--border);border-radius:999px}
 .atualizado{color:var(--muted)}
+.ver{display:inline-flex;align-items:center;gap:.4rem;margin-top:.5rem;font-size:.85rem;font-weight:600;color:var(--brand-dark)}
+/* telas maiores: os cards deixam de rolar e viram grade, para ver todos de uma vez */
+@media(min-width:640px){
+.trabalhos{max-width:860px}
+.carrossel{margin:1rem 0 0}
+.trilho{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem;overflow:visible;scroll-snap-type:none;padding:.3rem 0 1rem}
+.cartao-t{flex:auto;max-width:none}
+.cartao-t:hover{border-color:var(--brand);box-shadow:0 6px 18px rgba(15,23,42,.10)}
+.ctrl{display:none}
+}
+@media(min-width:960px){.trabalhos{max-width:1100px}.trilho{grid-template-columns:repeat(3,1fr)}}
 """
 
 
@@ -475,17 +441,15 @@ def re_md(t: str) -> str:
 def posts(ms: list[dict]) -> str:
     L = ["# Posts de divulgação (um por módulo)", "",
          "Ritmo sugerido: um post a cada 7 a 10 dias, na ordem abaixo. Cada post abre com o problema, mostra um número, admite um erro e termina com o link. Anexe a imagem indicada. Ajuste o tom para o seu. O link já aponta para o site publicado.", ""]
-    ordem = ["fluxo_caixa", "nota_fiscal", "custo_preco", "cameras"]
+    ordem = ["nota_fiscal", "custo_preco", "cameras"]
     por = {m["pasta"]: m for m in ms}
     ordem = [p for p in ordem if p in por]
     ganchos = {
-        "fluxo_caixa": "Uma projeção de caixa sem erro medido é só uma opinião com gráfico.",
         "nota_fiscal": "Digitar nota fiscal item por item é lento. Deixar a IA chutar o produto é pior.",
         "custo_preco": "O fornecedor aumentou o custo e o preço de venda ficou parado. Ninguém percebeu.",
         "cameras": "A câmera avisa o gestor no celular. Quem decide é ele.",
     }
     fecho = {
-        "fluxo_caixa": "O que eu aprendi: a faixa de cenários que desenhei cobre só 58% dos saldos reais. Está publicado como limitação.",
         "nota_fiscal": "O que deu errado: na primeira medição, a pontuação saturava e as sugestões erradas eram todas empates. A regra de empate nasceu daí.",
         "custo_preco": "O que deu errado: na minha simulação, a proposta por nota não ganhou da revisão trimestral em margem. O ganho está em outro lugar, e eu publiquei o resultado como saiu.",
         "cameras": "Limite importante: nenhuma margem de segurança cobre uma pessoa que o detector não viu. Por isso a retenção de imagens tem que ser curta.",

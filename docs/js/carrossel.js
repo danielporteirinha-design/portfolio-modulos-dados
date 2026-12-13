@@ -25,7 +25,7 @@
     trilho.scrollTo({ left: c.offsetLeft - (trilho.clientWidth - c.clientWidth) / 2, behavior: reduz ? 'auto' : 'smooth' });
     marcar();
   }
-  function iniciar() { if (reduz || pausadoPeloUsuario || timer) return; timer = setInterval(function () { ir(atual + 1); }, 4000); }
+  function iniciar() { if (reduz || pausadoPeloUsuario || timer || (window.matchMedia && window.matchMedia('(min-width:640px)').matches)) return; timer = setInterval(function () { ir(atual + 1); }, 4000); }
   function parar() { if (timer) { clearInterval(timer); timer = null; } }
 
   trilho.addEventListener('scroll', function () {
