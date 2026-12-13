@@ -1,5 +1,5 @@
 /* Portfolio: visual executivo, claro e discreto, desenhado para celular (coluna unica, tambem no computador). Ver comum/identidade_visual.md. */
-:root{--bg:#fff;--soft:#F8FAFC;--card:#F6F8FB;--surface:#fff;--border:#E7EBF0;--text:#1E293B;--muted:#64748B;--brand:#4F7C82;--brand-dark:#3C6167;--brand-soft:#EEF4F5;--ink:#334155;--dourado-forte:#B7791F;--col:680px}
+:root{--bg:#E9EEF3;--soft:#F8FAFC;--card:#E8EFF3;--surface:#fff;--border:#CBD5E1;--text:#1E293B;--muted:#64748B;--brand:#4F7C82;--brand-dark:#3C6167;--brand-soft:#DDEBEE;--ink:#334155;--dourado-forte:#B7791F;--col:680px}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:64px;-webkit-text-size-adjust:100%}
 body{margin:0;font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Helvetica,Arial,sans-serif;color:var(--text);background:var(--bg);-webkit-font-smoothing:antialiased}
 .pular{position:absolute;left:-999px}.pular:focus{left:8px;top:8px;background:#fff;padding:.6rem 1rem;border-radius:8px;z-index:20}
@@ -17,7 +17,7 @@ main{max-width:var(--col);margin:0 auto;padding:0 1.25rem 2.5rem}
 section{padding:0;margin-top:1.4rem;background:none}
 main>section{background:var(--surface);border:1px solid var(--border);border-radius:18px;padding:1.2rem;box-shadow:0 1px 2px rgba(15,23,42,.03)}
 main>.intro{background:none;border:0;box-shadow:none;padding:.2rem 0;color:var(--muted)}
-.chamada{margin:1rem 0 0}.chamada a{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:56px;padding:.9rem 1.1rem;border-radius:14px;background:var(--brand-soft);color:var(--brand-dark);text-decoration:none;line-height:1.4;font-size:.92rem;border:1px solid #DCE8EA}
+.atualizado{margin:.5rem 0 0;color:var(--muted);font-size:.82rem}.destaque-caso{padding-bottom:.4rem}.destaque-caso p{color:var(--ink)}.chamada{margin:1rem 0 0}.chamada a{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:56px;padding:.9rem 1.1rem;border-radius:14px;background:var(--brand-soft);color:var(--brand-dark);text-decoration:none;line-height:1.4;font-size:.92rem;border:1px solid #DCE8EA}
 .chamada a strong{color:var(--text);font-weight:600}
 h2{margin:0 0 .5rem;display:flex;flex-direction:column;gap:.3rem;font-size:1.25rem;line-height:1.3;letter-spacing:-.01em;font-weight:650}
 .n,.rot{background:none;color:var(--brand);font-size:.72rem;font-weight:600;letter-spacing:.1em;width:auto;height:auto;display:block;border-radius:0}
@@ -44,6 +44,14 @@ summary{cursor:pointer}
 code{background:var(--card);padding:.05rem .3rem;border-radius:5px;font-size:.86em;word-break:break-word}.stack{color:var(--muted);font-size:.85rem;margin-top:1.4rem}
 .sobre,.trabalhos{max-width:var(--col);margin:0 auto;padding:1.4rem 1.25rem .2rem}
 .sobre h2,.trabalhos h2{font-size:1.3rem}
+.sobre,.trabalhos{background:#fff;border:1px solid var(--border);border-top:4px solid var(--brand);border-radius:18px;box-shadow:0 2px 10px rgba(15,23,42,.07);margin:1rem .75rem;padding:1.4rem 1.25rem 1.2rem}
+@media(min-width:720px){.sobre,.trabalhos{margin:1rem auto}}
+.destaque-caso{background:#FFF7E6;border-color:#E3C27A;border-top-color:var(--dourado-forte)}
+.destaque-caso .rot{color:var(--dourado-forte)}
+.destaque-caso .chamada a{background:#fff;border:1px solid #E3C27A}
+main>section{border-top:4px solid var(--brand);box-shadow:0 2px 10px rgba(15,23,42,.07)}
+.num,.perfil,.fatos li,.cartao{border:1px solid #D3DEE6}
+nav{background:var(--bg)}
 .fatos{list-style:none;padding:0;margin:1.1rem 0;display:grid;grid-template-columns:1fr 1fr;gap:.6rem}.fatos li{margin:0;background:var(--card);border-radius:14px;padding:.75rem .85rem;font-size:.88rem;line-height:1.35}.fatos strong{display:block;font-size:.68rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-bottom:.25rem;font-weight:600}
 .indic{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;margin:1.1rem 0}.duplo{display:grid;gap:.6rem;margin:1rem 0}.perfil{background:var(--card);border-radius:14px;padding:.9rem 1rem}.perfil small{display:block;font-size:.68rem;text-transform:uppercase;letter-spacing:.09em;color:var(--brand);font-weight:600;margin-bottom:.3rem}.perfil ul{margin:0;padding-left:1.1rem;font-size:.9rem}.perfil li{margin:.3rem 0}
 .links{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.1rem 0 .4rem}

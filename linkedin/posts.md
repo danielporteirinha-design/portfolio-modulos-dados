@@ -2,28 +2,7 @@
 
 Ritmo sugerido: um post a cada 7 a 10 dias, na ordem abaixo. Cada post abre com o problema, mostra um número, admite um erro e termina com o link. Anexe a imagem indicada. Ajuste o tom para o seu. O link já aponta para o site publicado.
 
-## Post 1: Fluxo de caixa projetado com conferência da previsão
-
-**Imagem:** `modulos/fluxo_caixa/imagens/fluxo_projetado_28_dias.png`
-
-```text
-Uma projeção de caixa sem erro medido é só uma opinião com gráfico.
-
-Projeta o saldo dos próximos 28 dias em três cenários, mede quanto a previsão errou semana a semana e simula uma compra à vista contra parcelada.
-
-→ 96,8% acerto da previsão semanal de vendas
-→ R$ 1.666,69 erro médio do saldo no fim da semana
-→ 100% dos saldos negativos reais foram alertados
-
-O que eu aprendi: a faixa de cenários que desenhei cobre só 58% dos saldos reais. Está publicado como limitação.
-
-Dados 100% sintéticos, com testes e as limitações no README.
-Código e medições: https://danielporteirinha-design.github.io/portfolio-modulos-dados/
-
-#AnáliseDeDados #Automação #Python #PowerBI #IA
-```
-
-## Post 2: Leitura de nota fiscal: pareamento de itens com o cadastro
+## Post 1: Leitura de nota fiscal: pareamento de itens com o cadastro
 
 **Imagem:** `modulos/nota_fiscal/imagens/tela_conferencia_da_nota.png`
 
@@ -44,7 +23,7 @@ Código e medições: https://danielporteirinha-design.github.io/portfolio-modul
 #AnáliseDeDados #Automação #Python #PowerBI #IA
 ```
 
-## Post 3: Custo e preço de venda a partir da nota
+## Post 2: Custo e preço de venda a partir da nota
 
 **Imagem:** `modulos/custo_preco/imagens/tela_proposta_de_preco.png`
 
@@ -65,7 +44,7 @@ Código e medições: https://danielporteirinha-design.github.io/portfolio-modul
 #AnáliseDeDados #Automação #Python #PowerBI #IA
 ```
 
-## Post 4: Cadastro de imagem de produto
+## Post 3: Cadastro de imagem de produto
 
 **Imagem:** `modulos/cadastro_imagem/imagens/antes_e_depois.png`
 
@@ -86,7 +65,7 @@ Código e medições: https://danielporteirinha-design.github.io/portfolio-modul
 #AnáliseDeDados #Automação #Python #PowerBI #IA
 ```
 
-## Post 5: IA em câmeras de monitoramento, com privacidade por padrão
+## Post 4: IA em câmeras de monitoramento, com privacidade por padrão
 
 **Imagem:** `modulos/cameras/imagens/anonimizacao_antes_depois.png`
 

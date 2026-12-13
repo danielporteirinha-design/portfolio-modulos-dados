@@ -2,13 +2,12 @@
 
 > Todos os dados deste repositório são **sintéticos** (gerados com semente fixa). Nada aqui representa empresa, cliente, fornecedor ou pessoa real.
 
-Cinco módulos independentes, extraídos de problemas reais de gestão de varejo alimentício e **reconstruídos do zero com dados sintéticos**, cada um com testes, medição do resultado e uma seção de limitações. Este repositório não contém o sistema de gestão completo, nem dados, clientes ou fornecedores reais.
+4 módulos independentes, extraídos de problemas reais de gestão de varejo alimentício e **reconstruídos do zero com dados sintéticos**, cada um com testes, medição do resultado e uma seção de limitações. Este repositório não contém o sistema de gestão completo, nem dados, clientes ou fornecedores reais.
 
 ## Módulos
 
 | # | Módulo | Resultado medido (dados sintéticos) |
 |---|---|---|
-| 1 | [Fluxo de caixa projetado com conferência da previsão](modulos/fluxo_caixa/README.md) | **96,8%** acerto da previsão semanal de vendas; **R$ 1.666,69** erro médio do saldo no fim da semana |
 | 2 | [Leitura de nota fiscal: pareamento de itens com o cadastro](modulos/nota_fiscal/README.md) | **99,9%** precisão das sugestões exibidas; **100%** dos itens têm o produto certo entre as 3 opções |
 | 3 | [Custo e preço de venda a partir da nota](modulos/custo_preco/README.md) | **23/23** erros de embalagem barrados antes de virar preço; **34,3%** margem média da política B2 (meta 33,8%) |
 | 4 | [Cadastro de imagem de produto](modulos/cadastro_imagem/README.md) | **23/23** defeitos barrados com o motivo certo; **34/37** recortes com IoU ≥ 0,90 |

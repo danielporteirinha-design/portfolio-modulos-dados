@@ -7,14 +7,20 @@ Uso:  python gerar_documentacao.py
 """
 from __future__ import annotations
 
+import datetime
 import html
 import json
+import re
 import shutil
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent
 AVISO = "Todos os dados deste repositório são **sintéticos** (gerados com semente fixa). Nada aqui representa empresa, cliente, fornecedor ou pessoa real."
 
+
+# Materiais seguros (nao aparecem no site, README raiz nem textos do LinkedIn). Esvazie para voltar a publicar.
+SEGURADOS = {"fluxo_caixa"}
+HOLD_FLUXO = "fluxo_caixa" in SEGURADOS
 
 URL_SITE = "https://danielporteirinha-design.github.io/portfolio-modulos-dados/"
 
@@ -274,7 +280,7 @@ def readme_modulo(m: dict) -> str:
 def readme_raiz(ms: list[dict]) -> str:
     L = ["# Portfólio de módulos: dados, automação e IA com controle humano", "",
          f"> {AVISO}", "",
-         "Cinco módulos independentes, extraídos de problemas reais de gestão de varejo alimentício e **reconstruídos do zero com dados sintéticos**, cada um com testes, medição do resultado e uma seção de limitações. Este repositório não contém o sistema de gestão completo, nem dados, clientes ou fornecedores reais.", "",
+         f"{len(ms)} módulos independentes, extraídos de problemas reais de gestão de varejo alimentício e **reconstruídos do zero com dados sintéticos**, cada um com testes, medição do resultado e uma seção de limitações. Este repositório não contém o sistema de gestão completo, nem dados, clientes ou fornecedores reais.", "",
          "## Módulos", "", "| # | Módulo | Resultado medido (dados sintéticos) |", "|---|---|---|"]
     for m in ms:
         top = "; ".join(f"**{v}** {t}" for v, t in m["destaques"][:2])
@@ -319,42 +325,51 @@ def site(ms: list[dict]) -> str:
 <p class="stack"><strong>Stack:</strong> {e(m['stack'])}</p>
 </details>
 </section>""")
-    cartoes_carrossel = "".join(
-        f'<a class="cartao-t" href="#{m["pasta"]}"><img src="img/{m["pasta"]}__{m["imagens"][0][0]}" alt="{e(m["imagens"][0][1])}" loading="{"eager" if i == 0 else "lazy"}">'
+    hoje = datetime.date.today().strftime("%d/%m/%Y")
+    cartao_caso = ('<a class="cartao-t" href="leitura_documentos.html"><img src="img/leitura/leitura_03.webp" alt="Tela Lançar despesa no celular" loading="eager">'
+                   '<span class="cx"><small>Estudo de caso</small><strong>Leitura de notas e boletos</strong>'
+                   '<span class="kpi">Foto ou PDF <em>a IA lê, a pessoa confere</em></span></span></a>')
+    cartoes_carrossel = cartao_caso + "".join(
+        f'<a class="cartao-t" href="#{m["pasta"]}"><img src="img/{m["pasta"]}__{m["imagens"][0][0]}" alt="{e(m["imagens"][0][1])}" loading="lazy">'
         f'<span class="cx"><small>Módulo {m["numero"]}</small><strong>{e(m["titulo"].split(":")[0].split(" com ")[0])}</strong>'
         f'<span class="kpi">{e(m["destaques"][0][0])} <em>{e(m["destaques"][0][1])}</em></span></span></a>'
         for i, m in enumerate(ms))
-    cartoes_carrossel += '<a class="cartao-t" href="interativo.html"><img src="img/sistema/fluxo_mobile.webp" alt="Tela de fluxo de caixa no celular" loading="lazy"><span class="cx"><small>Interativo</small><strong>Projeção e simulador</strong><span class="kpi">Teste no navegador <em>filtros e compra à vista ou parcelada</em></span></span></a>'
+    if not HOLD_FLUXO:
+      cartoes_carrossel += '<a class="cartao-t" href="interativo.html"><img src="img/sistema/fluxo_mobile.webp" alt="Tela de fluxo de caixa no celular" loading="lazy"><span class="cx"><small>Interativo</small><strong>Projeção e simulador</strong><span class="kpi">Teste no navegador <em>filtros e compra à vista ou parcelada</em></span></span></a>'
     nav = "".join(f'<a href="#{m["pasta"]}">{m["numero"]}. {e(m["titulo"].split(":")[0].split(" com ")[0])}</a>' for m in ms)
     return f"""<!DOCTYPE html>
 <html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Portfólio de módulos: dados, automação e IA com controle humano</title>
-<meta name="description" content="Cinco módulos de dados e automação para varejo, com dados sintéticos, medição de resultado e limitações publicadas.">
+<meta name="description" content="Módulos de dados e automação para varejo, com dados sintéticos, medição de resultado e limitações publicadas.">
 <meta name="theme-color" content="#FFFFFF"><meta name="color-scheme" content="light">
 <link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="img/icone_192.png"><link rel="apple-touch-icon" href="img/icone_180.png">
 <link rel="stylesheet" href="css/site.css"></head><body>
 <a class="pular" href="#conteudo">Ir para o conteúdo</a>
 <header><p class="eyebrow">Daniel Sarmento</p><h1>Dados, automação e IA com controle humano</h1><p class="sub">Gestão de operação e desenvolvimento de sistemas para varejo alimentício. Graduando em Ciência de Dados.</p>
+<p class="atualizado">Última atualização: {hoje}</p>
 <p class="aviso">Todos os dados deste portfólio são sintéticos. Nenhuma empresa, cliente, fornecedor ou pessoa real, e nenhum reconhecimento facial.</p></header>
+<section class="trabalhos destaque-caso" aria-labelledby="t-dest"><h2 id="t-dest"><span class="rot">EM DESTAQUE</span><span>Leitura de notas fiscais e boletos por foto ou PDF</span></h2>
+<p>Estudo de caso do sistema de gestão: a pessoa fotografa o documento, a IA preenche fornecedor, itens e vencimentos, e nada é gravado antes da conferência humana. Telas e documentos fictícios.</p>
+<p class="chamada"><a href="leitura_documentos.html"><span><strong>Ler o estudo de caso</strong><br>Passo a passo com 23 telas, prevenção de duplicidade e integração com contas a pagar</span><span aria-hidden="true">→</span></a></p></section>
 <section class="sobre" aria-labelledby="t-sobre"><h2 id="t-sobre"><span class="rot">SOBRE</span><span>Gestor que programa, programador que conhece a operação</span></h2>
 <p>Atuo na operação de varejo alimentício desde 1999 e hoje faço a gestão de dados e sistemas de uma empresa com matriz e duas filiais. Isso me dá o contexto para escrever software que resolve problema de balcão, estoque e caixa, e a disciplina para medir se resolveu.</p>
 <div class="indic"><div class="num"><strong>25+ anos</strong><span>na operação de varejo alimentício</span></div><div class="num"><strong>3 lojas</strong><span>com sistemas que desenvolvi em uso</span></div><div class="num"><strong>−70%</strong><span>no tempo de emissão de relatórios, em sistema multiusuário (Excel/VBA e Access)</span></div><div class="num"><strong>300+</strong><span>alunos de Excel, do básico ao avançado</span></div></div>
 <div class="duplo"><div class="perfil"><small>Como gestor</small><ul><li>Gestão da operação de matriz e filiais: compras, produção, estoque, equipe e caixa</li><li>Decisão com dados: indicadores financeiros e operacionais em Power BI</li><li>Pontos de controle, rotinas de conferência e validação com o contador</li></ul></div>
 <div class="perfil"><small>Como programador</small><ul><li>Sistema de gestão web (Python e Django) e aplicações em React, TypeScript e Firebase</li><li>Automação em Excel/VBA, Access e SQL; ETL com Power Query</li><li>IA como apoio, com decisão humana, testes e histórico auditável</li></ul></div></div>
 <ul class="fatos"><li><strong>Formação</strong>Ciência de Dados, Estácio (2026 a 2028)</li><li><strong>Também</strong>Técnico em Gestão de Negócios; IA aplicada (IA Express, 2026)</li></ul>
-<p class="links"><a class="btn" href="https://www.linkedin.com/in/daniel-sarmento-4a50b0169">LinkedIn</a><a class="btn sec" href="interativo.html">Experimente os simuladores</a><a class="btn sec" href="ganho_tempo.html">Nota fiscal com IA: ganho de tempo</a></p></section>
+<p class="links"><a class="btn" href="https://www.linkedin.com/in/daniel-sarmento-4a50b0169">LinkedIn</a>{"" if HOLD_FLUXO else '<a class="btn sec" href="interativo.html">Experimente os simuladores</a>'}<a class="btn sec" href="ganho_tempo.html">Nota fiscal com IA: ganho de tempo</a></p></section>
 <section class="trabalhos" aria-labelledby="t-trab"><h2 id="t-trab"><span class="rot">TRABALHOS</span><span>Módulos já realizados</span></h2>
 <div class="carrossel" id="carrossel" role="region" aria-roledescription="carrossel" aria-label="Trabalhos realizados">
 <div class="trilho" id="trilho" tabindex="0">{cartoes_carrossel}</div>
 <div class="ctrl"><button type="button" id="ant" aria-label="Trabalho anterior">←</button><div class="pontos" id="pontos"></div><button type="button" id="prox" aria-label="Próximo trabalho">→</button><button type="button" id="pausa" aria-pressed="false" aria-label="Pausar rotação automática">Pausar</button></div></div></section>
-<nav aria-label="Módulos">{nav}<a class="destaque" href="interativo.html">Experimente</a></nav>
+<nav aria-label="Módulos"><a href="leitura_documentos.html">Leitura de documentos</a>{nav}{"" if HOLD_FLUXO else '<a class="destaque" href="interativo.html">Experimente</a>'}</nav>
 <main id="conteudo">
 <section class="intro"><p>Cada módulo é independente e foi reconstruído do zero a partir de um problema real de gestão. Todos têm testes, uma medição explícita do resultado e uma seção honesta sobre o que não funcionou.</p>
-<p class="chamada"><a href="interativo.html"><span><strong>Experimente no navegador</strong><br>Projeção de caixa com filtros e simulador de compra à vista ou parcelada</span><span aria-hidden="true">→</span></a></p>
+{"" if HOLD_FLUXO else '<p class="chamada"><a href="interativo.html"><span><strong>Experimente no navegador</strong><br>Projeção de caixa com filtros e simulador de compra à vista ou parcelada</span><span aria-hidden="true">→</span></a></p>'}
 </section>
 {''.join(secoes)}
 </main>
-<footer><p>Daniel Sarmento · <a href="https://www.linkedin.com/in/daniel-sarmento-4a50b0169">LinkedIn</a></p>
+<footer><p class="atualizado">Última atualização: {hoje}</p><p>Daniel Sarmento · <a href="https://www.linkedin.com/in/daniel-sarmento-4a50b0169">LinkedIn</a></p>
 <p>Uso de tributos e de câmeras em produção exige validação com contador e com advogado de proteção de dados.</p></footer><script src="js/carrossel.js"></script></body></html>"""
 
 
@@ -378,7 +393,7 @@ def _md(t: str) -> str:
 
 
 CSS = """/* Portfolio: visual executivo, claro e discreto, desenhado para celular (coluna unica, tambem no computador). Ver comum/identidade_visual.md. */
-:root{--bg:#fff;--soft:#F8FAFC;--card:#F6F8FB;--surface:#fff;--border:#E7EBF0;--text:#1E293B;--muted:#64748B;--brand:#4F7C82;--brand-dark:#3C6167;--brand-soft:#EEF4F5;--ink:#334155;--dourado-forte:#B7791F;--col:680px}
+:root{--bg:#E9EEF3;--soft:#F8FAFC;--card:#E8EFF3;--surface:#fff;--border:#CBD5E1;--text:#1E293B;--muted:#64748B;--brand:#4F7C82;--brand-dark:#3C6167;--brand-soft:#DDEBEE;--ink:#334155;--dourado-forte:#B7791F;--col:680px}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:64px;-webkit-text-size-adjust:100%}
 body{margin:0;font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Helvetica,Arial,sans-serif;color:var(--text);background:var(--bg);-webkit-font-smoothing:antialiased}
 .pular{position:absolute;left:-999px}.pular:focus{left:8px;top:8px;background:#fff;padding:.6rem 1rem;border-radius:8px;z-index:20}
@@ -396,7 +411,7 @@ main{max-width:var(--col);margin:0 auto;padding:0 1.25rem 2.5rem}
 section{padding:0;margin-top:1.4rem;background:none}
 main>section{background:var(--surface);border:1px solid var(--border);border-radius:18px;padding:1.2rem;box-shadow:0 1px 2px rgba(15,23,42,.03)}
 main>.intro{background:none;border:0;box-shadow:none;padding:.2rem 0;color:var(--muted)}
-.chamada{margin:1rem 0 0}.chamada a{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:56px;padding:.9rem 1.1rem;border-radius:14px;background:var(--brand-soft);color:var(--brand-dark);text-decoration:none;line-height:1.4;font-size:.92rem;border:1px solid #DCE8EA}
+.atualizado{margin:.5rem 0 0;color:var(--muted);font-size:.82rem}.destaque-caso{padding-bottom:.4rem}.destaque-caso p{color:var(--ink)}.chamada{margin:1rem 0 0}.chamada a{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:56px;padding:.9rem 1.1rem;border-radius:14px;background:var(--brand-soft);color:var(--brand-dark);text-decoration:none;line-height:1.4;font-size:.92rem;border:1px solid #DCE8EA}
 .chamada a strong{color:var(--text);font-weight:600}
 h2{margin:0 0 .5rem;display:flex;flex-direction:column;gap:.3rem;font-size:1.25rem;line-height:1.3;letter-spacing:-.01em;font-weight:650}
 .n,.rot{background:none;color:var(--brand);font-size:.72rem;font-weight:600;letter-spacing:.1em;width:auto;height:auto;display:block;border-radius:0}
@@ -423,6 +438,14 @@ summary{cursor:pointer}
 code{background:var(--card);padding:.05rem .3rem;border-radius:5px;font-size:.86em;word-break:break-word}.stack{color:var(--muted);font-size:.85rem;margin-top:1.4rem}
 .sobre,.trabalhos{max-width:var(--col);margin:0 auto;padding:1.4rem 1.25rem .2rem}
 .sobre h2,.trabalhos h2{font-size:1.3rem}
+.sobre,.trabalhos{background:#fff;border:1px solid var(--border);border-top:4px solid var(--brand);border-radius:18px;box-shadow:0 2px 10px rgba(15,23,42,.07);margin:1rem .75rem;padding:1.4rem 1.25rem 1.2rem}
+@media(min-width:720px){.sobre,.trabalhos{margin:1rem auto}}
+.destaque-caso{background:#FFF7E6;border-color:#E3C27A;border-top-color:var(--dourado-forte)}
+.destaque-caso .rot{color:var(--dourado-forte)}
+.destaque-caso .chamada a{background:#fff;border:1px solid #E3C27A}
+main>section{border-top:4px solid var(--brand);box-shadow:0 2px 10px rgba(15,23,42,.07)}
+.num,.perfil,.fatos li,.cartao{border:1px solid #D3DEE6}
+nav{background:var(--bg)}
 .fatos{list-style:none;padding:0;margin:1.1rem 0;display:grid;grid-template-columns:1fr 1fr;gap:.6rem}.fatos li{margin:0;background:var(--card);border-radius:14px;padding:.75rem .85rem;font-size:.88rem;line-height:1.35}.fatos strong{display:block;font-size:.68rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-bottom:.25rem;font-weight:600}
 .indic{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;margin:1.1rem 0}.duplo{display:grid;gap:.6rem;margin:1rem 0}.perfil{background:var(--card);border-radius:14px;padding:.9rem 1rem}.perfil small{display:block;font-size:.68rem;text-transform:uppercase;letter-spacing:.09em;color:var(--brand);font-weight:600;margin-bottom:.3rem}.perfil ul{margin:0;padding-left:1.1rem;font-size:.9rem}.perfil li{margin:.3rem 0}
 .links{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.1rem 0 .4rem}
@@ -469,6 +492,7 @@ def posts(ms: list[dict]) -> str:
          "Ritmo sugerido: um post a cada 7 a 10 dias, na ordem abaixo. Cada post abre com o problema, mostra um número, admite um erro e termina com o link. Anexe a imagem indicada. Ajuste o tom para o seu. O link já aponta para o site publicado.", ""]
     ordem = ["fluxo_caixa", "nota_fiscal", "custo_preco", "cadastro_imagem", "cameras"]
     por = {m["pasta"]: m for m in ms}
+    ordem = [p for p in ordem if p in por]
     ganchos = {
         "fluxo_caixa": "Uma projeção de caixa sem erro medido é só uma opinião com gráfico.",
         "nota_fiscal": "Digitar nota fiscal item por item é lento. Deixar a IA chutar o produto é pior.",
@@ -510,7 +534,8 @@ def _icones_e_manifesto() -> None:
 
 
 def main() -> None:
-    ms = montar()
+    ms_todos = montar()
+    ms = [m for m in ms_todos if m["pasta"] not in SEGURADOS]
     for m in ms:
         (RAIZ / "modulos" / m["pasta"] / "README.md").write_text(readme_modulo(m), encoding="utf-8")
     (RAIZ / "README.md").write_text(readme_raiz(ms), encoding="utf-8")
@@ -521,6 +546,10 @@ def main() -> None:
         for arq, *_ in m["imagens"]:
             shutil.copy2(RAIZ / "modulos" / m["pasta"] / "imagens" / arq, RAIZ / "docs" / "img" / f"{m['pasta']}__{arq}")
     (RAIZ / "docs" / "index.html").write_text(site(ms), encoding="utf-8")
+    caso = RAIZ / "docs" / "leitura_documentos.html"
+    if caso.exists():
+        data = datetime.date.today().strftime("%d/%m/%Y")
+        caso.write_text(re.sub(r"<!--data-->.*?<!--/data-->", f"<!--data-->{data}<!--/data-->", caso.read_text(encoding="utf-8")), encoding="utf-8")
     _icones_e_manifesto()
     (RAIZ / "docs" / ".nojekyll").write_text("", encoding="utf-8")
     (RAIZ / "linkedin").mkdir(exist_ok=True)

@@ -3,34 +3,6 @@
 Cada card cabe no campo de descrição do projeto. Publique um por vez (ordem sugerida abaixo), com o link do GitHub Pages e a imagem principal anexada.
 Todos os números são de dados sintéticos e o card diz isso. Não retire essa frase.
 
-## 1. Fluxo de caixa projetado com conferência da previsão
-
-**Imagem para anexar:** `modulos/fluxo_caixa/imagens/fluxo_projetado_28_dias.png`
-
-**Texto:**
-
-```text
-Projeta o saldo dos próximos 28 dias em três cenários, mede quanto a previsão errou semana a semana e simula uma compra à vista contra parcelada.
-
-Problema: Saber se o caixa aguenta as próximas semanas, e quanto confiar nessa previsão. Uma projeção sem erro medido é só uma opinião com gráfico.
-
-Solução:
-• Projeta o saldo diário a partir de recebíveis por forma de pagamento (prazo e taxa vêm de cadastro, não do código), compras previstas e despesas de calendário.
-• Gera três cenários: cauteloso (−5% nas vendas), provável e otimista (+5%).
-• Conferência da previsão: a cada domingo, prevê a semana seguinte só com os dados disponíveis até ali e compara com o realizado (backtest).
-
-Resultado medido (dados sintéticos):
-• 96,8%: acerto da previsão semanal de vendas
-• R$ 1.666,69: erro médio do saldo no fim da semana
-• 100%: dos saldos negativos reais foram alertados
-
-Limitação que publiquei: A data do gráfico e a do simulador foram escolhidas para ilustrar (a do fluxo é a de menor saldo cauteloso entre as 8 últimas semanas; a do simulador é uma em que a decisão muda, 2026-02-15). Não são datas típicas. As métricas de backtest, ao contrário, cobrem todas as 64 semanas.
-
-Stack: Python, pandas, NumPy, Matplotlib, pytest
-
-Todos os dados são sintéticos; o repositório não contém sistema, dados ou imagens reais.
-```
-
 ## 2. Leitura de nota fiscal: pareamento de itens com o cadastro
 
 **Imagem para anexar:** `modulos/nota_fiscal/imagens/tela_conferencia_da_nota.png`
