@@ -138,6 +138,7 @@ def montar() -> list[dict]:
             "stack": "Python, `Decimal`, pandas, NumPy, Matplotlib, pytest",
         },
         {
+            "nota": "Sem reconhecimento facial: nenhuma função do módulo identifica quem é a pessoa.",
             "pasta": "cameras", "numero": 5, "titulo": "IA em câmeras de monitoramento, com privacidade por padrão",
             "resumo": "IA sobre as câmeras do caixa: marca possíveis erros e furtos na gaveta e avisa o gestor por notificação no celular, para ele conferir as imagens e decidir. A IA só indica. Este módulo publica a parte medida com dados sintéticos: anonimização, contagem e verificação com três estados.",
             "problema": "Erro de troco, gaveta aberta fora de hora e diferença de caixa passam despercebidos no meio da correria, e ninguém assiste a todas as câmeras o dia inteiro. O gestor só descobria no fechamento. Câmeras também geram imagem de clientes e de funcionários, então o desenho precisa de privacidade e de revisão humana.",
@@ -226,6 +227,7 @@ def site(ms: list[dict]) -> str:
         figuras = "".join(figs_l[1:])
         fig_topo = figs_l[0] if figs_l else ""
         lead = m["resumo"].split(". ")[0].rstrip(".") + "."
+        nota_html = f'<p class="selo-nota">{e(m["nota"])}</p>' if m.get("nota") else ""
         linhas = "".join(f"<tr><th scope='row'>{e(a)}</th><td>{e(b)}</td></tr>" for a, b in m["resultados"])
         lim = "".join(f"<li>{_md(x)}</li>" for x in m["limitacoes"])
         regras = "".join(f"<li>{_md(x)}</li>" for x in m["regras"])
@@ -235,6 +237,7 @@ def site(ms: list[dict]) -> str:
         secoes.append(f"""<section id="{m['pasta']}">
 <h2><span class="n">{m['numero']}</span><span>{e(m['titulo'])}</span></h2>
 <p class="lead">{e(lead)}</p>
+{nota_html}
 <div class="figs">{fig_topo}</div>
 <div class="nums">{cards}</div>
 <details class="mais"><summary>Ver problema, regras, medição e limitações</summary>
@@ -248,6 +251,7 @@ def site(ms: list[dict]) -> str:
 </details>
 </section>""")
     hoje = datetime.date.today().strftime("%d/%m/%Y")
+    foto_tag = '<img src="img/perfil.webp" alt="">' if (RAIZ / "docs" / "img" / "perfil.webp").exists() else ""
     def cartao_v(href, img, alt, rotulo, titulo, eager=False):
         return (f'<a class="cartao-t" href="{href}"><img src="{img}" alt="{alt}" width="1080" height="1350" loading="{"eager" if eager else "lazy"}">'
                 f'<span class="cx"><small>{rotulo}</small><strong>{titulo}</strong><span class="ver">Abrir <span aria-hidden="true">→</span></span></span></a>')
@@ -266,17 +270,13 @@ def site(ms: list[dict]) -> str:
 <link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="img/icone_192.png"><link rel="apple-touch-icon" href="img/icone_180.png">
 <link rel="stylesheet" href="css/site.css"></head><body>
 <a class="pular" href="#conteudo">Ir para o conteúdo</a>
-<header><p class="eyebrow">Daniel Sarmento</p><h1>Dados, automação e IA com controle humano</h1><p class="sub">Operação de varejo e sistemas de gestão. Graduando em Ciência de Dados.</p>
+<header><a class="quem-sou" href="sobre.html" aria-label="Sobre Daniel Sarmento: abrir perfil profissional"><span class="avatar" aria-hidden="true"><svg viewBox="0 0 24 24" width="60%" height="60%" fill="currentColor"><circle cx="12" cy="8" r="4.2"/><path d="M3.5 21c.6-4.6 4.1-7 8.5-7s7.9 2.4 8.5 7z"/></svg>{foto_tag}</span><span class="nome"><strong>Daniel Sarmento</strong><small>Sobre mim <span aria-hidden="true">→</span></small></span></a><h1>Dados, automação e IA com controle humano</h1><p class="sub">Operação de varejo e sistemas de gestão. Graduando em Ciência de Dados.</p>
 <p class="atualizado">Última atualização: {hoje}</p>
-<p class="aviso">Dados 100% fictícios. Sem reconhecimento facial.</p></header>
+<p class="aviso">Dados 100% fictícios.</p></header>
 <section class="trabalhos" aria-labelledby="t-trab"><h2 id="t-trab"><span class="rot">TRABALHOS</span><span>Módulos já realizados</span></h2>
 <div class="carrossel" id="carrossel" role="region" aria-roledescription="carrossel" aria-label="Trabalhos realizados">
 <div class="trilho" id="trilho" tabindex="0">{cartoes_carrossel}</div>
 <div class="ctrl"><button type="button" id="ant" aria-label="Trabalho anterior">←</button><div class="pontos" id="pontos"></div><button type="button" id="prox" aria-label="Próximo trabalho">→</button><button type="button" id="pausa" aria-pressed="false" aria-label="Pausar rotação automática">Pausar</button></div></div></section>
-<section class="sobre" aria-labelledby="t-sobre"><h2 id="t-sobre"><span class="rot">SOBRE</span><span>Gestor que programa</span></h2>
-<p>Na operação de varejo alimentício desde 1999. Hoje cuido de dados e sistemas de uma empresa com três lojas.</p>
-<div class="indic"><div class="num"><strong>25+ anos</strong><span>no varejo alimentício</span></div><div class="num"><strong>3 lojas</strong><span>com sistemas meus em uso</span></div><div class="num"><strong>−70%</strong><span>no tempo de relatórios</span></div><div class="num"><strong>300+</strong><span>alunos de Excel</span></div></div>
-<p class="links"><a class="btn" href="https://www.linkedin.com/in/daniel-sarmento-4a50b0169">LinkedIn</a>{"" if HOLD_FLUXO else '<a class="btn sec" href="interativo.html">Simuladores</a>'}<a class="btn sec" href="ganho_tempo.html">Ganho de tempo com IA</a></p></section>
 <nav aria-label="Módulos"><a href="leitura_documentos.html">Leitura de documentos</a><a href="fluxo_caixa_caso.html">Fluxo de caixa</a><a href="cardapio_digital.html">Cardápio e Pix</a><a href="escala_equipe.html">Escala de equipe</a>{nav}{"" if HOLD_FLUXO else '<a class="destaque" href="interativo.html">Experimente</a>'}</nav>
 <main id="conteudo">
 <section class="intro"><p>Toque em um trabalho acima, ou veja abaixo os módulos com dados fictícios e medição.</p>
@@ -404,6 +404,13 @@ h2 .n::before{content:none}
 .mais{border-top:0}.mais>summary{background:var(--bg);border:1px solid var(--border);border-radius:999px;padding:0 1.1rem}
 .ctrl button{background:#fff;border:1px solid var(--border);border-radius:999px}
 .atualizado{color:var(--muted)}
+.quem-sou{display:inline-flex;align-items:center;gap:.8rem;text-decoration:none;color:var(--text);margin-bottom:.9rem;padding:.35rem 1rem .35rem .35rem;background:#fff;border:1px solid var(--border);border-radius:999px;box-shadow:0 1px 3px rgba(15,23,42,.05)}
+.quem-sou:hover{border-color:var(--brand)}
+.avatar{position:relative;flex:none;width:56px;height:56px;border-radius:50%;background:var(--brand-soft);border:2px solid var(--brand);display:flex;align-items:center;justify-content:center;overflow:hidden;color:var(--brand-dark);font-weight:800;font-size:1.1rem}
+.avatar img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.nome strong{display:block;line-height:1.2;font-size:1rem}.nome small{color:var(--brand-dark);font-weight:600;font-size:.82rem}
+.selo-nota{display:inline-block;margin:.2rem 0 .6rem;padding:.35rem .9rem;background:var(--brand-soft);color:var(--brand-dark);border:1px solid #C5DADD;border-radius:999px;font-size:.85rem;font-weight:600}
+.avatar svg{display:block}
 .ver{display:inline-flex;align-items:center;gap:.4rem;margin-top:.5rem;font-size:.85rem;font-weight:600;color:var(--brand-dark)}
 /* telas maiores: os cards deixam de rolar e viram grade, para ver todos de uma vez */
 @media(min-width:640px){
@@ -494,10 +501,13 @@ def main() -> None:
             shutil.copy2(RAIZ / "modulos" / m["pasta"] / "imagens" / arq, RAIZ / "docs" / "img" / f"{m['pasta']}__{arq}")
     (RAIZ / "docs" / "index.html").write_text(site(ms), encoding="utf-8")
     data = datetime.date.today().strftime("%d/%m/%Y")
-    for nome in ("leitura_documentos.html", "fluxo_caixa_caso.html", "escala_equipe.html", "cardapio_digital.html"):
+    for nome in ("leitura_documentos.html", "fluxo_caixa_caso.html", "escala_equipe.html", "cardapio_digital.html", "sobre.html"):
         caso = RAIZ / "docs" / nome
         if caso.exists():
-            caso.write_text(re.sub(r"<!--data-->.*?<!--/data-->", f"<!--data-->{data}<!--/data-->", caso.read_text(encoding="utf-8")), encoding="utf-8")
+            txt = re.sub(r"<!--data-->.*?<!--/data-->", f"<!--data-->{data}<!--/data-->", caso.read_text(encoding="utf-8"))
+            foto = '<img src="img/perfil.webp" alt="">' if (RAIZ / "docs" / "img" / "perfil.webp").exists() else ""
+            txt = re.sub(r"<!--foto-->.*?<!--/foto-->", f"<!--foto-->{foto}<!--/foto-->", txt)
+            caso.write_text(txt, encoding="utf-8")
     _icones_e_manifesto()
     (RAIZ / "docs" / ".nojekyll").write_text("", encoding="utf-8")
     (RAIZ / "linkedin").mkdir(exist_ok=True)
