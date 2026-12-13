@@ -1,11 +1,14 @@
 <#
 Publica o portfolio no GitHub Pages: commit de tudo o que mudou e push para a main.
 Uso: clique duas vezes em publicar.bat, ou no PowerShell: .\publicar.ps1 "mensagem opcional"
+Modo automatico (sem perguntas, com log em publicar.log): .\publicar.ps1 -Silencioso
 #>
-param([string]$Mensagem = "")
+param([string]$Mensagem = "", [switch]$Silencioso)
 $ErrorActionPreference = "Stop"
 
-function Falhar($texto) { Write-Host "ERRO: $texto" -ForegroundColor Red; Read-Host "Pressione Enter para fechar"; exit 1 }
+function Pausa { if (-not $Silencioso) { Read-Host "Pressione Enter para fechar" | Out-Null } }
+function Registrar($t) { if ($Silencioso) { Add-Content -Path (Join-Path $PSScriptRoot "publicar.log") -Value ("{0}  {1}" -f (Get-Date -Format "yyyy-MM-dd HH:mm:ss"), $t) } }
+function Falhar($texto) { Write-Host "ERRO: $texto" -ForegroundColor Red; Registrar "ERRO: $texto"; Pausa; exit 1 }
 
 # 1) Localiza o git (PATH ou instalacao padrao)
 $git = (Get-Command git -ErrorAction SilentlyContinue).Source
@@ -20,7 +23,7 @@ if (-not (Test-Path ".git")) { Falhar "Esta pasta nao e um repositorio git: $PSS
 
 # 3) Confere se ha o que publicar
 $mudancas = & $git status --porcelain
-if (-not $mudancas) { Write-Host "Nada para publicar: nenhuma alteracao." -ForegroundColor Yellow; Read-Host "Pressione Enter para fechar"; exit 0 }
+if (-not $mudancas) { Write-Host "Nada para publicar: nenhuma alteracao." -ForegroundColor Yellow; Pausa; exit 0 }
 Write-Host "Alteracoes encontradas:" -ForegroundColor Cyan
 $mudancas | Select-Object -First 15
 if (@($mudancas).Count -gt 15) { Write-Host "... e mais $(@($mudancas).Count - 15) arquivo(s)" }
@@ -40,4 +43,5 @@ if ($LASTEXITCODE -ne 0) { Falhar "git push falhou. Se pedir login, autorize no 
 
 Write-Host "`nPublicado. O site atualiza em 1 a 2 minutos:" -ForegroundColor Green
 Write-Host "https://danielporteirinha-design.github.io/portfolio-modulos-dados/"
-Read-Host "Pressione Enter para fechar"
+Registrar "Publicado: $Mensagem"
+Pausa

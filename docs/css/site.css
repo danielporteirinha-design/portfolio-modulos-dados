@@ -45,6 +45,7 @@ code{background:var(--card);padding:.05rem .3rem;border-radius:5px;font-size:.86
 .sobre,.trabalhos{max-width:var(--col);margin:0 auto;padding:1.4rem 1.25rem .2rem}
 .sobre h2,.trabalhos h2{font-size:1.3rem}
 .fatos{list-style:none;padding:0;margin:1.1rem 0;display:grid;grid-template-columns:1fr 1fr;gap:.6rem}.fatos li{margin:0;background:var(--card);border-radius:14px;padding:.75rem .85rem;font-size:.88rem;line-height:1.35}.fatos strong{display:block;font-size:.68rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-bottom:.25rem;font-weight:600}
+.indic{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;margin:1.1rem 0}.duplo{display:grid;gap:.6rem;margin:1rem 0}.perfil{background:var(--card);border-radius:14px;padding:.9rem 1rem}.perfil small{display:block;font-size:.68rem;text-transform:uppercase;letter-spacing:.09em;color:var(--brand);font-weight:600;margin-bottom:.3rem}.perfil ul{margin:0;padding-left:1.1rem;font-size:.9rem}.perfil li{margin:.3rem 0}
 .links{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.1rem 0 .4rem}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 1.2rem;border-radius:12px;background:var(--ink);color:#fff;text-decoration:none;font-weight:600;font-size:.92rem}
 .btn.sec{background:var(--card);color:var(--text)}

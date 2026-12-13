@@ -3,3 +3,6 @@ __pycache__/
 .venv/
 .env
 *.log
+_handoff/
+publicar.log
+.claude/

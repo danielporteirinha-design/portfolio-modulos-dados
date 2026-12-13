@@ -334,13 +334,15 @@ def site(ms: list[dict]) -> str:
 <link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="img/icone_192.png"><link rel="apple-touch-icon" href="img/icone_180.png">
 <link rel="stylesheet" href="css/site.css"></head><body>
 <a class="pular" href="#conteudo">Ir para o conteúdo</a>
-<header><p class="eyebrow">Daniel Sarmento</p><h1>Dados, automação e IA com controle humano</h1><p class="sub">Gestor de padaria que constrói sistemas de gestão. Estudante de Ciência de Dados, com foco em varejo alimentício.</p>
+<header><p class="eyebrow">Daniel Sarmento</p><h1>Dados, automação e IA com controle humano</h1><p class="sub">Gestão de operação e desenvolvimento de sistemas para varejo alimentício. Graduando em Ciência de Dados.</p>
 <p class="aviso">Todos os dados deste portfólio são sintéticos. Nenhuma empresa, cliente, fornecedor ou pessoa real, e nenhum reconhecimento facial.</p></header>
-<section class="sobre" aria-labelledby="t-sobre"><h2 id="t-sobre"><span class="rot">SOBRE</span><span>Quem está por trás dos módulos</span></h2>
-<p>Gerencio uma padaria e transformo problemas reais da operação (compra de insumos, formação de preço, caixa, segurança) em módulos de software com medição de resultado. Programo em Python e SQL, modelo dados e trabalho com Power BI.</p>
-<p>Cursando Ciência de Dados na Estácio (2026 a 2028). Busco uma posição 100% remota em dados, automação ou BI, onde o conhecimento de operação de varejo seja parte da vantagem.</p>
-<ul class="fatos"><li><strong>Formação</strong>Ciência de Dados, Estácio, em andamento</li><li><strong>Experiência</strong>Gestão de operação de padaria</li><li><strong>Ferramentas</strong>Python, SQL, Django, Power BI, Excel/VBA</li><li><strong>Método</strong>Testes, medição explícita e limitações publicadas</li></ul>
-<p class="links"><a class="btn" href="https://www.linkedin.com/in/daniel-sarmento-4a50b0169">LinkedIn</a><a class="btn sec" href="interativo.html">Experimente os simuladores</a></p></section>
+<section class="sobre" aria-labelledby="t-sobre"><h2 id="t-sobre"><span class="rot">SOBRE</span><span>Gestor que programa, programador que conhece a operação</span></h2>
+<p>Atuo na operação de varejo alimentício desde 1999 e hoje faço a gestão de dados e sistemas de uma empresa com matriz e duas filiais. Isso me dá o contexto para escrever software que resolve problema de balcão, estoque e caixa, e a disciplina para medir se resolveu.</p>
+<div class="indic"><div class="num"><strong>25+ anos</strong><span>na operação de varejo alimentício</span></div><div class="num"><strong>3 lojas</strong><span>com sistemas que desenvolvi em uso</span></div><div class="num"><strong>−70%</strong><span>no tempo de emissão de relatórios, em sistema multiusuário (Excel/VBA e Access)</span></div><div class="num"><strong>300+</strong><span>alunos de Excel, do básico ao avançado</span></div></div>
+<div class="duplo"><div class="perfil"><small>Como gestor</small><ul><li>Gestão da operação de matriz e filiais: compras, produção, estoque, equipe e caixa</li><li>Decisão com dados: indicadores financeiros e operacionais em Power BI</li><li>Pontos de controle, rotinas de conferência e validação com o contador</li></ul></div>
+<div class="perfil"><small>Como programador</small><ul><li>Sistema de gestão web (Python e Django) e aplicações em React, TypeScript e Firebase</li><li>Automação em Excel/VBA, Access e SQL; ETL com Power Query</li><li>IA como apoio, com decisão humana, testes e histórico auditável</li></ul></div></div>
+<ul class="fatos"><li><strong>Formação</strong>Ciência de Dados, Estácio (2026 a 2028)</li><li><strong>Também</strong>Técnico em Gestão de Negócios; IA aplicada (IA Express, 2026)</li></ul>
+<p class="links"><a class="btn" href="https://www.linkedin.com/in/daniel-sarmento-4a50b0169">LinkedIn</a><a class="btn sec" href="interativo.html">Experimente os simuladores</a><a class="btn sec" href="ganho_tempo.html">Nota fiscal com IA: ganho de tempo</a></p></section>
 <section class="trabalhos" aria-labelledby="t-trab"><h2 id="t-trab"><span class="rot">TRABALHOS</span><span>Módulos já realizados</span></h2>
 <div class="carrossel" id="carrossel" role="region" aria-roledescription="carrossel" aria-label="Trabalhos realizados">
 <div class="trilho" id="trilho" tabindex="0">{cartoes_carrossel}</div>
@@ -422,6 +424,7 @@ code{background:var(--card);padding:.05rem .3rem;border-radius:5px;font-size:.86
 .sobre,.trabalhos{max-width:var(--col);margin:0 auto;padding:1.4rem 1.25rem .2rem}
 .sobre h2,.trabalhos h2{font-size:1.3rem}
 .fatos{list-style:none;padding:0;margin:1.1rem 0;display:grid;grid-template-columns:1fr 1fr;gap:.6rem}.fatos li{margin:0;background:var(--card);border-radius:14px;padding:.75rem .85rem;font-size:.88rem;line-height:1.35}.fatos strong{display:block;font-size:.68rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-bottom:.25rem;font-weight:600}
+.indic{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;margin:1.1rem 0}.duplo{display:grid;gap:.6rem;margin:1rem 0}.perfil{background:var(--card);border-radius:14px;padding:.9rem 1rem}.perfil small{display:block;font-size:.68rem;text-transform:uppercase;letter-spacing:.09em;color:var(--brand);font-weight:600;margin-bottom:.3rem}.perfil ul{margin:0;padding-left:1.1rem;font-size:.9rem}.perfil li{margin:.3rem 0}
 .links{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.1rem 0 .4rem}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 1.2rem;border-radius:12px;background:var(--ink);color:#fff;text-decoration:none;font-weight:600;font-size:.92rem}
 .btn.sec{background:var(--card);color:var(--text)}

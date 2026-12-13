@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nota fiscal com IA: passo a passo e ganho de tempo</title>
+<meta name="description" content="Como a IA sugere e a pessoa decide na conferência de notas fiscais, e um simulador do tempo economizado com premissas ajustáveis. Dados sintéticos.">
+<meta name="theme-color" content="#FFFFFF"><meta name="color-scheme" content="light">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="img/icone_192.png"><link rel="apple-touch-icon" href="img/icone_180.png">
+<link rel="stylesheet" href="css/site.css"><link rel="stylesheet" href="css/interativo.css">
+<style>
+.n::before{content:"PARTE "}
+.passos{list-style:none;margin:1.2rem 0;padding:0;display:grid;gap:.7rem;counter-reset:p}
+.passos li{counter-increment:p;position:relative;background:var(--card);border-radius:14px;padding:.8rem .9rem .8rem 3.2rem;min-height:48px}
+.passos li::before{content:counter(p);position:absolute;left:.8rem;top:.8rem;width:1.7rem;height:1.7rem;border-radius:50%;background:var(--brand);color:#fff;font-weight:700;font-size:.85rem;display:flex;align-items:center;justify-content:center}
+.passos li:not(:last-child)::after{content:"";position:absolute;left:1.55rem;bottom:-.7rem;height:.7rem;width:2px;background:#C9D6D8}
+.passos strong{display:block;font-size:.95rem}.passos span.t{display:block;color:var(--muted);font-size:.85rem;margin-top:.15rem}
+.quem{display:inline-block;margin-top:.4rem;padding:.12rem .55rem;border-radius:999px;font-size:.72rem;font-weight:700}
+.quem.ia{background:var(--brand-soft);color:var(--brand-dark)}.quem.pessoa{background:#FFF4DC;color:#92400E}
+.semaforo{display:grid;gap:.6rem;margin:1rem 0}
+.situ{display:flex;gap:.8rem;align-items:flex-start;background:var(--card);border-radius:14px;padding:.8rem .9rem}
+.situ b{flex:none;min-width:4.2rem;font-size:1.35rem;font-variant-numeric:tabular-nums;letter-spacing:-.015em}
+.situ i{flex:none;width:12px;height:12px;border-radius:50%;margin-top:.5rem}
+.c-pre{background:#2F7D4F}.c-opc{background:#E0A526}.c-sem{background:#94A3B8}
+.situ span{color:var(--muted);font-size:.85rem}
+.etq{display:inline-block;margin-left:.4rem;padding:.08rem .5rem;border-radius:6px;font-size:.68rem;font-weight:700;vertical-align:middle;text-transform:uppercase;letter-spacing:.05em}
+.etq.med{background:#EAF5EE;color:#2F7D4F}.etq.prem{background:#FFF4DC;color:#92400E}
+.barra{display:flex;height:34px;border-radius:8px;overflow:hidden;background:#EEF1F5;margin:.3rem 0}
+.barra .manual{background:#64748B;height:100%}
+.seg{height:100%;display:block}
+.barra-rot{display:flex;justify-content:space-between;font-size:.84rem;font-weight:600;margin-top:.8rem}
+.detalhes{list-style:none;padding:0;margin:.6rem 0;font-size:.85rem;color:var(--muted)}
+.detalhes i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:.5rem}
+.detalhes li{margin:.2rem 0}.detalhes strong{color:var(--text)}
+button.sec{min-height:48px;padding:0 1.1rem;border:1px solid var(--border);border-radius:10px;background:#fff;font:inherit;font-weight:600;color:var(--text);cursor:pointer}
+</style></head><body>
+<a class="pular" href="#simulador">Ir para o simulador</a>
+<header><h1>Nota fiscal com IA</h1><p class="sub">A IA sugere, a pessoa decide. Veja o passo a passo e quanto tempo isso economiza.</p>
+<p class="aviso">Dados sintéticos. Os percentuais de sugestão foram medidos no módulo; os tempos por ação são <strong>premissas suas para ajustar</strong>, não foram cronometrados. O cálculo roda no seu navegador.</p></header>
+<nav aria-label="Seções"><a href="index.html">← Portfólio</a><a href="#processo">Passo a passo</a><a href="#semaforo">Três situações</a><a href="#simulador">Ganho de tempo</a><a href="#limites">Limites</a></nav>
+<main>
+<section id="processo"><h2><span class="n">1</span><span>O que acontece com cada item da nota</span></h2>
+<p class="lead">A nota chega com uma descrição de produto escrita pelo fornecedor. O objetivo é ligar cada linha ao produto certo do cadastro, sem a pessoa digitar tudo.</p>
+<ol class="passos">
+<li><strong>Lê a descrição do item</strong><span class="t">Separa nome, marca, peso e embalagem (caixa ou fardo) do texto da nota.</span><span class="quem ia">IA</span></li>
+<li><strong>Procura candidatos no cadastro e pontua</strong><span class="t">Compara com os produtos cadastrados e com o que este fornecedor já teve confirmado antes.</span><span class="quem ia">IA</span></li>
+<li><strong>Decide o que mostrar</strong><span class="t">Pontuação alta e sem empate: preenche. Empate ou dúvida: mostra as opções. Nada confiável: não sugere.</span><span class="quem ia">IA</span></li>
+<li><strong>Confere e confirma</strong><span class="t">A pessoa aceita, escolhe outra opção ou cadastra o item novo. Preço e custo nunca vêm da IA.</span><span class="quem pessoa">Pessoa</span></li>
+<li><strong>Registra e aprende</strong><span class="t">A decisão fica num histórico encadeado e vira memória do fornecedor para as próximas notas.</span><span class="quem ia">Sistema</span></li>
+</ol></section>
+
+<section id="semaforo"><h2><span class="n">2</span><span>O que a IA faz com cada item (medido)</span></h2>
+<p class="lead">Resultado em 120 notas sintéticas, 1.175 itens.</p>
+<div class="semaforo">
+<div class="situ"><i class="c-pre"></i><b id="m-pre">—</b><span><strong>Já vem preenchido.</strong> A pessoa só confirma. A precisão dessas sugestões foi de <strong id="m-precisao">—</strong>.</span></div>
+<div class="situ"><i class="c-opc"></i><b id="m-opcoes">—</b><span><strong>Mostra opções.</strong> Houve empate na pontuação: em vez de chutar, a pessoa escolhe.</span></div>
+<div class="situ"><i class="c-sem"></i><b id="m-sem">—</b><span><strong>Sem sugestão.</strong> A pessoa preenche como faria sem a IA.</span></div>
+</div>
+<p class="nota">A regra do empate custou cobertura (de 93,6% para 86,6%) e levou a precisão de 96,3% para 99,9%. Preferimos perguntar a errar.</p></section>
+
+<section id="simulador"><h2><span class="n">3</span><span>Quanto tempo economiza</span></h2>
+<p class="lead">Os percentuais acima são fixos (medidos). Ajuste as premissas de volume e de tempo para a sua realidade.</p>
+<div class="painel">
+<div class="grade2">
+<div class="campo"><label for="notasMes">Notas por mês <span class="etq prem">premissa</span></label><input id="notasMes" type="number" inputmode="decimal" min="1" step="10"></div>
+<div class="campo"><label for="itensNota">Itens por nota <span class="etq prem">premissa</span></label><input id="itensNota" type="number" inputmode="decimal" min="1" step="0.5"></div>
+<div class="campo"><label for="segManual">Segundos por item, sem IA <span class="etq prem">premissa</span></label><input id="segManual" type="number" inputmode="decimal" min="1" step="5"></div>
+<div class="campo"><label for="segConfirmar">Segundos para confirmar item preenchido <span class="etq prem">premissa</span></label><input id="segConfirmar" type="number" inputmode="decimal" min="0" step="1"></div>
+<div class="campo"><label for="segOpcoes">Segundos para escolher entre opções <span class="etq prem">premissa</span></label><input id="segOpcoes" type="number" inputmode="decimal" min="0" step="1"></div>
+</div>
+<p><button id="restaurar" class="sec" type="button">Restaurar valores iniciais</button></p>
+<p id="erro" class="erro" role="alert"></p></div>
+
+<div class="cartoes" aria-live="polite">
+<div class="cartao"><small>Tempo a menos</small><strong id="res-reducao" class="pos">—</strong><span>por item</span></div>
+<div class="cartao"><small>Horas economizadas</small><strong id="res-horas" class="pos">—</strong><span id="res-horas-det"></span></div>
+<div class="cartao" style="grid-column:1/-1"><small>Tempo por nota com a IA</small><strong id="res-nota">—</strong><span id="res-nota-det"></span></div>
+</div>
+
+<h3>Uma nota, antes e depois</h3>
+<div class="barra-rot"><span>Sem IA</span><span id="barra-manual-txt"></span></div>
+<div class="barra" role="img" aria-label="Barra do tempo por nota sem IA"><span id="barra-manual" class="manual"></span></div>
+<div class="barra-rot"><span>Com IA e conferência humana</span><span id="barra-ia-txt"></span></div>
+<div id="barra-ia" class="barra" role="img" aria-label="Barra do tempo por nota com IA, dividida por situação"></div>
+<ul id="det-partes" class="detalhes"></ul>
+<p class="nota">Cálculo por item: (86,6% × (confirmar + 0,1% × manual)) + (7,0% × escolher) + (6,4% × manual). Os 0,1% são as sugestões erradas, que a pessoa refaz na mão. Não inclui o tempo de cadastrar itens novos nem de abrir e anexar a nota, que existem com e sem IA.</p>
+</section>
+
+<section id="limites"><h2><span class="n">4</span><span>Limites</span></h2>
+<ul>
+<li><strong>Os tempos são premissas.</strong> Este módulo mediu acerto das sugestões, não segundos. Para afirmar um ganho real é preciso cronometrar a conferência com e sem a IA, em notas de verdade.</li>
+<li><strong>Dados sintéticos.</strong> Em notas reais, fornecedores com descrições mais bagunçadas reduzem a parte já preenchida.</li>
+<li><strong>A pessoa continua decidindo.</strong> O ganho vem de trocar digitação por confirmação, não de tirar a conferência.</li>
+</ul>
+<p><a class="voltar" href="index.html">← Voltar ao portfólio</a></p></section>
+</main>
+<script src="js/ganho_modelo.js"></script><script src="js/ganho_interface.js"></script>
+</body></html>
