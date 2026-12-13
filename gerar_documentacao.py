@@ -8,6 +8,7 @@ Uso:  python gerar_documentacao.py
 from __future__ import annotations
 
 import datetime
+import hashlib
 import html
 import json
 import re
@@ -289,7 +290,7 @@ def site(ms: list[dict]) -> str:
 <link rel="stylesheet" href="css/site.css"></head><body class="inicio">
 <a class="pular" href="#conteudo">Ir para o conteúdo</a>
 <div class="tela-inicial">
-<header><a class="quem-sou" href="sobre.html" aria-label="Sobre Daniel Sarmento: abrir perfil profissional"><span class="avatar" aria-hidden="true"><svg viewBox="0 0 24 24" width="60%" height="60%" fill="currentColor"><circle cx="12" cy="8" r="4.2"/><path d="M3.5 21c.6-4.6 4.1-7 8.5-7s7.9 2.4 8.5 7z"/></svg>{foto_tag}</span><span class="nome"><strong>Daniel Sarmento</strong><small>Sobre mim <span aria-hidden="true">→</span></small></span></a><h1>Dados, automação e IA com controle humano</h1><p class="sub">Analista de dados. Graduando em Ciência de Dados.</p><p class="sub">Mais de 50 soluções de software criadas para empresas e instituições. Aqui, 5 projetos com foco em dados e IA.</p>
+<header><a class="quem-sou" href="sobre.html" aria-label="Sobre Daniel Sarmento: abrir perfil profissional"><span class="avatar" aria-hidden="true"><svg viewBox="0 0 24 24" width="48" height="48" fill="currentColor"><circle cx="12" cy="8" r="4.2"/><path d="M3.5 21c.6-4.6 4.1-7 8.5-7s7.9 2.4 8.5 7z"/></svg>{foto_tag}</span><span class="nome"><strong>Daniel Sarmento</strong><small>Sobre mim <span aria-hidden="true">→</span></small></span></a><h1>Dados, automação e IA com controle humano</h1><p class="sub">Analista de dados. Graduando em Ciência de Dados.</p><p class="sub">Mais de 50 soluções de software criadas para empresas e instituições. Aqui, 5 projetos com foco em dados e IA.</p>
 <p class="atualizado">Última atualização: {hoje}</p>
 <p class="aviso">Dados 100% fictícios.</p></header>
 <section class="trabalhos" id="conteudo" aria-labelledby="t-trab"><h2 id="t-trab"><span>No celular e no computador</span></h2><p class="perso">Todas as soluções são personalizáveis para a sua empresa.</p>
@@ -515,6 +516,24 @@ def _icones_e_manifesto() -> None:
     (RAIZ / "docs" / "manifest.webmanifest").write_text(json.dumps(manifesto, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
+def versionar_estaticos() -> None:
+    """Poe ?v=<conteudo> nos links de CSS e JS, para o navegador nao juntar pagina nova com arquivo antigo."""
+    docs = RAIZ / "docs"
+
+    def marca(m):
+        arq = docs / m[2]
+        if not arq.exists():
+            return m[0]
+        v = hashlib.sha1(arq.read_bytes().replace(b"\r\n", b"\n")).hexdigest()[:8]
+        return f'{m[1]}="{m[2]}?v={v}"'
+
+    for pagina in docs.glob("*.html"):
+        txt = pagina.read_bytes().decode("utf-8")
+        novo = re.sub(r'(href|src)="((?:css|js)/[\w-]+\.(?:css|js))(?:\?v=\w+)?"', marca, txt)
+        if novo != txt:
+            pagina.write_bytes(novo.encode("utf-8"))
+
+
 def main() -> None:
     ms_todos = montar()
     ms = [m for m in ms_todos if m["pasta"] not in SEGURADOS | OCULTOS]
@@ -539,6 +558,7 @@ def main() -> None:
             txt = re.sub(r"<!--foto-->.*?<!--/foto-->", f"<!--foto-->{foto}<!--/foto-->", txt)
             caso.write_text(txt, encoding="utf-8")
     _icones_e_manifesto()
+    versionar_estaticos()
     (RAIZ / "docs" / ".nojekyll").write_text("", encoding="utf-8")
     (RAIZ / "linkedin").mkdir(exist_ok=True)
     (RAIZ / "linkedin" / "cards_projetos.md").write_text(cards_linkedin(ms), encoding="utf-8")
