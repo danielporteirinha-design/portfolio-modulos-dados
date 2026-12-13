@@ -21,6 +21,7 @@ AVISO = "Todos os dados deste repositório são **sintéticos** (gerados com sem
 # Materiais seguros (nao aparecem no site, README raiz nem textos do LinkedIn). Esvazie para voltar a publicar.
 SEGURADOS = {"fluxo_caixa"}
 HOLD_FLUXO = "fluxo_caixa" in SEGURADOS
+OCULTOS = set()
 
 URL_SITE = "https://danielporteirinha-design.github.io/portfolio-modulos-dados/"
 
@@ -38,13 +39,12 @@ def carregar(nome: str) -> dict:
 
 
 def montar() -> list[dict]:
-    f, n, c, i, k = (carregar(x) for x in ("fluxo_caixa", "nota_fiscal", "custo_preco", "cadastro_imagem", "cameras"))
+    f, n, c, k = (carregar(x) for x in ("fluxo_caixa", "nota_fiscal", "custo_preco", "cameras"))
     b, s = f["metricas_backtest"], f["simulador"]
     nr = n["regra_de_empate"]
     sem, com = nr["sem_a_regra"], nr["com_a_regra"]
     pol = c["politicas"]
     A, B1, B2 = (pol["A_revisao_manual_trimestral"], pol["B1_proposta_por_nota_age_abaixo_do_minimo"], pol["B2_proposta_por_nota_age_abaixo_da_meta"])
-    fq, rc, lim = i["filtro_de_qualidade"], i["recorte_fotos_boas"], i["limiar_de_nitidez"]
     an, fl, vf = k["anonimizacao"], k["fila"], k["verificacao_por_foto"]
     cob = an["cobertura_margem_20pct"]
 
@@ -183,50 +183,13 @@ def montar() -> list[dict]:
             "stack": "Python, `Decimal`, pandas, NumPy, Matplotlib, pytest",
         },
         {
-            "pasta": "cadastro_imagem", "numero": 4, "titulo": "Cadastro de imagem de produto",
-            "resumo": "Barra foto ruim com motivo, recorta o produto do fundo e padroniza a imagem em 800×800, tudo localmente.",
-            "problema": "Foto de produto tirada no balcão vem desfocada, escura, pequena ou com fundo bagunçado. Cadastrar assim polui o cardápio e o catálogo.",
-            "faz": [
-                "Filtro de qualidade: resolução mínima, nitidez (variância do laplaciano) e brilho médio. Foto reprovada volta com o motivo.",
-                "Remoção de fundo: ajusta o plano do fundo pelas bordas, separa o produto, descarta sombras e fica com o maior componente.",
-                "Padronização: recorte com margem, quadrado 800×800 com fundo branco e uma versão PNG transparente.",
-            ],
-            "regras": [
-                "Tudo roda localmente: nenhuma foto é enviada a serviço externo.",
-                "O resultado é uma proposta: o operador vê antes e depois e confirma.",
-                "Foto reprovada nunca some em silêncio: o operador sabe o que refazer.",
-                "O limiar de nitidez é **calibrado em um lote separado**, não nas fotos avaliadas.",
-            ],
-            "medicao": i["como_medir"],
-            "resultados": [
-                ("Fotos no lote de teste", f"{i['fotos']} ({i['fotos_boas']} boas e {i['fotos_com_defeito']} com defeito conhecido)"),
-                ("Defeitos barrados pelo filtro", f"{fq['defeitos_reprovados']} de {i['fotos_com_defeito']}, todos pelo motivo certo"),
-                ("Fotos boas reprovadas por engano", f"{fq['fotos_boas_reprovadas_por_engano']} de {i['fotos_boas']}"),
-                ("Recorte: IoU mediano contra o gabarito", f"{rc['iou_mediano']:.3f}".replace(".", ",")),
-                (f"Recortes com IoU ≥ 0,90", f"{rc['fotos_com_iou_maior_que_0.9']} de {rc['fotos_avaliadas']}"),
-                ("Pior recorte (IoU mínimo)", f"{rc['iou_minimo']:.2f}".replace(".", ",")),
-                ("Tempo por foto (mediano)", f"{i['tempo_por_foto_ms']['mediano']:.1f} ms".replace(".", ",")),
-            ],
-            "destaques": [(f"{fq['defeitos_reprovados']}/{i['fotos_com_defeito']}", "defeitos barrados com o motivo certo"), (f"{rc['fotos_com_iou_maior_que_0.9']}/{rc['fotos_avaliadas']}", "recortes com IoU ≥ 0,90"), (f"{rc['iou_mediano']:.2f}".replace(".", ","), "IoU mediano do recorte")],
-            "imagens": [
-                ("antes_e_depois.png", "Fotos originais e padronizadas, com duas reprovadas", "Uso: antes e depois, com duas fotos reprovadas e um recorte que falhou."),
-                ("medicao_recorte_e_filtro.png", "Histograma de IoU e acerto do filtro por tipo de defeito", "Medição: qualidade do recorte (IoU) e decisões do filtro por tipo de defeito."),
-            ],
-            "limitacoes": [
-                f"**Falha de calibração registrada:** o primeiro limiar de nitidez era um palpite ({lim['primeira_tentativa_palpite']['limiar']:.0f}) e reprovou {lim['primeira_tentativa_palpite']['fotos_boas_reprovadas_por_engano']} de {lim['primeira_tentativa_palpite']['fotos_boas']} fotos boas. A causa: a variância do laplaciano depende do conteúdo (garrafas lisas ficam em 41–60 mesmo nítidas). O limiar foi calibrado em outro lote ({str(round(lim['calibrado_em_lote_separado'], 1)).replace('.', ',')}); agora são {lim['apos_calibracao']['fotos_boas_reprovadas_por_engano']} falsos alarmes.",
-                "Os defeitos sintéticos (desfoque forte, escuro, miniatura) são fáceis de separar; com fotos reais a fronteira entre “ruim” e “aceitável” é mais difusa e o limiar precisa ser calibrado com fotos da própria operação.",
-                f"O pior recorte (IoU {str(round(rc['iou_minimo'], 2)).replace('.', ',')}) ocorreu com embalagem de cor parecida com o fundo: o método só distingue o produto pela cor. Fundos muito texturizados e produtos transparentes não foram testados.",
-                "Fotos sintéticas têm formas simples e sem texto; não representam a variedade de embalagens reais.",
-            ],
-            "stack": "Python, Pillow, NumPy, SciPy, Matplotlib, pytest",
-        },
-        {
             "pasta": "cameras", "numero": 5, "titulo": "IA em câmeras de monitoramento, com privacidade por padrão",
-            "resumo": "Anonimiza pessoas no próprio computador, conta fluxo e fila sem guardar imagem e trata a verificação por foto como indício para revisão humana. Sem reconhecimento facial.",
-            "problema": "Câmeras geram imagem de clientes e de funcionários. O valor está em contagens e verificações pontuais (fila no caixa, bancada higienizada), não em guardar vídeo de pessoas.",
+            "resumo": "IA sobre as câmeras do caixa: marca possíveis erros e furtos na gaveta e avisa o gestor por notificação no celular, para ele conferir as imagens e decidir. A IA só indica. Este módulo publica a parte medida com dados sintéticos: anonimização, contagem e verificação com três estados.",
+            "problema": "Erro de troco, gaveta aberta fora de hora e diferença de caixa passam despercebidos no meio da correria, e ninguém assiste a todas as câmeras o dia inteiro. O gestor só descobria no fechamento. Câmeras também geram imagem de clientes e de funcionários, então o desenho precisa de privacidade e de revisão humana.",
             "faz": [
-                "**Anonimização:** pixeliza em grade toda pessoa detectada, com margem de segurança, antes de o quadro sair do computador local.",
-                "**Fluxo e fila:** trabalha só com contagens por minuto e dispara alerta quando a zona do caixa passa do limite por alguns minutos seguidos.",
+                "**Aviso ao gestor (uso no sistema real, descrito aqui e não medido):** a IA marca um possível erro ou furto no caixa e na gaveta, uma notificação push chega ao celular do gestor, e ele confere as imagens e decide.",
+                "**Anonimização (medida aqui):** pixeliza em grade toda pessoa detectada, com margem de segurança, antes de o quadro sair do computador local.",
+                "**Contagens (medidas aqui):** trabalha só com contagens por minuto e dispara alerta quando a zona do caixa passa do limite por alguns minutos seguidos.",
                 "**Verificação por foto:** contrato com três estados (feito, não feito, não deu para ver) e proteções para a resposta de um modelo.",
             ],
             "regras": [
@@ -301,10 +264,13 @@ def site(ms: list[dict]) -> str:
     secoes, indice = [], []
     for m in ms:
         cards = "".join(f'<div class="num"><strong>{e(v).replace(" ", "&nbsp;")}</strong><span>{e(t)}</span></div>' for v, t in m["destaques"])
-        figuras = "".join(
+        figs_l = [
             f'<figure><div class="rolagem"><a class="zoom" href="img/{m["pasta"]}__{a}" aria-label="Abrir imagem em tamanho real: {e(alt)}">'
             f'<img src="img/{m["pasta"]}__{a}" alt="{e(alt)}" loading="lazy"></a></div><figcaption>{e(leg)} <em>No celular: deslize para o lado ou toque para abrir em tamanho real.</em></figcaption></figure>'
-            for a, alt, leg in m["imagens"])
+            for a, alt, leg in m["imagens"]]
+        figuras = "".join(figs_l[1:])
+        fig_topo = figs_l[0] if figs_l else ""
+        lead = m["resumo"].split(". ")[0].rstrip(".") + "."
         linhas = "".join(f"<tr><th scope='row'>{e(a)}</th><td>{e(b)}</td></tr>" for a, b in m["resultados"])
         lim = "".join(f"<li>{_md(x)}</li>" for x in m["limitacoes"])
         regras = "".join(f"<li>{_md(x)}</li>" for x in m["regras"])
@@ -313,7 +279,8 @@ def site(ms: list[dict]) -> str:
         indice.append(f'<li><a href="#{m["pasta"]}"><span class="n">{m["numero"]}</span><span class="it"><strong>{e(curto)}</strong><small>{e(v0)} · {e(t0)}</small></span></a></li>')
         secoes.append(f"""<section id="{m['pasta']}">
 <h2><span class="n">{m['numero']}</span><span>{e(m['titulo'])}</span></h2>
-<p class="lead">{e(m['resumo'])}</p>
+<p class="lead">{e(lead)}</p>
+<div class="figs">{fig_topo}</div>
 <div class="nums">{cards}</div>
 <details class="mais"><summary>Ver problema, regras, medição e limitações</summary>
 <h3>Problema</h3><p>{e(m['problema'])}</p>
@@ -326,19 +293,15 @@ def site(ms: list[dict]) -> str:
 </details>
 </section>""")
     hoje = datetime.date.today().strftime("%d/%m/%Y")
-    cartao_caso = ('<a class="cartao-t" href="leitura_documentos.html"><img src="img/leitura/leitura_03.webp" alt="Tela Lançar despesa no celular" loading="eager">'
-                   '<span class="cx"><small>Estudo de caso</small><strong>Leitura de notas e boletos</strong>'
-                   '<span class="kpi">Foto ou PDF <em>a IA lê, a pessoa confere</em></span></span></a>')
-    cartao_fluxo = ('<a class="cartao-t" href="fluxo_caixa_caso.html"><img src="img/fluxo/fluxo_02.webp" alt="Gráfico de saldo previsto com três cenários" loading="lazy">'
-                    '<span class="cx"><small>Estudo de caso</small><strong>Fluxo de caixa projetado</strong>'
-                    '<span class="kpi">Saldo dia a dia <em>três cenários e alertas</em></span></span></a>')
-    cartoes_carrossel = cartao_caso + cartao_fluxo + "".join(
-        f'<a class="cartao-t" href="#{m["pasta"]}"><img src="img/{m["pasta"]}__{m["imagens"][0][0]}" alt="{e(m["imagens"][0][1])}" loading="lazy">'
-        f'<span class="cx"><small>Módulo {m["numero"]}</small><strong>{e(m["titulo"].split(":")[0].split(" com ")[0])}</strong>'
-        f'<span class="kpi">{e(m["destaques"][0][0])} <em>{e(m["destaques"][0][1])}</em></span></span></a>'
-        for i, m in enumerate(ms))
-    if not HOLD_FLUXO:
-      cartoes_carrossel += '<a class="cartao-t" href="interativo.html"><img src="img/sistema/fluxo_mobile.webp" alt="Tela de fluxo de caixa no celular" loading="lazy"><span class="cx"><small>Interativo</small><strong>Projeção e simulador</strong><span class="kpi">Teste no navegador <em>filtros e compra à vista ou parcelada</em></span></span></a>'
+    def cartao_v(href, img, alt, rotulo, titulo, eager=False):
+        return (f'<a class="cartao-t" href="{href}"><img src="{img}" alt="{alt}" width="1080" height="1350" loading="{"eager" if eager else "lazy"}">'
+                f'<span class="cx"><small>{rotulo}</small><strong>{titulo}</strong></span></a>')
+    cartoes_carrossel = (
+        cartao_v("leitura_documentos.html", "img/cards/card_documento_preco.webp", "Do documento ao preço: entrada, leitura e pareamento, conferência, custo e preço, gravação", "Estudo de caso", "Do documento ao preço", True)
+        + cartao_v("fluxo_caixa_caso.html", "img/cards/card_fluxo_caixa.webp", "Em que dia o caixa aperta: saldo, entradas, saídas, cenários e sugestão", "Estudo de caso", "Fluxo de caixa projetado")
+        + cartao_v("cardapio_digital.html", "img/cards/card_cardapio.webp", "Do pedido ao caixa, sem comprovante: pedido, Pix, confirmação, aceite e caixa", "Estudo de caso", "Cardápio digital com IA e Pix")
+        + cartao_v("#cameras", "img/cards/card_cameras.webp", "A câmera avisa, você confere: câmera, indício, aviso no celular e conferência", "Módulo", "Câmeras que avisam o gestor")
+        + cartao_v("escala_equipe.html", "img/cards/card_escala.webp", "Escala justa e gestão de tarefas: regras, cálculo, equidade, minha escala e tarefas", "Estudo de caso", "Escala justa de equipe"))
     nav = "".join(f'<a href="#{m["pasta"]}">{m["numero"]}. {e(m["titulo"].split(":")[0].split(" com ")[0])}</a>' for m in ms)
     return f"""<!DOCTYPE html>
 <html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -348,28 +311,20 @@ def site(ms: list[dict]) -> str:
 <link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="img/icone_192.png"><link rel="apple-touch-icon" href="img/icone_180.png">
 <link rel="stylesheet" href="css/site.css"></head><body>
 <a class="pular" href="#conteudo">Ir para o conteúdo</a>
-<header><p class="eyebrow">Daniel Sarmento</p><h1>Dados, automação e IA com controle humano</h1><p class="sub">Gestão de operação e desenvolvimento de sistemas para varejo alimentício. Graduando em Ciência de Dados.</p>
+<header><p class="eyebrow">Daniel Sarmento</p><h1>Dados, automação e IA com controle humano</h1><p class="sub">Operação de varejo e sistemas de gestão. Graduando em Ciência de Dados.</p>
 <p class="atualizado">Última atualização: {hoje}</p>
-<p class="aviso">Todos os dados deste portfólio são sintéticos. Nenhuma empresa, cliente, fornecedor ou pessoa real, e nenhum reconhecimento facial.</p></header>
-<section class="trabalhos destaque-caso" aria-labelledby="t-dest"><h2 id="t-dest"><span class="rot">EM DESTAQUE</span><span>Dois estudos de caso do sistema de gestão</span></h2>
-<p><strong>Leitura de notas e boletos:</strong> a pessoa fotografa o documento, a IA preenche fornecedor, itens e vencimentos, e nada é gravado antes da conferência humana. <strong>Fluxo de caixa:</strong> projeção diária do saldo para saber em qual dia o caixa aperta. Telas e documentos fictícios.</p>
-<p class="chamada"><a href="leitura_documentos.html"><span><strong>Ler o estudo de caso</strong><br>Passo a passo com 23 telas, prevenção de duplicidade e integração com contas a pagar</span><span aria-hidden="true">→</span></a></p>
-<p class="chamada"><a href="fluxo_caixa_caso.html"><span><strong>Ler o estudo de caso: fluxo de caixa projetado</strong><br>Saldo dia a dia, três cenários, alertas e sugestões de remanejamento (18 telas)</span><span aria-hidden="true">→</span></a></p></section>
-<section class="sobre" aria-labelledby="t-sobre"><h2 id="t-sobre"><span class="rot">SOBRE</span><span>Gestor que programa, programador que conhece a operação</span></h2>
-<p>Atuo na operação de varejo alimentício desde 1999 e hoje faço a gestão de dados e sistemas de uma empresa com matriz e duas filiais. Isso me dá o contexto para escrever software que resolve problema de balcão, estoque e caixa, e a disciplina para medir se resolveu.</p>
-<div class="indic"><div class="num"><strong>25+ anos</strong><span>na operação de varejo alimentício</span></div><div class="num"><strong>3 lojas</strong><span>com sistemas que desenvolvi em uso</span></div><div class="num"><strong>−70%</strong><span>no tempo de emissão de relatórios, em sistema multiusuário (Excel/VBA e Access)</span></div><div class="num"><strong>300+</strong><span>alunos de Excel, do básico ao avançado</span></div></div>
-<div class="duplo"><div class="perfil"><small>Como gestor</small><ul><li>Gestão da operação de matriz e filiais: compras, produção, estoque, equipe e caixa</li><li>Decisão com dados: indicadores financeiros e operacionais em Power BI</li><li>Pontos de controle, rotinas de conferência e validação com o contador</li></ul></div>
-<div class="perfil"><small>Como programador</small><ul><li>Sistema de gestão web (Python e Django) e aplicações em React, TypeScript e Firebase</li><li>Automação em Excel/VBA, Access e SQL; ETL com Power Query</li><li>IA como apoio, com decisão humana, testes e histórico auditável</li></ul></div></div>
-<ul class="fatos"><li><strong>Formação</strong>Ciência de Dados, Estácio (2026 a 2028)</li><li><strong>Também</strong>Técnico em Gestão de Negócios; IA aplicada (IA Express, 2026)</li></ul>
-<p class="links"><a class="btn" href="https://www.linkedin.com/in/daniel-sarmento-4a50b0169">LinkedIn</a>{"" if HOLD_FLUXO else '<a class="btn sec" href="interativo.html">Experimente os simuladores</a>'}<a class="btn sec" href="ganho_tempo.html">Nota fiscal com IA: ganho de tempo</a></p></section>
+<p class="aviso">Dados 100% fictícios. Sem reconhecimento facial.</p></header>
 <section class="trabalhos" aria-labelledby="t-trab"><h2 id="t-trab"><span class="rot">TRABALHOS</span><span>Módulos já realizados</span></h2>
 <div class="carrossel" id="carrossel" role="region" aria-roledescription="carrossel" aria-label="Trabalhos realizados">
 <div class="trilho" id="trilho" tabindex="0">{cartoes_carrossel}</div>
 <div class="ctrl"><button type="button" id="ant" aria-label="Trabalho anterior">←</button><div class="pontos" id="pontos"></div><button type="button" id="prox" aria-label="Próximo trabalho">→</button><button type="button" id="pausa" aria-pressed="false" aria-label="Pausar rotação automática">Pausar</button></div></div></section>
-<nav aria-label="Módulos"><a href="leitura_documentos.html">Leitura de documentos</a><a href="fluxo_caixa_caso.html">Fluxo de caixa</a>{nav}{"" if HOLD_FLUXO else '<a class="destaque" href="interativo.html">Experimente</a>'}</nav>
+<section class="sobre" aria-labelledby="t-sobre"><h2 id="t-sobre"><span class="rot">SOBRE</span><span>Gestor que programa</span></h2>
+<p>Na operação de varejo alimentício desde 1999. Hoje cuido de dados e sistemas de uma empresa com três lojas.</p>
+<div class="indic"><div class="num"><strong>25+ anos</strong><span>no varejo alimentício</span></div><div class="num"><strong>3 lojas</strong><span>com sistemas meus em uso</span></div><div class="num"><strong>−70%</strong><span>no tempo de relatórios</span></div><div class="num"><strong>300+</strong><span>alunos de Excel</span></div></div>
+<p class="links"><a class="btn" href="https://www.linkedin.com/in/daniel-sarmento-4a50b0169">LinkedIn</a>{"" if HOLD_FLUXO else '<a class="btn sec" href="interativo.html">Simuladores</a>'}<a class="btn sec" href="ganho_tempo.html">Ganho de tempo com IA</a></p></section>
+<nav aria-label="Módulos"><a href="leitura_documentos.html">Leitura de documentos</a><a href="fluxo_caixa_caso.html">Fluxo de caixa</a><a href="cardapio_digital.html">Cardápio e Pix</a><a href="escala_equipe.html">Escala de equipe</a>{nav}{"" if HOLD_FLUXO else '<a class="destaque" href="interativo.html">Experimente</a>'}</nav>
 <main id="conteudo">
-<section class="intro"><p>Cada módulo é independente e foi reconstruído do zero a partir de um problema real de gestão. Todos têm testes, uma medição explícita do resultado e uma seção honesta sobre o que não funcionou.</p>
-{"" if HOLD_FLUXO else '<p class="chamada"><a href="interativo.html"><span><strong>Experimente no navegador</strong><br>Projeção de caixa com filtros e simulador de compra à vista ou parcelada</span><span aria-hidden="true">→</span></a></p>'}
+<section class="intro"><p>Toque em um trabalho acima, ou veja abaixo os módulos com dados fictícios e medição.</p>
 </section>
 {''.join(secoes)}
 </main>
@@ -457,8 +412,8 @@ nav{background:var(--bg)}
 .btn.sec{background:var(--card);color:var(--text)}
 .carrossel{margin:1rem -1.25rem 0}
 .trilho{display:flex;gap:.8rem;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:.3rem 1.25rem 1rem;scrollbar-width:none;-webkit-overflow-scrolling:touch}.trilho::-webkit-scrollbar{display:none}
-.cartao-t{flex:0 0 76%;max-width:290px;scroll-snap-align:center;display:flex;flex-direction:column;border:1px solid var(--border);border-radius:18px;overflow:hidden;text-decoration:none;color:var(--text);background:#fff;box-shadow:0 2px 10px rgba(15,23,42,.05)}
-.cartao-t img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top left;display:block;background:var(--card)}
+.cartao-t{flex:0 0 88%;max-width:420px;scroll-snap-align:center;display:flex;flex-direction:column;border:1px solid var(--border);border-radius:18px;overflow:hidden;text-decoration:none;color:var(--text);background:#fff;box-shadow:0 2px 10px rgba(15,23,42,.05)}
+.cartao-t img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:top center;display:block;background:var(--card)}
 .cx{display:flex;flex-direction:column;gap:.2rem;padding:.8rem .95rem 1rem}.cx small{font-size:.68rem;text-transform:uppercase;letter-spacing:.09em;color:var(--brand);font-weight:600}.cx strong{font-size:.98rem;line-height:1.3;font-weight:600}
 .kpi{font-weight:650;font-size:1.25rem;font-variant-numeric:tabular-nums;margin-top:.4rem;letter-spacing:-.01em}.kpi em{display:block;font-style:normal;font-weight:400;color:var(--muted);font-size:.78rem;letter-spacing:0}
 .ctrl{display:flex;align-items:center;justify-content:center;gap:.5rem;padding:0 1.25rem}
@@ -468,6 +423,32 @@ footer{max-width:var(--col);margin:0 auto;color:var(--muted);padding:1.4rem 1.25
 a{color:var(--brand-dark)}
 a:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible,button:focus-visible{outline:3px solid var(--dourado-forte);outline-offset:2px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.trilho{scroll-behavior:auto}}
+/* v2: mesmo padrao das ilustracoes (cartoes brancos arredondados, circulos numerados, pilulas, destaque dourado) */
+header h1{font-size:2.15rem;line-height:1.1;font-weight:800;letter-spacing:-.03em}
+.eyebrow{display:inline-block;background:#fff;border:1px solid var(--border);border-radius:999px;padding:.28rem .8rem}
+.sub{font-size:1.05rem}
+.aviso{background:#fff;border:1px solid var(--border);border-radius:16px}
+nav{background:rgba(233,238,243,.95);gap:.4rem;border-bottom:0}
+nav a{min-height:40px;margin:.35rem 0;background:#fff;border:1px solid var(--border);border-radius:999px;color:var(--text)}
+nav a:hover,nav a:focus-visible{background:var(--brand-soft)}
+nav a.destaque{background:var(--brand);border-color:var(--brand);color:#fff}
+main>section,.sobre,.trabalhos{border:1px solid var(--border);border-top:1px solid var(--border);border-radius:24px;box-shadow:0 2px 8px rgba(15,23,42,.06)}
+.trabalhos.destaque-caso{background:#FFF7E6;border:2px solid var(--dourado-forte)}
+h2{font-size:1.45rem;font-weight:800;letter-spacing:-.02em}
+.rot,.n{display:inline-block;width:fit-content;background:var(--brand-soft);color:var(--brand-dark);border-radius:999px;padding:.2rem .75rem;font-size:.7rem}
+.destaque-caso .rot{background:#fff;color:var(--dourado-forte);border:1px solid #E3C27A}
+h2:has(.n){flex-direction:row;align-items:center;gap:.8rem}
+h2 .n{flex:none;display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;padding:0;border-radius:50%;background:var(--brand);color:#fff;font-size:1.1rem;font-weight:700;letter-spacing:0}
+h2 .n::before{content:none}
+.chamada a{background:#fff;border:1px solid var(--border);border-radius:18px;box-shadow:0 1px 3px rgba(15,23,42,.05)}
+.chamada a>span:last-child{flex:none;width:36px;height:36px;border-radius:50%;background:var(--brand);color:#fff;display:inline-flex;align-items:center;justify-content:center}
+.num,.perfil,.fatos li{background:#fff;border:1px solid var(--border);border-radius:18px}
+.cartao-t{border-radius:24px;box-shadow:0 2px 8px rgba(15,23,42,.06)}
+.cx{padding:.9rem 1.1rem 1.1rem}.cx strong{font-size:1.05rem;font-weight:700}
+.btn{border-radius:999px;background:var(--brand)}.btn.sec{background:#fff;border:1px solid var(--border);color:var(--text)}
+.mais{border-top:0}.mais>summary{background:var(--bg);border:1px solid var(--border);border-radius:999px;padding:0 1.1rem}
+.ctrl button{background:#fff;border:1px solid var(--border);border-radius:999px}
+.atualizado{color:var(--muted)}
 """
 
 
@@ -494,21 +475,19 @@ def re_md(t: str) -> str:
 def posts(ms: list[dict]) -> str:
     L = ["# Posts de divulgação (um por módulo)", "",
          "Ritmo sugerido: um post a cada 7 a 10 dias, na ordem abaixo. Cada post abre com o problema, mostra um número, admite um erro e termina com o link. Anexe a imagem indicada. Ajuste o tom para o seu. O link já aponta para o site publicado.", ""]
-    ordem = ["fluxo_caixa", "nota_fiscal", "custo_preco", "cadastro_imagem", "cameras"]
+    ordem = ["fluxo_caixa", "nota_fiscal", "custo_preco", "cameras"]
     por = {m["pasta"]: m for m in ms}
     ordem = [p for p in ordem if p in por]
     ganchos = {
         "fluxo_caixa": "Uma projeção de caixa sem erro medido é só uma opinião com gráfico.",
         "nota_fiscal": "Digitar nota fiscal item por item é lento. Deixar a IA chutar o produto é pior.",
         "custo_preco": "O fornecedor aumentou o custo e o preço de venda ficou parado. Ninguém percebeu.",
-        "cadastro_imagem": "Foto de produto tirada no balcão polui qualquer catálogo.",
-        "cameras": "Câmera com IA não precisa guardar o rosto de ninguém.",
+        "cameras": "A câmera avisa o gestor no celular. Quem decide é ele.",
     }
     fecho = {
         "fluxo_caixa": "O que eu aprendi: a faixa de cenários que desenhei cobre só 58% dos saldos reais. Está publicado como limitação.",
         "nota_fiscal": "O que deu errado: na primeira medição, a pontuação saturava e as sugestões erradas eram todas empates. A regra de empate nasceu daí.",
         "custo_preco": "O que deu errado: na minha simulação, a proposta por nota não ganhou da revisão trimestral em margem. O ganho está em outro lugar, e eu publiquei o resultado como saiu.",
-        "cadastro_imagem": "O que deu errado: meu limiar de nitidez era um palpite e reprovou 27% das fotos boas. Passei a calibrar em um lote separado.",
         "cameras": "Limite importante: nenhuma margem de segurança cobre uma pessoa que o detector não viu. Por isso a retenção de imagens tem que ser curta.",
     }
     for idx, p in enumerate(ordem, 1):
@@ -539,7 +518,7 @@ def _icones_e_manifesto() -> None:
 
 def main() -> None:
     ms_todos = montar()
-    ms = [m for m in ms_todos if m["pasta"] not in SEGURADOS]
+    ms = [m for m in ms_todos if m["pasta"] not in SEGURADOS | OCULTOS]
     for m in ms:
         (RAIZ / "modulos" / m["pasta"] / "README.md").write_text(readme_modulo(m), encoding="utf-8")
     (RAIZ / "README.md").write_text(readme_raiz(ms), encoding="utf-8")
@@ -551,7 +530,7 @@ def main() -> None:
             shutil.copy2(RAIZ / "modulos" / m["pasta"] / "imagens" / arq, RAIZ / "docs" / "img" / f"{m['pasta']}__{arq}")
     (RAIZ / "docs" / "index.html").write_text(site(ms), encoding="utf-8")
     data = datetime.date.today().strftime("%d/%m/%Y")
-    for nome in ("leitura_documentos.html", "fluxo_caixa_caso.html"):
+    for nome in ("leitura_documentos.html", "fluxo_caixa_caso.html", "escala_equipe.html", "cardapio_digital.html"):
         caso = RAIZ / "docs" / nome
         if caso.exists():
             caso.write_text(re.sub(r"<!--data-->.*?<!--/data-->", f"<!--data-->{data}<!--/data-->", caso.read_text(encoding="utf-8")), encoding="utf-8")

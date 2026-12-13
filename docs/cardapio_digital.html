@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Estudo de caso: cardápio digital e atendimento por conversa com IA integrados ao Pix com confirmação automática. Dados fictícios.">
+<title>Cardápio digital com IA e Pix automático: estudo de caso</title><link rel="stylesheet" href="css/caso.css"></head><body><main>
+<a class="voltar" href="index.html">← Portfólio</a>
+<h1>Cardápio digital com IA e Pix automático</h1>
+<span class="etiqueta">Estudo de caso: sistema de gestão de padarias · Django, API Pix, webhook e IA</span>
+<blockquote><p>Todos os nomes, números e telas deste material são <strong>fictícios</strong>. Nada aqui representa pessoas, pedidos, chaves ou valores reais.</p></blockquote>
+<img class="capa" src="img/cards/card_cardapio.webp" alt="Cinco etapas: pedido, Pix, confirmação, aceite e caixa" width="540" height="675">
+<h2>O problema</h2>
+<p>Pedido por mensagem exige alguém anotando, conferindo se o produto existe e esperando o comprovante do Pix para liberar o preparo. Isso atrasa, gera erro de anotação e deixa dúvida sobre se o pagamento realmente caiu.</p>
+<h2>Do pedido ao caixa</h2>
+<ol class="passos">
+<li><div><strong>Pedido</strong><span>O cliente monta o pedido no cardápio digital ou conversa em linguagem natural com uma assistente de IA, por mensagem. A IA entende o pedido e confere os itens disponíveis. Uma única lista de disponibilidade alimenta o cardápio e a conversa.</span></div></li>
+<li><div><strong>Pix</strong><span>O sistema cria uma cobrança Pix com valor e prazo de validade, pela API do banco, e mostra o QR Code e o código de copia e cola.</span></div></li>
+<li class="foco"><div><strong>Confirmação</strong><span>Quando o cliente paga, o banco avisa o sistema na hora, por webhook. Não é preciso enviar comprovante.</span></div></li>
+<li><div><strong>Aceite</strong><span>Com o pagamento confirmado, o pedido é aceito automaticamente e entra na fila de preparo. Pedido com Pix só chega ao preparo depois que o banco confirma.</span></div></li>
+<li><div><strong>Caixa</strong><span>A venda é baixada no caixa automaticamente, o cupom é emitido, e os recebimentos em Pix são conferidos com o extrato.</span></div></li>
+</ol>
+<h2>Cancelamento e segurança</h2>
+<div class="caixa"><ul>
+<li><strong>Devolução automática:</strong> se o pedido for cancelado, pelo cliente ou pela padaria, o sistema pede a devolução do Pix pela API e registra tudo.</li>
+<li><strong>Sem pagamento:</strong> pedido não pago dentro do prazo é cancelado automaticamente.</li>
+<li><strong>Rotina a cada minuto:</strong> confere pagamentos perdidos, cancela pedidos sem pagamento e repete devoluções pendentes.</li>
+<li><strong>Credenciais só no servidor:</strong> a comunicação com o banco usa autenticação forte e certificado.</li>
+<li><strong>Registro de cada devolução</strong>, para conferência depois.</li>
+</ul></div>
+<div class="pilulas"><span>Webhook + conferência a cada minuto</span><span>Credenciais só no servidor</span><span>Registro de cada devolução</span></div>
+<h2>Regra de ouro</h2>
+<p>O pedido só avança quando o banco confirma o pagamento. A IA entende o pedido; quem confirma o dinheiro é o banco.</p>
+<h2>Limites</h2>
+<ul>
+<li>As telas e os dados deste material são fictícios. Não há chave Pix, banco, cliente ou pedido reais.</li>
+<li>Esta página descreve o fluxo do sistema real. Não traz medições de tempo nem de volume.</li>
+<li>Uso em produção exige credenciamento no banco e revisão de segurança.</li>
+</ul>
+<p class="atual">Última atualização: <!--data-->13/12/2026<!--/data--></p></main></body></html>

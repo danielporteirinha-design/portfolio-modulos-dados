@@ -2,7 +2,7 @@
 
 > Todos os dados deste repositório são **sintéticos** (gerados com semente fixa). Nada aqui representa empresa, cliente, fornecedor ou pessoa real.
 
-4 módulos independentes, extraídos de problemas reais de gestão de varejo alimentício e **reconstruídos do zero com dados sintéticos**, cada um com testes, medição do resultado e uma seção de limitações. Este repositório não contém o sistema de gestão completo, nem dados, clientes ou fornecedores reais.
+3 módulos independentes, extraídos de problemas reais de gestão de varejo alimentício e **reconstruídos do zero com dados sintéticos**, cada um com testes, medição do resultado e uma seção de limitações. Este repositório não contém o sistema de gestão completo, nem dados, clientes ou fornecedores reais.
 
 ## Módulos
 
@@ -10,7 +10,6 @@
 |---|---|---|
 | 2 | [Leitura de nota fiscal: pareamento de itens com o cadastro](modulos/nota_fiscal/README.md) | **99,9%** precisão das sugestões exibidas; **100%** dos itens têm o produto certo entre as 3 opções |
 | 3 | [Custo e preço de venda a partir da nota](modulos/custo_preco/README.md) | **23/23** erros de embalagem barrados antes de virar preço; **34,3%** margem média da política B2 (meta 33,8%) |
-| 4 | [Cadastro de imagem de produto](modulos/cadastro_imagem/README.md) | **23/23** defeitos barrados com o motivo certo; **34/37** recortes com IoU ≥ 0,90 |
 | 5 | [IA em câmeras de monitoramento, com privacidade por padrão](modulos/cameras/README.md) | **97%** dos pixels de pessoa cobertos com detector de 95% de acerto; **187 → 7** minutos em alerta de fila, 1 caixa contra 2 |
 
 ## Princípios que valem para todos os módulos

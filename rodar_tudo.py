@@ -11,7 +11,7 @@ import sys
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent
-MODULOS = ("fluxo_caixa", "nota_fiscal", "custo_preco", "cadastro_imagem", "cameras")
+MODULOS = ("fluxo_caixa", "nota_fiscal", "custo_preco", "cameras")
 
 
 def rodar(cmd: list[str], pasta: Path) -> int:

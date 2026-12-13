@@ -31,3 +31,18 @@ select{appearance:none;-webkit-appearance:none;background:#fff url("data:image/s
 .erro{color:#B91C1C;font-weight:600;min-height:1.4rem}
 .nota{font-size:.84rem;color:var(--muted)}
 .voltar{display:inline-flex;align-items:center;min-height:48px;font-weight:600}
+
+/* v2: mesmo padrao das ilustracoes (cartoes brancos arredondados, circulos numerados, pilulas, destaque dourado) */
+.voltar{padding:0 1rem;min-height:40px;border:1px solid var(--border);border-radius:999px;background:#fff;text-decoration:none;font-size:.9rem}
+main .cartao,main .situ,main .num{background:#fff;border:1px solid var(--border);border-radius:18px}
+main .passos li{background:#fff;border:1px solid var(--border);border-radius:20px;padding:1rem 1rem 1rem 4rem;box-shadow:0 1px 3px rgba(15,23,42,.05)}
+main .passos li::before{left:1rem;top:1rem;width:2.2rem;height:2.2rem;font-size:1rem}
+main .passos li:not(:last-child)::after{left:2.05rem;bottom:-.75rem;height:.75rem;background:var(--brand);opacity:.5}
+main .passos strong{font-size:1.05rem}
+.quem.ia{background:var(--brand-soft);color:var(--brand-dark)}.quem.pessoa{background:#FFF7E6;color:var(--dourado-forte);border:1px solid #E3C27A}
+input[type=number],select,.opcao{border-radius:14px}
+.opcao:has(input:checked){border-color:var(--brand);background:var(--brand-soft)}
+.veredito{border-radius:18px}
+.grafico{border-radius:18px}
+.barra{border-radius:999px}
+.selo{border:1px solid currentColor}

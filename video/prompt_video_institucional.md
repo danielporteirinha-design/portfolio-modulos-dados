@@ -1,5 +1,7 @@
 # Vídeo institucional do portfólio (70 segundos)
 
+> Aviso: o módulo de cadastro de imagem foi removido do portfólio. Revise a contagem de módulos, a numeração das cenas e o tempo total antes de gravar.
+
 Arquivo para produzir o vídeo. Contém: decisões de produção, roteiro cena a cena, narração, prompt para ferramenta de IA, prompt negativo e checklist de conformidade.
 Todos os números da narração vêm de `modulos/*/resultados/metricas.json` (dados sintéticos). Se rodar `python rodar_tudo.py` e os números mudarem, atualize a narração.
 
@@ -32,7 +34,6 @@ Recomendação: usar o caminho A para as cenas 2 a 7 (animar os PNGs com zoom e 
 | 3 | 12–22 s | `modulos/fluxo_caixa/imagens/fluxo_projetado_28_dias.png` | Zoom lento na faixa de cenários | “1 · Fluxo de caixa” / “28 dias, 3 cenários” / “Previsão conferida semana a semana” | “Um: fluxo de caixa. O saldo dos próximos vinte e oito dias em três cenários, com a previsão conferida semana a semana.” |
 | 4 | 22–32 s | `modulos/nota_fiscal/imagens/tela_conferencia_da_nota.png` | Pan da esquerda para a direita, parando em “Operador escolhe” | “2 · Nota fiscal” / “Preço e custo nunca vêm da IA” / “Empate: a pessoa escolhe” | “Dois: nota fiscal. O sistema sugere o produto, mas preço e custo nunca vêm da IA. Se há empate, quem escolhe é a pessoa.” |
 | 5 | 32–42 s | `modulos/custo_preco/imagens/tela_proposta_de_preco.png` | Zoom na linha “Revisar custo” | “3 · Custo e preço” / “23 de 23 erros de embalagem barrados” | “Três: custo e preço. Erro de embalagem na nota? Vinte e três de vinte e três barrados antes de virar preço.” |
-| 6 | 42–51 s | `modulos/cadastro_imagem/imagens/antes_e_depois.png` | Pan sobre as duas fotos reprovadas e o recorte final | “4 · Cadastro de imagem” / “Foto ruim volta com o motivo” | “Quatro: cadastro de imagem. Foto ruim volta com o motivo. Foto boa sai padronizada.” |
 | 7 | 51–61 s | `modulos/cameras/imagens/anonimizacao_antes_depois.png` | Cortes entre os três quadros | “5 · Câmeras com privacidade por padrão” / “Anonimização local” / “Sem reconhecimento facial” | “Cinco: câmeras com privacidade por padrão. Pessoas anonimizadas no próprio computador, e nenhum reconhecimento facial.” |
 | 8 | 61–70 s | Fundo chocolate, selo “Dados sintéticos” | Texto surge e permanece | “Publiquei também o que deu errado.” / “Dados, automação e IA com controle humano” / “Daniel Sarmento · [LINK]” | “Em todos, publiquei também o que deu errado. Porque medir é o que separa automação de promessa. Daniel Sarmento. Dados, automação e IA com controle humano.” |
 
@@ -42,7 +43,6 @@ Recomendação: usar o caminho A para as cenas 2 a 7 (animar os PNGs com zoom e 
 > Um: fluxo de caixa. O saldo dos próximos vinte e oito dias em três cenários, com a previsão conferida semana a semana.
 > Dois: nota fiscal. O sistema sugere o produto, mas preço e custo nunca vêm da IA. Se há empate, quem escolhe é a pessoa.
 > Três: custo e preço. Erro de embalagem na nota? Vinte e três de vinte e três barrados antes de virar preço.
-> Quatro: cadastro de imagem. Foto ruim volta com o motivo. Foto boa sai padronizada.
 > Cinco: câmeras com privacidade por padrão. Pessoas anonimizadas no próprio computador, e nenhum reconhecimento facial.
 > Em todos, publiquei também o que deu errado. Porque medir é o que separa automação de promessa.
 > Daniel Sarmento. Dados, automação e IA com controle humano.

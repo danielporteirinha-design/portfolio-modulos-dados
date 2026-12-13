@@ -44,35 +44,14 @@ Código e medições: https://danielporteirinha-design.github.io/portfolio-modul
 #AnáliseDeDados #Automação #Python #PowerBI #IA
 ```
 
-## Post 3: Cadastro de imagem de produto
-
-**Imagem:** `modulos/cadastro_imagem/imagens/antes_e_depois.png`
-
-```text
-Foto de produto tirada no balcão polui qualquer catálogo.
-
-Barra foto ruim com motivo, recorta o produto do fundo e padroniza a imagem em 800×800, tudo localmente.
-
-→ 23/23 defeitos barrados com o motivo certo
-→ 34/37 recortes com IoU ≥ 0,90
-→ 0,99 IoU mediano do recorte
-
-O que deu errado: meu limiar de nitidez era um palpite e reprovou 27% das fotos boas. Passei a calibrar em um lote separado.
-
-Dados 100% sintéticos, com testes e as limitações no README.
-Código e medições: https://danielporteirinha-design.github.io/portfolio-modulos-dados/
-
-#AnáliseDeDados #Automação #Python #PowerBI #IA
-```
-
-## Post 4: IA em câmeras de monitoramento, com privacidade por padrão
+## Post 3: IA em câmeras de monitoramento, com privacidade por padrão
 
 **Imagem:** `modulos/cameras/imagens/anonimizacao_antes_depois.png`
 
 ```text
-Câmera com IA não precisa guardar o rosto de ninguém.
+A câmera avisa o gestor no celular. Quem decide é ele.
 
-Anonimiza pessoas no próprio computador, conta fluxo e fila sem guardar imagem e trata a verificação por foto como indício para revisão humana. Sem reconhecimento facial.
+IA sobre as câmeras do caixa: marca possíveis erros e furtos na gaveta e avisa o gestor por notificação no celular, para ele conferir as imagens e decidir. A IA só indica. Este módulo publica a parte medida com dados sintéticos: anonimização, contagem e verificação com três estados.
 
 → 97% dos pixels de pessoa cobertos com detector de 95% de acerto
 → 187 → 7 minutos em alerta de fila, 1 caixa contra 2
