@@ -86,3 +86,25 @@ body.sobre{background:linear-gradient(180deg,#DCE8EC 0,var(--bg) 420px)}
 .tela figure img{display:block;width:auto;max-width:100%;height:auto;max-height:58vh;margin:0 auto;border-radius:14px}.tela figcaption{font-weight:700;padding:8px 4px 2px}
 .tela .cta{margin:0}.cta .outra{display:block;margin-top:1rem;color:#DCEAEC;font-weight:600;font-size:.9rem}
 .caso .passo{position:sticky;bottom:0;background:var(--bg);padding:8px 0;z-index:5}
+/* casos em tela cheia: a pagina ocupa a altura do aparelho e o passo ocupa o espaco que sobra */
+.caso main[data-carrossel]{display:flex;flex-direction:column;height:100vh;height:100dvh;min-height:520px;padding:10px 16px 8px}
+.caso main[data-carrossel]>*{flex:none}
+.caso main[data-carrossel]>.voltar{align-self:flex-start}
+.caso main[data-carrossel] h1{margin:.5rem 0}
+.caso main[data-carrossel] .abas{margin-bottom:10px}
+.caso main[data-carrossel]>.trilho{flex:1 1 0;min-height:0;align-items:stretch}
+.caso .tela{container-type:size;display:flex;flex-direction:column;overflow-x:hidden;overflow-y:auto;background:#fff;border:1px solid var(--borda);border-radius:24px;padding:10px}
+.caso .tela>*{flex:none;margin:auto 0}
+.caso .tela>img.capa{width:min(100cqw,calc(100cqh * 1080 / 1107));max-width:100%;max-height:none;height:auto;margin:auto;border:0;box-shadow:none;border-radius:16px}
+.caso .tela>figure{flex:1 0 auto;display:flex;flex-direction:column;justify-content:center;align-items:center;margin:0;padding:0;border:0}
+.caso .tela figure img{max-height:calc(100cqh - 48px)}
+.caso .tela>.sol{flex:1 0 auto;display:flex;margin:0;padding:8px 6px;border:0;box-shadow:none}
+.caso .tela .trilha{flex:1;display:flex;flex-direction:column}
+.caso .tela .trilha li{flex:1 0 auto;align-content:start}
+.caso .tela .trilha li:last-child{flex:none}
+.caso .tela>h2{margin:0 0 auto;text-align:center}
+.caso .tela>h2~*{margin:0 0 auto}
+.caso .tela>.cta{flex:1 0 auto;display:flex;flex-direction:column;justify-content:center;align-items:center;margin:0;border-radius:18px}
+.caso main[data-carrossel]>.passo{position:static;margin:8px 0 4px;padding:0}
+.caso main[data-carrossel]>.aviso,.caso main[data-carrossel]>.atual{margin:0;font-size:.72rem;line-height:1.35;text-align:center}
+@media(max-height:700px){.caso .tela>.sol{padding:0}.caso .tela .trilha li{padding-bottom:.4rem}.caso .tela .trilha li:last-child{padding-bottom:0}.caso .tela .t-res>div{padding:.4rem .8rem}.caso .tela .t-res strong{font-size:1.5rem}.caso .tela .trilha p{font-size:.85rem;line-height:1.35}}
