@@ -139,38 +139,37 @@ def montar() -> list[dict]:
         },
         {
             "nota": "Sem reconhecimento facial: nenhuma função do módulo identifica quem é a pessoa.",
-            "pasta": "cameras", "numero": 5, "titulo": "IA em câmeras de monitoramento, com privacidade por padrão",
-            "resumo": "IA sobre as câmeras do caixa: marca possíveis erros e furtos na gaveta e avisa o gestor por notificação no celular, para ele conferir as imagens e decidir. A IA só indica. Este módulo publica a parte medida com dados sintéticos: anonimização, contagem e verificação com três estados.",
+            "pasta": "cameras", "numero": 4, "titulo": "IA em câmeras: anti-furto e anti-erro no caixa, com decisão humana",
+            "capa": ("img/cards/card_cameras.webp", "A câmera avisa, você confere: câmera, indício, aviso no celular e conferência", "Uso: a câmera observa o caixa e a gaveta, a IA marca um indício, o gestor recebe o aviso no celular e decide."),
+            "resumo": "IA sobre as câmeras do caixa que marca possíveis erros e furtos na gaveta e avisa o gestor no celular, para ele conferir as imagens e decidir. A IA só indica; este módulo publica a parte medida com dados sintéticos: anonimização e verificação com três estados.",
             "problema": "Erro de troco, gaveta aberta fora de hora e diferença de caixa passam despercebidos no meio da correria, e ninguém assiste a todas as câmeras o dia inteiro. O gestor só descobria no fechamento. Câmeras também geram imagem de clientes e de funcionários, então o desenho precisa de privacidade e de revisão humana.",
             "faz": [
-                "**Aviso ao gestor (uso no sistema real, descrito aqui e não medido):** a IA marca um possível erro ou furto no caixa e na gaveta, uma notificação push chega ao celular do gestor, e ele confere as imagens e decide.",
-                "**Anonimização (medida aqui):** pixeliza em grade toda pessoa detectada, com margem de segurança, antes de o quadro sair do computador local.",
-                "**Contagens (medidas aqui):** trabalha só com contagens por minuto e dispara alerta quando a zona do caixa passa do limite por alguns minutos seguidos.",
-                "**Verificação por foto:** contrato com três estados (feito, não feito, não deu para ver) e proteções para a resposta de um modelo.",
+                "**Indício (uso no sistema real, descrito aqui e não medido):** a IA marca um possível erro ou furto no caixa e na gaveta. Ela não acusa ninguém: só marca o momento.",
+                "**Aviso (uso no sistema real, descrito aqui e não medido):** uma notificação push chega ao celular do gestor, que confere as imagens e decide.",
+                "**Privacidade (medida aqui):** pixeliza em grade toda pessoa detectada, com margem de segurança, antes de o quadro sair do computador local.",
+                "**Verificação por foto (medida aqui):** contrato com três estados (feito, não feito, não deu para ver) e proteções para a resposta de um modelo.",
             ],
             "regras": [
                 "**Não existe reconhecimento facial neste repositório.** Nenhuma função identifica quem é a pessoa.",
-                "Nenhuma imagem de pessoa real é usada: as cenas são silhuetas abstratas geradas por código.",
-                "Dúvida vira “não deu para ver”; “não feito” é indício para revisão humana, nunca prova, e nunca aplica penalidade sozinho.",
+                "A IA só indica: é indício para revisão humana, nunca prova, e nunca aplica penalidade sozinha.",
+                "Dúvida vira “não deu para ver”; “não feito” nunca é tratado como certeza.",
                 "Resposta inválida do modelo nunca quebra o fluxo.",
-                "Fila e fluxo guardam apenas contagens por minuto.",
+                "Nenhuma imagem de pessoa real é usada neste repositório: as cenas são silhuetas abstratas geradas por código.",
             ],
-            "medicao": k["como_medir"],
+            "medicao": "Anonimização: pixels de pessoa (gabarito) cobertos / pixels de pessoa. Verificação por foto: cobertura x erro ao variar o limite de confiança. O aviso no celular e a detecção de erro ou furto não são medidos aqui.",
             "resultados": [
                 ("Pixels de pessoa anonimizados, margem de 20% e erro de posição de 6%", f"detector que acerta 90%: {pct(cob['recall_90%'])} · 95%: {pct(cob['recall_95%'])} · 99%: {pct(cob['recall_99%'])}"),
                 ("Detalhe fino restante nas caixas / quadro fora delas", f"{pct(an['verificacao_cena_exemplo']['detalhe_fino_restante_nas_caixas'], 0)} do original / {'idêntico' if an['verificacao_cena_exemplo']['fora_das_caixas_identico'] else 'alterado'}"),
-                ("Minutos em alerta de fila (dia simulado)", f"1 caixa: {fl['alerta_minutos']['1_caixa']} · 2 caixas: {fl['alerta_minutos']['2_caixas']}"),
-                ("Espera média no caixa", f"1 caixa: {str(fl['espera_media_min']['1_caixa']).replace('.', ',')} min · 2 caixas: {str(fl['espera_media_min']['2_caixas']).replace('.', ',')} min"),
                 (f"Verificação por foto, limite {vf['limite']:.2f} (modelo hipotético)".replace(".", ","), f"decide {pct(vf['cobertura'], 0)} das fotos e erra {pct(vf['erro_entre_decididas'])} das decididas (sem limite: {pct(vf['erro_sem_limite'])})"),
             ],
-            "destaques": [(pct(cob["recall_95%"], 0), "dos pixels de pessoa cobertos com detector de 95% de acerto"), (f"{fl['alerta_minutos']['1_caixa']} → {fl['alerta_minutos']['2_caixas']}", "minutos em alerta de fila, 1 caixa contra 2"), ("0", "imagens de pessoas reais e rostos identificados")],
+            "destaques": [(pct(cob["recall_95%"], 0), "dos pixels de pessoa cobertos com detector de 95% de acerto"), ("3", "estados na verificação: feito, não feito, não deu para ver"), ("0", "imagens de pessoas reais e rostos identificados")],
             "imagens": [
                 ("anonimizacao_antes_depois.png", "Quadro original, anonimizado e anonimizado com uma pessoa não detectada", "Uso: a mesma cena original, anonimizada e com uma pessoa não detectada (falso negativo)."),
                 ("cobertura_anonimizacao.png", "Cobertura de pixels de pessoa por margem e por acerto do detector", "Medição: cobertura de pixels de pessoa em função da margem e do acerto do detector."),
-                ("fila_no_caixa.png", "Fila no caixa ao longo do dia com 1 e com 2 caixas", "Uso e medição: fila ao longo do dia e minutos em alerta por hora, com 1 e com 2 caixas."),
                 ("limite_de_confianca.png", "Troca entre fotos decididas e erro ao variar o limite de confiança", "Medição: como o limite de confiança troca cobertura por erro (modelo hipotético)."),
             ],
             "limitacoes": [
+                "**O aviso no celular e a detecção de erro ou furto não foram medidos aqui.** Descrevem o uso no sistema real. Este repositório mede só a anonimização e a verificação com três estados.",
                 "**O detector é simulado.** A demonstração mede a anonimização dado um detector imperfeito, não mede um modelo de visão computacional. Em produção, o detector é um modelo pronto de detecção de objetos rodando no computador local.",
                 f"**A margem não resolve pessoa não detectada:** com um detector de 90% de acerto, só {pct(cob['recall_90%'], 0)} dos pixels de pessoa ficam cobertos, mesmo com margem de 20%. Por isso a retenção de imagens deve ser curta e o acesso restrito, independentemente da anonimização.",
                 "A anonimização remove o detalhe fino (rosto, traços), mas o formato grosseiro da silhueta, na escala do bloco, continua visível.",
@@ -224,8 +223,13 @@ def site(ms: list[dict]) -> str:
             f'<figure><div class="rolagem"><a class="zoom" href="img/{m["pasta"]}__{a}" aria-label="Abrir imagem em tamanho real: {e(alt)}">'
             f'<img src="img/{m["pasta"]}__{a}" alt="{e(alt)}" loading="lazy"></a></div><figcaption>{e(leg)} <em>No celular: deslize para o lado ou toque para abrir em tamanho real.</em></figcaption></figure>'
             for a, alt, leg in m["imagens"]]
-        figuras = "".join(figs_l[1:])
-        fig_topo = figs_l[0] if figs_l else ""
+        if m.get("capa"):
+            cp, calt, cleg = m["capa"]
+            fig_topo = f'<figure><img src="{cp}" alt="{e(calt)}" width="1080" height="1350" loading="lazy" style="max-width:420px;margin:0 auto"><figcaption>{e(cleg)}</figcaption></figure>'
+            figuras = "".join(figs_l)
+        else:
+            figuras = "".join(figs_l[1:])
+            fig_topo = figs_l[0] if figs_l else ""
         lead = m["resumo"].split(". ")[0].rstrip(".") + "."
         nota_html = f'<p class="selo-nota">{e(m["nota"])}</p>' if m.get("nota") else ""
         linhas = "".join(f"<tr><th scope='row'>{e(a)}</th><td>{e(b)}</td></tr>" for a, b in m["resultados"])
@@ -404,11 +408,11 @@ h2 .n::before{content:none}
 .mais{border-top:0}.mais>summary{background:var(--bg);border:1px solid var(--border);border-radius:999px;padding:0 1.1rem}
 .ctrl button{background:#fff;border:1px solid var(--border);border-radius:999px}
 .atualizado{color:var(--muted)}
-.quem-sou{display:inline-flex;align-items:center;gap:.8rem;text-decoration:none;color:var(--text);margin-bottom:.9rem;padding:.35rem 1rem .35rem .35rem;background:#fff;border:1px solid var(--border);border-radius:999px;box-shadow:0 1px 3px rgba(15,23,42,.05)}
+.quem-sou{display:inline-flex;align-items:center;gap:.55rem;text-decoration:none;color:var(--text);margin-bottom:.7rem;padding:.2rem .8rem .2rem .2rem;background:#fff;border:1px solid var(--border);border-radius:999px;box-shadow:0 1px 3px rgba(15,23,42,.05)}
 .quem-sou:hover{border-color:var(--brand)}
-.avatar{position:relative;flex:none;width:56px;height:56px;border-radius:50%;background:var(--brand-soft);border:2px solid var(--brand);display:flex;align-items:center;justify-content:center;overflow:hidden;color:var(--brand-dark);font-weight:800;font-size:1.1rem}
+.avatar{position:relative;flex:none;width:34px;height:34px;border-radius:50%;background:var(--brand-soft);border:1.5px solid var(--brand);display:flex;align-items:center;justify-content:center;overflow:hidden;color:var(--brand-dark);font-weight:800;font-size:1.1rem}
 .avatar img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.nome strong{display:block;line-height:1.2;font-size:1rem}.nome small{color:var(--brand-dark);font-weight:600;font-size:.82rem}
+.nome{display:flex;align-items:baseline;gap:.5rem;flex-wrap:wrap}.nome strong{line-height:1.2;font-size:.88rem;font-weight:600}.nome small{color:var(--brand-dark);font-weight:600;font-size:.78rem}
 .selo-nota{display:inline-block;margin:.2rem 0 .6rem;padding:.35rem .9rem;background:var(--brand-soft);color:var(--brand-dark);border:1px solid #C5DADD;border-radius:999px;font-size:.85rem;font-weight:600}
 .avatar svg{display:block}
 .ver{display:inline-flex;align-items:center;gap:.4rem;margin-top:.5rem;font-size:.85rem;font-weight:600;color:var(--brand-dark)}

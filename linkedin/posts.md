@@ -44,17 +44,17 @@ Código e medições: https://danielporteirinha-design.github.io/portfolio-modul
 #AnáliseDeDados #Automação #Python #PowerBI #IA
 ```
 
-## Post 3: IA em câmeras de monitoramento, com privacidade por padrão
+## Post 3: IA em câmeras: anti-furto e anti-erro no caixa, com decisão humana
 
 **Imagem:** `modulos/cameras/imagens/anonimizacao_antes_depois.png`
 
 ```text
 A câmera avisa o gestor no celular. Quem decide é ele.
 
-IA sobre as câmeras do caixa: marca possíveis erros e furtos na gaveta e avisa o gestor por notificação no celular, para ele conferir as imagens e decidir. A IA só indica. Este módulo publica a parte medida com dados sintéticos: anonimização, contagem e verificação com três estados.
+IA sobre as câmeras do caixa que marca possíveis erros e furtos na gaveta e avisa o gestor no celular, para ele conferir as imagens e decidir. A IA só indica; este módulo publica a parte medida com dados sintéticos: anonimização e verificação com três estados.
 
 → 97% dos pixels de pessoa cobertos com detector de 95% de acerto
-→ 187 → 7 minutos em alerta de fila, 1 caixa contra 2
+→ 3 estados na verificação: feito, não feito, não deu para ver
 → 0 imagens de pessoas reais e rostos identificados
 
 Limite importante: nenhuma margem de segurança cobre uma pessoa que o detector não viu. Por isso a retenção de imagens tem que ser curta.

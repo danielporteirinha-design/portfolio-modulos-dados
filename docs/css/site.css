@@ -96,11 +96,11 @@ h2 .n::before{content:none}
 .mais{border-top:0}.mais>summary{background:var(--bg);border:1px solid var(--border);border-radius:999px;padding:0 1.1rem}
 .ctrl button{background:#fff;border:1px solid var(--border);border-radius:999px}
 .atualizado{color:var(--muted)}
-.quem-sou{display:inline-flex;align-items:center;gap:.8rem;text-decoration:none;color:var(--text);margin-bottom:.9rem;padding:.35rem 1rem .35rem .35rem;background:#fff;border:1px solid var(--border);border-radius:999px;box-shadow:0 1px 3px rgba(15,23,42,.05)}
+.quem-sou{display:inline-flex;align-items:center;gap:.55rem;text-decoration:none;color:var(--text);margin-bottom:.7rem;padding:.2rem .8rem .2rem .2rem;background:#fff;border:1px solid var(--border);border-radius:999px;box-shadow:0 1px 3px rgba(15,23,42,.05)}
 .quem-sou:hover{border-color:var(--brand)}
-.avatar{position:relative;flex:none;width:56px;height:56px;border-radius:50%;background:var(--brand-soft);border:2px solid var(--brand);display:flex;align-items:center;justify-content:center;overflow:hidden;color:var(--brand-dark);font-weight:800;font-size:1.1rem}
+.avatar{position:relative;flex:none;width:34px;height:34px;border-radius:50%;background:var(--brand-soft);border:1.5px solid var(--brand);display:flex;align-items:center;justify-content:center;overflow:hidden;color:var(--brand-dark);font-weight:800;font-size:1.1rem}
 .avatar img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.nome strong{display:block;line-height:1.2;font-size:1rem}.nome small{color:var(--brand-dark);font-weight:600;font-size:.82rem}
+.nome{display:flex;align-items:baseline;gap:.5rem;flex-wrap:wrap}.nome strong{line-height:1.2;font-size:.88rem;font-weight:600}.nome small{color:var(--brand-dark);font-weight:600;font-size:.78rem}
 .selo-nota{display:inline-block;margin:.2rem 0 .6rem;padding:.35rem .9rem;background:var(--brand-soft);color:var(--brand-dark);border:1px solid #C5DADD;border-radius:999px;font-size:.85rem;font-weight:600}
 .avatar svg{display:block}
 .ver{display:inline-flex;align-items:center;gap:.4rem;margin-top:.5rem;font-size:.85rem;font-weight:600;color:var(--brand-dark)}

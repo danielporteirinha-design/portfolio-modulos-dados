@@ -59,28 +59,28 @@ Stack: Python, `Decimal`, pandas, NumPy, Matplotlib, pytest
 Todos os dados são sintéticos; o repositório não contém sistema, dados ou imagens reais.
 ```
 
-## 5. IA em câmeras de monitoramento, com privacidade por padrão
+## 4. IA em câmeras: anti-furto e anti-erro no caixa, com decisão humana
 
 **Imagem para anexar:** `modulos/cameras/imagens/anonimizacao_antes_depois.png`
 
 **Texto:**
 
 ```text
-IA sobre as câmeras do caixa: marca possíveis erros e furtos na gaveta e avisa o gestor por notificação no celular, para ele conferir as imagens e decidir. A IA só indica. Este módulo publica a parte medida com dados sintéticos: anonimização, contagem e verificação com três estados.
+IA sobre as câmeras do caixa que marca possíveis erros e furtos na gaveta e avisa o gestor no celular, para ele conferir as imagens e decidir. A IA só indica; este módulo publica a parte medida com dados sintéticos: anonimização e verificação com três estados.
 
 Problema: Erro de troco, gaveta aberta fora de hora e diferença de caixa passam despercebidos no meio da correria, e ninguém assiste a todas as câmeras o dia inteiro. O gestor só descobria no fechamento. Câmeras também geram imagem de clientes e de funcionários, então o desenho precisa de privacidade e de revisão humana.
 
 Solução:
-• Aviso ao gestor (uso no sistema real, descrito aqui e não medido): a IA marca um possível erro ou furto no caixa e na gaveta, uma notificação push chega ao celular do gestor, e ele confere as imagens e decide.
-• Anonimização (medida aqui): pixeliza em grade toda pessoa detectada, com margem de segurança, antes de o quadro sair do computador local.
-• Contagens (medidas aqui): trabalha só com contagens por minuto e dispara alerta quando a zona do caixa passa do limite por alguns minutos seguidos.
+• Indício (uso no sistema real, descrito aqui e não medido): a IA marca um possível erro ou furto no caixa e na gaveta. Ela não acusa ninguém: só marca o momento.
+• Aviso (uso no sistema real, descrito aqui e não medido): uma notificação push chega ao celular do gestor, que confere as imagens e decide.
+• Privacidade (medida aqui): pixeliza em grade toda pessoa detectada, com margem de segurança, antes de o quadro sair do computador local.
 
 Resultado medido (dados sintéticos):
 • 97%: dos pixels de pessoa cobertos com detector de 95% de acerto
-• 187 → 7: minutos em alerta de fila, 1 caixa contra 2
+• 3: estados na verificação: feito, não feito, não deu para ver
 • 0: imagens de pessoas reais e rostos identificados
 
-Limitação que publiquei: O detector é simulado. A demonstração mede a anonimização dado um detector imperfeito, não mede um modelo de visão computacional. Em produção, o detector é um modelo pronto de detecção de objetos rodando no computador local.
+Limitação que publiquei: O aviso no celular e a detecção de erro ou furto não foram medidos aqui. Descrevem o uso no sistema real. Este repositório mede só a anonimização e a verificação com três estados.
 
 Stack: Python, Pillow, NumPy, pandas, Matplotlib, pytest
 

@@ -20,7 +20,7 @@ th,td{padding:10px 14px;border-bottom:1px solid var(--borda);text-align:left;ver
 .num{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0}.num div{background:#fff;border:1px solid var(--borda);border-radius:16px;padding:12px 14px}.num strong{display:block;font-size:1.6rem;line-height:1.1;font-weight:800}.num span{font-size:.85rem;color:var(--muted)}
 .pilulas{display:flex;flex-wrap:wrap;gap:.5rem;margin:12px 0}.pilulas span{background:#fff;border:1px solid var(--borda);border-radius:999px;padding:.35rem .9rem;font-size:.9rem}
 .atual{color:var(--muted);font-size:.85rem;margin-top:2.4em}
-.avatar{position:relative;width:96px;height:96px;border-radius:50%;background:#DDEBEE;border:3px solid var(--brand);display:flex;align-items:center;justify-content:center;overflow:hidden;color:var(--brand-dark);font-weight:800;font-size:1.9rem;margin:1.2rem 0 .4rem}
+.avatar{position:relative;width:64px;height:64px;border-radius:50%;background:#DDEBEE;border:2px solid var(--brand);display:flex;align-items:center;justify-content:center;overflow:hidden;color:var(--brand-dark);font-weight:800;font-size:1.9rem;margin:1.2rem 0 .4rem}
 .avatar img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border:0;border-radius:0;margin:0;box-shadow:none}
 .duplo{display:grid;gap:12px;margin:14px 0}.caixa small{display:block;font-size:.72rem;text-transform:uppercase;letter-spacing:.09em;color:var(--brand);font-weight:700;margin-bottom:.2rem}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 1.4rem;border-radius:999px;background:var(--brand);color:#fff;text-decoration:none;font-weight:600}
