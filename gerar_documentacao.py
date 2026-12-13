@@ -14,6 +14,8 @@ import re
 import shutil
 from pathlib import Path
 
+from comum.fluxos import PAGINAS, fluxo
+
 RAIZ = Path(__file__).resolve().parent
 AVISO = "Todos os dados deste repositório são **sintéticos** (gerados com semente fixa). Nada aqui representa empresa, cliente, fornecedor ou pessoa real."
 
@@ -256,15 +258,15 @@ def site(ms: list[dict]) -> str:
 </section>""")
     hoje = datetime.date.today().strftime("%d/%m/%Y")
     foto_tag = '<img src="img/perfil.webp" alt="">' if (RAIZ / "docs" / "img" / "perfil.webp").exists() else ""
-    def cartao_v(href, img, alt, rotulo, titulo, eager=False):
-        return (f'<a class="cartao-t" href="{href}"><img src="{img}" alt="{alt}" width="1080" height="1350" loading="{"eager" if eager else "lazy"}">'
-                f'<span class="cx"><small>{rotulo}</small><strong>{titulo}</strong><span class="ver">Abrir <span aria-hidden="true">→</span></span></span></a>')
-    cartoes_carrossel = (
-        cartao_v("leitura_documentos.html", "img/cards/card_documento_preco.webp", "Do documento ao preço: entrada, leitura e pareamento, conferência, custo e preço, gravação", "Estudo de caso", "Notas fiscais lançadas com IA", True)
-        + cartao_v("fluxo_caixa_caso.html", "img/cards/card_fluxo_caixa.webp", "Em que dia o caixa aperta: saldo, entradas, saídas, cenários e sugestão", "Estudo de caso", "Previsão de fluxo de caixa")
-        + cartao_v("cardapio_digital.html", "img/cards/card_cardapio.webp", "Do pedido ao caixa, sem comprovante: pedido, Pix, confirmação, aceite e caixa", "Estudo de caso", "Pedidos com IA e Pix automático")
-        + cartao_v("cameras_caso.html", "img/cards/card_cameras.webp", "A câmera avisa, você confere: câmera, indício, aviso no celular e conferência", "Estudo de caso", "Alerta de perdas no caixa com IA")
-        + cartao_v("escala_equipe.html", "img/cards/card_escala.webp", "Escala justa e gestão de tarefas: regras, cálculo, equidade, minha escala e tarefas", "Estudo de caso", "Escala de equipe automática"))
+    def cartao_v(href, chave, titulo):
+        return (f'<a class="cartao-t" href="{href}"><strong class="tit">{titulo}</strong>{fluxo(chave, compacto=True)}'
+                '<span class="ver">Abrir <span aria-hidden="true">→</span></span></a>')
+    cartoes_carrossel = "".join(cartao_v(href, chave, titulo) for href, chave, titulo in (
+        ("leitura_documentos.html", "leitura", "Notas fiscais lançadas com IA"),
+        ("fluxo_caixa_caso.html", "fluxo", "Previsão de fluxo de caixa"),
+        ("cardapio_digital.html", "pedidos", "Pedidos com IA e Pix automático"),
+        ("cameras_caso.html", "perdas", "Alerta de perdas no caixa com IA"),
+        ("escala_equipe.html", "escala", "Escala de equipe automática")))
     nav = "".join(f'<a href="#{m["pasta"]}">{m["numero"]}. {e(m["titulo"].split(":")[0].split(" com ")[0])}</a>' for m in ms)
     tecnico = f"""<!DOCTYPE html>
 <html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
@@ -284,15 +286,17 @@ def site(ms: list[dict]) -> str:
 <meta name="description" content="Módulos de dados e automação para varejo, com dados sintéticos, medição de resultado e limitações publicadas.">
 <meta name="theme-color" content="#FFFFFF"><meta name="color-scheme" content="light">
 <link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="img/icone_192.png"><link rel="apple-touch-icon" href="img/icone_180.png">
-<link rel="stylesheet" href="css/site.css"></head><body>
+<link rel="stylesheet" href="css/site.css"></head><body class="inicio">
 <a class="pular" href="#conteudo">Ir para o conteúdo</a>
+<div class="tela-inicial">
 <header><a class="quem-sou" href="sobre.html" aria-label="Sobre Daniel Sarmento: abrir perfil profissional"><span class="avatar" aria-hidden="true"><svg viewBox="0 0 24 24" width="60%" height="60%" fill="currentColor"><circle cx="12" cy="8" r="4.2"/><path d="M3.5 21c.6-4.6 4.1-7 8.5-7s7.9 2.4 8.5 7z"/></svg>{foto_tag}</span><span class="nome"><strong>Daniel Sarmento</strong><small>Sobre mim <span aria-hidden="true">→</span></small></span></a><h1>Dados, automação e IA com controle humano</h1><p class="sub">Analista de dados. Graduando em Ciência de Dados.</p><p class="sub">Mais de 50 soluções de software criadas para empresas e instituições. Aqui, 5 projetos com foco em dados e IA.</p>
 <p class="atualizado">Última atualização: {hoje}</p>
 <p class="aviso">Dados 100% fictícios.</p></header>
-<section class="trabalhos" id="conteudo" aria-labelledby="t-trab"><h2 id="t-trab"><span class="rot">NO CELULAR E NO COMPUTADOR</span><span>Gestão na palma da mão</span></h2>
+<section class="trabalhos" id="conteudo" aria-labelledby="t-trab"><h2 id="t-trab"><span>No celular e no computador</span></h2><p class="perso">Todas as soluções são personalizáveis para a sua empresa.</p>
 <div class="carrossel" id="carrossel" data-carrossel role="region" aria-roledescription="carrossel" aria-label="Trabalhos realizados">
 <div class="trilho" id="trilho" tabindex="0">{cartoes_carrossel}</div>
 <div class="ctrl"><button type="button" data-ant aria-label="Trabalho anterior">←</button><span data-conta></span><button type="button" data-prox aria-label="Próximo trabalho">→</button></div></div></section>
+</div>
 <footer><p class="atualizado">Última atualização: {hoje}</p><p>Daniel Sarmento · <a href="https://www.linkedin.com/in/daniel-sarmento-4a50b0169">LinkedIn</a></p>
 <p><a href="tecnico.html">Detalhes técnicos: código, medições e limitações</a></p>
 <p>Uso de tributos e de câmeras em produção exige validação com contador e com advogado de proteção de dados.</p></footer><script src="js/carrossel.js"></script></body></html>"""
@@ -428,6 +432,24 @@ h2 .n::before{content:none}
 @media(min-width:960px){.trabalhos{max-width:1100px}.cartao-t{flex-basis:calc(33.333% - .54rem)}}
 .cartao-t{scroll-snap-align:start}.trilho{scroll-padding-left:1.25rem}@media(min-width:640px){.trilho{scroll-padding-left:0}}
 .ctrl span{min-width:4.5rem;text-align:center;color:var(--muted);font-size:.85rem;font-weight:600}.ctrl button:disabled{opacity:.35;cursor:default}
+
+/* inicial em tela cheia: cabecalho + carrossel ocupam a altura do aparelho; o rodape fica abaixo */
+.inicio .tela-inicial{display:flex;flex-direction:column;height:100vh;height:100dvh;min-height:600px}
+.inicio header{width:100%;flex:none;padding-top:calc(.8rem + env(safe-area-inset-top));padding-bottom:.4rem}
+.inicio header h1{font-size:1.4rem;margin-bottom:.3rem}.inicio header .sub{font-size:.85rem;line-height:1.4}
+.inicio header .atualizado{display:none}.inicio header .aviso{margin-top:.4rem;padding:.3rem .6rem;font-size:.75rem}
+.inicio .trabalhos{flex:1;min-height:0;width:calc(100% - 1.5rem);display:flex;flex-direction:column;margin:.4rem auto .6rem;padding:.8rem 1rem .5rem}
+.inicio .trabalhos h2{margin-bottom:0}.inicio .perso{margin:.2rem 0 0;font-size:.85rem;line-height:1.35;font-weight:600;color:var(--brand-dark)}
+.inicio .carrossel{flex:1;min-height:0;display:flex;flex-direction:column;margin-top:.5rem}
+.inicio .carrossel .trilho{flex:1;min-height:0;align-items:stretch;padding-top:.2rem;padding-bottom:.4rem}
+.inicio .cartao-t{gap:.5rem;padding:.7rem;background:#F8FAFC}
+.inicio .cartao-t .tit{font-size:1rem;line-height:1.25;text-align:center}
+.inicio .cartao-t .ver{flex:none;text-align:center;color:var(--brand-dark);font-weight:700;font-size:.9rem}
+.mini{flex:1;min-height:0;display:flex;flex-direction:column;gap:6px;container-type:size}
+.mini .passo-f{flex:1;display:flex;align-items:center;gap:.6rem;padding:0 .6rem;background:#fff;border:1px solid var(--border);border-radius:12px;font-weight:600;font-size:clamp(.78rem,4.6cqh,1rem)}
+.mini .foco{background:#FFF7E6;border-color:var(--dourado-forte)}
+.mini .ico{display:flex;color:var(--brand-dark)}.mini .ic{width:clamp(18px,8cqh,32px);height:clamp(18px,8cqh,32px)}
+@media(max-height:700px){.inicio header .sub+.sub{display:none}.mini{gap:3px}}
 """
 
 
@@ -511,6 +533,8 @@ def main() -> None:
         caso = RAIZ / "docs" / nome
         if caso.exists():
             txt = re.sub(r"<!--data-->.*?<!--/data-->", f"<!--data-->{data}<!--/data-->", caso.read_text(encoding="utf-8"))
+            if caso.name in PAGINAS:
+                txt = re.sub(r"<!--fluxo-->.*?<!--/fluxo-->", lambda _: f"<!--fluxo-->{fluxo(PAGINAS[caso.name])}<!--/fluxo-->", txt, flags=re.S)
             foto = '<img src="img/perfil.webp" alt="">' if (RAIZ / "docs" / "img" / "perfil.webp").exists() else ""
             txt = re.sub(r"<!--foto-->.*?<!--/foto-->", f"<!--foto-->{foto}<!--/foto-->", txt)
             caso.write_text(txt, encoding="utf-8")

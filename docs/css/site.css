@@ -109,3 +109,21 @@ h2 .n::before{content:none}
 @media(min-width:960px){.trabalhos{max-width:1100px}.cartao-t{flex-basis:calc(33.333% - .54rem)}}
 .cartao-t{scroll-snap-align:start}.trilho{scroll-padding-left:1.25rem}@media(min-width:640px){.trilho{scroll-padding-left:0}}
 .ctrl span{min-width:4.5rem;text-align:center;color:var(--muted);font-size:.85rem;font-weight:600}.ctrl button:disabled{opacity:.35;cursor:default}
+
+/* inicial em tela cheia: cabecalho + carrossel ocupam a altura do aparelho; o rodape fica abaixo */
+.inicio .tela-inicial{display:flex;flex-direction:column;height:100vh;height:100dvh;min-height:600px}
+.inicio header{width:100%;flex:none;padding-top:calc(.8rem + env(safe-area-inset-top));padding-bottom:.4rem}
+.inicio header h1{font-size:1.4rem;margin-bottom:.3rem}.inicio header .sub{font-size:.85rem;line-height:1.4}
+.inicio header .atualizado{display:none}.inicio header .aviso{margin-top:.4rem;padding:.3rem .6rem;font-size:.75rem}
+.inicio .trabalhos{flex:1;min-height:0;width:calc(100% - 1.5rem);display:flex;flex-direction:column;margin:.4rem auto .6rem;padding:.8rem 1rem .5rem}
+.inicio .trabalhos h2{margin-bottom:0}.inicio .perso{margin:.2rem 0 0;font-size:.85rem;line-height:1.35;font-weight:600;color:var(--brand-dark)}
+.inicio .carrossel{flex:1;min-height:0;display:flex;flex-direction:column;margin-top:.5rem}
+.inicio .carrossel .trilho{flex:1;min-height:0;align-items:stretch;padding-top:.2rem;padding-bottom:.4rem}
+.inicio .cartao-t{gap:.5rem;padding:.7rem;background:#F8FAFC}
+.inicio .cartao-t .tit{font-size:1rem;line-height:1.25;text-align:center}
+.inicio .cartao-t .ver{flex:none;text-align:center;color:var(--brand-dark);font-weight:700;font-size:.9rem}
+.mini{flex:1;min-height:0;display:flex;flex-direction:column;gap:6px;container-type:size}
+.mini .passo-f{flex:1;display:flex;align-items:center;gap:.6rem;padding:0 .6rem;background:#fff;border:1px solid var(--border);border-radius:12px;font-weight:600;font-size:clamp(.78rem,4.6cqh,1rem)}
+.mini .foco{background:#FFF7E6;border-color:var(--dourado-forte)}
+.mini .ico{display:flex;color:var(--brand-dark)}.mini .ic{width:clamp(18px,8cqh,32px);height:clamp(18px,8cqh,32px)}
+@media(max-height:700px){.inicio header .sub+.sub{display:none}.mini{gap:3px}}

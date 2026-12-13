@@ -108,3 +108,42 @@ body.sobre{background:linear-gradient(180deg,#DCE8EC 0,var(--bg) 420px)}
 .caso main[data-carrossel]>.passo{position:static;margin:8px 0 4px;padding:0}
 .caso main[data-carrossel]>.aviso,.caso main[data-carrossel]>.atual{margin:0;font-size:.72rem;line-height:1.35;text-align:center}
 @media(max-height:700px){.caso .tela>.sol{padding:0}.caso .tela .trilha li{padding-bottom:.4rem}.caso .tela .trilha li:last-child{padding-bottom:0}.caso .tela .t-res>div{padding:.4rem .8rem}.caso .tela .t-res strong{font-size:1.5rem}.caso .tela .trilha p{font-size:.85rem;line-height:1.35}}
+/* fluxo desenhado na pagina: os passos dividem toda a altura da tela */
+.caso .tela.mapa{background:none;border:0;border-radius:0;padding:0}
+.caso .tela>.fluxo{flex:1 0 auto;display:flex;flex-direction:column;gap:clamp(10px,2.6cqh,28px);list-style:none;margin:0;padding:0}
+.fluxo .passo-f{flex:1 1 0;position:relative;display:flex;align-items:center;gap:clamp(.6rem,3cqw,1.2rem);padding:4px clamp(.7rem,3cqw,1.4rem);background:#fff;border:1px solid var(--borda);border-radius:20px;counter-increment:passo}
+.fluxo{counter-reset:passo}
+.fluxo .passo-f::before{content:counter(passo);flex:none;width:clamp(24px,5cqh,40px);height:clamp(24px,5cqh,40px);border-radius:50%;background:var(--brand);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:clamp(.8rem,2.2cqh,1.1rem)}
+.fluxo .passo-f::after{content:"↓";position:absolute;left:50%;top:100%;height:clamp(10px,2.6cqh,28px);display:flex;align-items:center;color:var(--brand);font-weight:700;font-size:clamp(.7rem,2.4cqh,1.3rem)}
+.fluxo .foco{background:var(--creme);border:2px solid var(--ouro)}.fluxo .foco::before{background:var(--ouro)}
+.fluxo .ico{flex:none;display:flex;align-items:center;justify-content:center;width:clamp(36px,9.5cqh,84px);height:clamp(36px,9.5cqh,84px);border-radius:28%;background:#E8F1F2;color:var(--brand-dark)}
+.fluxo .ico .ic{width:62%;height:62%}
+.fluxo .txt{min-width:0;line-height:1.3}.fluxo .txt strong{display:block;font-size:clamp(.95rem,3.2cqh,1.6rem)}.fluxo .txt span{display:block;color:var(--muted);font-size:clamp(.78rem,2.4cqh,1.2rem)}
+.fluxo .rodape-f{flex:none;display:flex;flex-wrap:wrap;justify-content:center;gap:6px}
+.rodape-f span{background:#fff;border:1px solid var(--borda);border-radius:999px;padding:.2rem .7rem;font-size:clamp(.72rem,1.9cqh,.95rem);font-weight:600;display:inline-flex;align-items:center;gap:.35rem}
+.ponto{width:.8em;height:.8em;border-radius:50%}.verde{background:#2E7D4F}.amarelo{background:#E0A82E}.vermelho{background:#C0392B}
+/* numeros e seguranca: os quadros repartem a altura que sobra */
+.caso .tela>h2~.num{flex:1 0 auto;grid-auto-rows:1fr;align-self:stretch;margin:12px 0 0}
+.caso .tela>h2~.num>div{display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}
+.caso .tela>h2{margin:0}
+/* Sobre: o carrossel de solucoes ocupa uma tela inteira */
+.sobre .solucoes{display:flex;flex-direction:column;height:calc(100vh - 16px);height:calc(100dvh - 16px);min-height:560px;scroll-margin-top:8px}
+.sobre .solucoes>.trilho{flex:1;min-height:0;align-items:stretch}
+.sobre .solucoes .tela{display:flex;flex-direction:column}
+.sobre .solucoes .sol{flex:1;min-height:0;display:flex;flex-direction:column;overflow-y:auto}
+.sobre .solucoes .trilha{flex:1;display:flex;flex-direction:column}
+.sobre .solucoes .trilha li{flex:1 0 auto;align-content:start}.sobre .solucoes .trilha li:last-child{flex:none}
+.sobre .solucoes .sol>a{align-self:center;flex:none}
+@media(max-height:700px){.caso .tela>.fluxo{gap:8px}.fluxo .passo-f{gap:.5rem;padding:2px .6rem;border-radius:14px}.fluxo .passo-f::after{height:8px;font-size:.6rem}.fluxo .passo-f::before{width:20px;height:20px;font-size:.7rem}.fluxo .ico{width:28px;height:28px}.fluxo .txt{line-height:1.2}.fluxo .txt strong{font-size:.85rem}.fluxo .txt span{font-size:.7rem}.rodape-f span{font-size:.66rem;padding:.1rem .5rem}}
+@media(max-height:700px){.caso .tela>h2~.num{gap:6px;margin-top:6px}.caso .tela>h2~.num>div{padding:6px 8px}.caso .tela>h2~.num strong{font-size:1.15rem}.caso .tela>h2~.num span{font-size:.75rem;line-height:1.25}.fluxo .ico{width:28px;height:28px}.fluxo .txt strong{font-size:.85rem}.fluxo .txt span{font-size:.7rem}}
+/* cena das cameras: recorta o titulo da propria imagem (o da pagina ja diz); o toque abre a imagem inteira */
+.caso .tela img.cena{width:min(100cqw - 20px,(100cqh - 20px) * 1125 / 1575);max-width:100%;max-height:none;height:auto;aspect-ratio:1125/1575;object-fit:cover;object-position:bottom}
+/* proposta: fechamento de cada caso, claro e sem repeticao */
+.caso .tela>.proposta{flex:1 0 auto;display:flex;flex-direction:column;gap:12px;margin:0;padding:8px 4px 4px}
+.proposta h2{margin:6px 0;text-align:center;font-size:1.35rem}
+.proposta ul{flex:1;display:flex;flex-direction:column;gap:10px;list-style:none;margin:0;padding:0}
+.proposta li{flex:1;display:flex;align-items:center;gap:1rem;padding:8px 14px;border:1px solid var(--borda);border-radius:18px;background:#F8FAFC}
+.proposta i{flex:none;width:52px;height:52px;border-radius:16px;background:#E8F1F2;color:var(--brand-dark);display:flex;align-items:center;justify-content:center}.proposta i .ic{width:28px;height:28px}
+.proposta span{color:var(--muted);font-size:.9rem;line-height:1.4}.proposta strong{display:block;color:var(--texto);font-size:1.05rem}
+.proposta .btn{flex:none;min-height:52px}
+@media(max-height:700px){.proposta{gap:6px}.proposta h2{font-size:1.1rem;margin:0}.proposta ul{gap:6px}.proposta li{padding:4px 10px}.proposta i{width:32px;height:32px}.proposta i .ic{width:18px;height:18px}.proposta span{font-size:.72rem;line-height:1.25}.proposta strong{font-size:.85rem}.proposta .btn{min-height:44px}}
