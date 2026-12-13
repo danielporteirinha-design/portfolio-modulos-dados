@@ -60,7 +60,7 @@ nav{background:var(--bg)}
 .carrossel{margin:1rem -1.25rem 0}
 .trilho{display:flex;gap:.8rem;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:.3rem 1.25rem 1rem;scrollbar-width:none;-webkit-overflow-scrolling:touch}.trilho::-webkit-scrollbar{display:none}
 .cartao-t{flex:0 0 88%;max-width:420px;scroll-snap-align:center;display:flex;flex-direction:column;border:1px solid var(--border);border-radius:18px;overflow:hidden;text-decoration:none;color:var(--text);background:#fff;box-shadow:0 2px 10px rgba(15,23,42,.05)}
-.cartao-t img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:top center;display:block;background:var(--card)}
+.cartao-t img{width:100%;height:auto;aspect-ratio:1080/1107;object-fit:cover;object-position:bottom center;display:block;background:var(--card)}
 .cx{display:flex;flex-direction:column;gap:.2rem;padding:.8rem .95rem 1rem}.cx small{font-size:.68rem;text-transform:uppercase;letter-spacing:.09em;color:var(--brand);font-weight:600}.cx strong{font-size:.98rem;line-height:1.3;font-weight:600}
 .kpi{font-weight:650;font-size:1.25rem;font-variant-numeric:tabular-nums;margin-top:.4rem;letter-spacing:-.01em}.kpi em{display:block;font-style:normal;font-weight:400;color:var(--muted);font-size:.78rem;letter-spacing:0}
 .ctrl{display:flex;align-items:center;justify-content:center;gap:.5rem;padding:0 1.25rem}

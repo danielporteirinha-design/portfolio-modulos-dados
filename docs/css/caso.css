@@ -29,11 +29,6 @@ th,td{padding:10px 14px;border-bottom:1px solid var(--borda);text-align:left;ver
 .sol{background:#fff;border:1px solid var(--borda);border-radius:20px;padding:1rem;margin:14px 0;box-shadow:0 1px 3px rgba(15,23,42,.05)}
 .sol header{display:flex;align-items:center;gap:.9rem;margin-bottom:.8rem}
 .sol h3{margin:0;font-size:1.2rem;font-weight:800;letter-spacing:-.02em;line-height:1.25}
-.sol dl{margin:0 0 .6rem;display:grid;gap:6px}.sol dl div{border-radius:12px;padding:.55rem .8rem;border-left:5px solid}
-.sol dt{font-size:.72rem;text-transform:uppercase;letter-spacing:.09em;font-weight:800}.sol dd{margin:0;font-size:.95rem;line-height:1.45}
-.sol .dor{background:#FDF0EE;border-color:#B4473A}.sol .dor dt{color:#9F3A2F}
-.sol .remedio{background:#E8F1F2;border-color:var(--brand)}.sol .remedio dt{color:var(--brand-dark)}
-.sol .medida{background:var(--creme);border-color:var(--ouro)}.sol .medida dt{color:#8A5A12}
 .sol a{font-size:.9rem;font-weight:600}
 .ic{width:1.15em;height:1.15em;flex:none}
 body.sobre{background:linear-gradient(180deg,#DCE8EC 0,var(--bg) 420px)}
@@ -46,5 +41,29 @@ body.sobre{background:linear-gradient(180deg,#DCE8EC 0,var(--bg) 420px)}
 .sobre .num span{display:block;line-height:1.4}
 .sobre .sol{border-radius:24px;box-shadow:0 6px 20px rgba(15,23,42,.07)}
 .selo{width:52px;height:52px;flex:none;border-radius:16px;background:linear-gradient(135deg,#4F7C82,#2F5258);color:#fff;display:flex;align-items:center;justify-content:center}.selo .ic{width:28px;height:28px}
-.sol dl div{border-left:0}.sol dt{display:flex;align-items:center;gap:.4rem}.sol dt .ic{width:17px;height:17px}
 .sol a{display:inline-flex;align-items:center;gap:.35rem;min-height:40px;padding:0 1rem;border-radius:999px;border:1px solid var(--borda);text-decoration:none}
+/* trilha dor -> solucao -> resultado, numa cor so */
+.trilha{list-style:none;margin:0 0 .8rem;padding:0}
+.trilha li{position:relative;display:grid;grid-template-columns:36px 1fr;gap:.8rem;padding-bottom:1rem}
+.trilha li:not(:last-child)::after{content:"";position:absolute;left:17px;top:36px;bottom:0;border-left:2px solid var(--borda)}
+.trilha li.t-dor::after{border-left-style:dashed}.trilha li:last-child{padding-bottom:0}
+.trilha i{width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-style:normal}.trilha i .ic{width:19px;height:19px}
+.trilha small{display:block;font-size:.72rem;text-transform:uppercase;letter-spacing:.09em;font-weight:800;color:var(--muted)}.trilha p{margin:0;font-size:.95rem;line-height:1.45}
+.t-dor i{border:2px dashed #94A3B8;color:var(--muted)}.t-dor p{color:var(--muted)}
+.t-sol i{background:var(--brand);color:#fff}.t-sol small{color:var(--brand-dark)}.t-sol p{font-weight:600}
+.t-res i{background:#E8F1F2;color:var(--brand-dark);border:2px solid var(--brand)}
+.t-res>div{background:#F3F8F9;border:1px solid #CFE0E3;border-radius:18px;padding:.8rem 1rem}
+.t-res small{color:var(--brand-dark)}.t-res strong{display:block;font-size:2.1rem;line-height:1.15;letter-spacing:-.03em;color:var(--brand-dark)}.t-res p{color:var(--muted);font-size:.88rem}
+/* casos: visual primeiro */
+.caso h1{text-align:center}.caso img.capa{max-width:420px}
+.caso .sol{box-shadow:0 6px 20px rgba(15,23,42,.07);border-radius:24px}.caso .sol .trilha{margin:0}
+.galeria{display:grid;gap:14px}.galeria figure{margin:0;background:#fff;border:1px solid var(--borda);border-radius:20px;padding:8px}
+.galeria img{display:block;width:100%;height:auto;border-radius:14px}.galeria figcaption{text-align:center;font-weight:600;font-size:.9rem;padding:8px 4px 2px}
+.galeria.celular{grid-template-columns:1fr 1fr}.galeria.celular img{aspect-ratio:9/16;object-fit:cover;object-position:top}
+.aviso{color:var(--muted);font-size:.85rem;text-align:center;margin:1.4rem 0}
+.cta{background:linear-gradient(135deg,#1E3A40,#4F7C82);color:#fff;border-radius:28px;padding:1.6rem 1.2rem;text-align:center;margin:1.6rem 0}
+.cta h2{margin:0 0 1rem;color:#fff}.cta .btn{background:#fff;color:#1E3A40;min-width:220px}.cta small{display:block;margin-top:.5rem;color:#DCEAEC}
+.galeria img.curta{aspect-ratio:800/260;object-fit:cover;object-position:top}
+.caso img.capa{aspect-ratio:1080/1107;object-fit:cover;object-position:bottom}
+.palma{display:flex;gap:.9rem;align-items:center;background:#fff;border:1px solid var(--borda);border-radius:20px;padding:.9rem 1.1rem;margin:12px 0}
+.palma .ic{width:40px;height:40px;color:var(--brand-dark)}.palma p{margin:0;font-size:.92rem;line-height:1.4;color:var(--muted)}.palma strong{display:block;color:var(--texto);font-size:1.05rem}

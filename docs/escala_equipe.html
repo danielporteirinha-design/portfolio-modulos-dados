@@ -1,52 +1,24 @@
 <!DOCTYPE html>
-<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Estudo de caso: escala anual de equipe gerada por otimização matemática, com cobertura garantida, folgas e funções divididas com equidade. Dados fictícios.">
-<title>Escala inteligente de equipe: revezamento, funções e equidade</title>
-<link rel="stylesheet" href="css/caso.css"></head><body><main>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Escala anual calculada, com folgas e feriados divididos. Dados fictícios.">
+<title>Escala de equipe automática</title><link rel="stylesheet" href="css/caso.css"></head><body class="caso"><main>
 <a class="voltar" href="index.html">← Portfólio</a>
-<h1>Escala inteligente de equipe: revezamento, funções e equidade</h1>
-<span class="etiqueta">Estudo de caso: módulo de um sistema de gestão de padarias com várias lojas</span>
-<blockquote><p>Todos os nomes, números e telas deste material são <strong>fictícios</strong>. Nada aqui representa pessoas, horários ou resultados reais de uma equipe.</p></blockquote>
-<img class="capa" src="img/cards/card_escala.webp" alt="Cinco etapas: regras, cálculo, equidade, minha escala e gestão de tarefas" width="540" height="675">
-
-<h2>O problema</h2>
-<p>Montar escala à mão, com revezamento de manhã e tarde, folgas 5x2 e 6x1, domingos e feriados, é demorado e quase sempre injusto: os mesmos sábados, feriados e tardes sobram para as mesmas pessoas, e é fácil deixar um turno sem cobertura.</p>
-
-<h2>Como funciona</h2>
-<ol class="passos">
-<li><div><strong>Regras</strong><span>O gestor define o que é obrigatório: três pessoas por turno (duas na tarde de sábado), domingo e feriado só de manhã, regimes 5x2 e 6x1, no máximo 6 dias seguidos de trabalho e ninguém em dois feriados seguidos. Os feriados nacionais e municipais vêm de uma única tabela.</span></div></li>
-<li><div><strong>Cálculo</strong><span>Um modelo de otimização linear inteira monta o ano inteiro de uma vez, cumprindo todas as regras obrigatórias.</span></div></li>
-<li class="foco"><div><strong>Equidade</strong><span>Além de cumprir as regras, o modelo equilibra entre as pessoas as folgas, as folgas de dois dias seguidos, as manhãs, as tardes, os sábados, os feriados e quem fica no caixa. Um relatório mostra o ano inteiro, pessoa por pessoa.</span></div></li>
-<li><div><strong>Funções</strong><span>O gestor marca o que cada pessoa pode fazer (caixa, abastecimento, online) e o sistema refaz as funções de todo o salão, sem mexer nos dias e turnos já definidos.</span></div></li>
-<li><div><strong>Minha escala</strong><span>O gestor publica, o sistema grava a escala dia a dia, e cada funcionário abre no celular o próprio turno, horário e função. Ele não vê as regras nem as funções das colegas.</span></div></li>
-<li><div><strong>Gestão de tarefas</strong><span>O sistema acompanha a execução das tarefas do dia e o desempenho por equipe.</span></div></li>
+<h1>Escala de equipe automática</h1>
+<img class="capa" src="img/cards/card_escala.webp" alt="Regras, cálculo, equidade, minha escala e tarefas" width="540" height="675">
+<div class="sol">
+<ol class="trilha">
+<li class="t-dor"><i><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3L2.5 20h19z"/><path d="M12 10v4M12 17v.5"/></svg></i><div><small>A dor</small><p>Escala manual, demorada, com as mesmas pessoas nos piores dias.</p></div></li>
+<li class="t-sol"><i><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg></i><div><small>A solução</small><p>Cálculo que monta o ano e divide folgas, turnos e feriados.</p></div></li>
+<li class="t-res"><i><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 20v-7M12 20V5M19 20v-10"/></svg></i><div><small>O resultado</small><strong>100%</strong><p>das manhãs cobertas e ninguém com mais de 6 dias seguidos. Equipe fictícia.</p></div></li>
 </ol>
-
-<h2>Equidade no ano inteiro (exemplo fictício)</h2>
-<p>O relatório mostra, para cada medida, quanto coube a cada pessoa. Exemplo com cinco pessoas no regime 5x2:</p>
-<table>
-<thead><tr><th>Medida</th><th>Valores por pessoa</th></tr></thead>
-<tbody>
-<tr><td>Folgas</td><td>104 para cada uma</td></tr>
-<tr><td>Folgas de 2 dias seguidos</td><td>de 36 a 38</td></tr>
-<tr><td>Manhãs (quem reveza)</td><td>57 ou 58</td></tr>
-<tr><td>Tardes (quem reveza)</td><td>202 ou 203</td></tr>
-<tr><td>Sábados</td><td>31 ou 32</td></tr>
-<tr><td>Feriados</td><td>5 ou 6</td></tr>
-<tr><td>Caixa</td><td>110 ou 111</td></tr>
-</tbody></table>
-<div class="num">
-<div><strong>1.902</strong><span>turnos do ano gerados automaticamente</span></div>
-<div><strong>100%</strong><span>dos dias com a manhã coberta por 3 pessoas</span></div>
-<div><strong>0</strong><span>pessoas com mais de 6 dias seguidos de trabalho</span></div>
-<div><strong>±2</strong><span>de diferença máxima nas folgas entre colegas</span></div>
 </div>
-
-<h2>Regra de ouro</h2>
-<p>A cobertura dos turnos é obrigatória e a divisão entre as pessoas é justa e conferível. O cálculo só propõe: quem publica a escala é o gestor.</p>
-
-<h2>Limites</h2>
-<ul>
-<li>Os números acima são de uma equipe fictícia e servem para mostrar o método e o relatório, não um desempenho medido em outra equipe.</li>
-<li>A escala respeita as regras configuradas. Acordos coletivos e regras trabalhistas específicas precisam ser validados pelo responsável da empresa.</li>
-</ul>
-<p class="atual">Última atualização: <!--data-->13/12/2026<!--/data--></p></main></body></html>
+<h2>Um ano em números</h2>
+<div class="num">
+<div><strong>1.902</strong><span>turnos gerados</span></div>
+<div><strong>100%</strong><span>das manhãs com 3 pessoas</span></div>
+<div><strong>104</strong><span>folgas para cada pessoa</span></div>
+<div><strong>0</strong><span>pessoas com mais de 6 dias seguidos</span></div>
+</div>
+<p class="aviso">Equipe fictícia. Regras trabalhistas precisam ser validadas pela empresa.</p>
+<section class="cta"><h2>Quer isso na sua empresa?</h2><a class="btn" href="sobre.html#contato">Entre em contato</a></section>
+<p class="atual">Última atualização: <!--data-->13/12/2026<!--/data--></p>
+</main></body></html>

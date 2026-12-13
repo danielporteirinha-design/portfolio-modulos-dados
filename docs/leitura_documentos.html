@@ -1,107 +1,26 @@
 <!DOCTYPE html>
-<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Estudo de caso: lançamento de despesas por foto, PDF ou boleto, com leitura por IA e conferência humana. Dados fictícios.">
-<title>Lançamento de despesas por foto, PDF ou boleto — estudo de caso</title>
-<style>
-:root{--marrom:#1E293B;--marrom2:#4F7C82;--fundo:#E9EEF3;--texto:#1E293B;--muted:#64748B;--borda:#CBD5E1}
-*{box-sizing:border-box} body{margin:0;background:var(--fundo);color:var(--texto);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-main{max-width:1040px;margin:0 auto;padding:40px 22px 80px}
-h1{font-size:2.3rem;line-height:1.12;font-weight:800;letter-spacing:-.03em;margin:0 0 6px;color:var(--marrom)} h2{margin-top:2.6em;padding-bottom:6px;border-bottom:3px solid #4F7C82;font-weight:800;color:var(--marrom)} h3{margin-top:2em}
-blockquote{margin:18px 0;padding:14px 18px;background:#FFF7E6;border:1px solid #E3C27A;border-radius:16px;color:#5a4520}
-table{border-collapse:separate;border-spacing:12px 0;width:100%;margin:14px -12px} th{text-align:left;font-size:.92rem;color:var(--muted);padding:6px 0} td{vertical-align:top;padding:4px 0}
-img{max-width:100%;border-radius:14px;border:1px solid var(--borda);box-shadow:0 2px 8px rgba(15,23,42,.06);background:#fff;display:block}
-p > img{max-width:380px;margin:10px auto}
-td img{max-height:720px;object-fit:contain;object-position:top}
-pre{background:#2A2420;color:#F3E9DF;padding:16px 18px;border-radius:12px;overflow:auto;font-size:.82rem;line-height:1.45}
-code{font-family:Consolas,"Cascadia Code",monospace} p code,li code{background:#EFE6DD;padding:1px 6px;border-radius:5px}
-hr{border:0;border-top:1px solid var(--borda);margin:34px 0}
-table:not(:has(img)) {border-spacing:0;margin:14px 0;background:#fff;border:1px solid var(--borda);border-radius:10px;overflow:hidden}
-table:not(:has(img)) th, table:not(:has(img)) td{padding:9px 14px;border-bottom:1px solid var(--borda)}
-@media (max-width:700px){table:has(img), table:has(img) tbody, table:has(img) tr, table:has(img) td, table:has(img) th{display:block;width:100%} table:has(img) thead{display:none} td img{max-height:none}}
-</style></head><body><main>
-<p><a href="index.html">← Portfólio</a></p>
-<h1>Lançamento de despesas por foto, PDF ou boleto</h1>
-<p><strong>Estudo de caso: sistema de gestão de uma padaria com várias lojas (Matriz e filiais)</strong></p>
-<blockquote><p>Todas as telas deste material foram capturadas num <strong>ambiente de demonstração com dados fictícios</strong>: a "Padaria Exemplo", a "Distribuidora Exemplo de Alimentos" e a "Internet Exemplo Telecom" não existem. A nota fiscal e o boleto usados foram gerados só para esta apresentação e não têm valor fiscal. A leitura da nota foi simulada com a mesma validação do sistema, sem enviar nenhum arquivo para serviços externos.</p></blockquote>
-<hr>
-<h2>1. O problema do negócio</h2>
-<p>Toda semana chegam dezenas de documentos de compra: notas fiscais de fornecedores de insumos, boletos de serviços (internet, energia, manutenção), recibos de produtores e cupons. Antes, cada documento era <strong>digitado à mão</strong>: fornecedor, CNPJ, número, data, itens, valores e vencimentos. Isso causava:</p>
-<ul><li><strong>Tempo perdido</strong> com digitação repetitiva, quase sempre no celular.</li><li><strong>Erros de digitação</strong> em valores e datas de vencimento, que geravam juros ou pagamentos em duplicidade.</li><li><strong>Notas lançadas duas vezes</strong>, porque às vezes duas pessoas recebiam o mesmo documento.</li><li><strong>Custo de mercadoria (CMV) distorcido</strong>, quando a despesa entrava sem o tipo certo (matéria-prima, revenda, embalagem, serviço…).</li><li><strong>Contas a pagar desatualizadas</strong>, porque o lançamento ficava para depois.</li></ul>
-<p>A consulta automática da nota pela SEFAZ não era uma alternativa prática: o webservice não estava disponível para esse uso e o portal público exige CAPTCHA. Por isso a solução escolhida foi <strong>ler o próprio documento</strong>: a foto ou o PDF.</p>
-<h2>2. A solução</h2>
-<p>O sistema tem uma tela única, <strong>"Lançar despesa"</strong>, pensada para o celular:</p>
-<ol><li>A pessoa escolhe <strong>Nota fiscal</strong> ou <strong>Boleto</strong>.</li><li><strong>Fotografa</strong> o documento ou <strong>envia o arquivo</strong> (foto ou PDF; uma nota com várias páginas pode ter até 6 fotos).</li><li>O sistema <strong>lê o documento sozinho</strong> e preenche fornecedor, CNPJ, número, emissão, total, forma de pagamento, parcelas (duplicatas) e itens.</li><li>Um <strong>assistente de conferência em etapas</strong> mostra o que foi lido, uma informação por tela, para a pessoa confirmar ou corrigir.</li><li>Ao tocar em <strong>"Salvar nota"</strong>, a despesa entra no <strong>contas a pagar</strong>, no <strong>calendário de vencimentos</strong> e no <strong>fluxo de caixa</strong>, já com o tipo de despesa que alimenta o CMV.</li></ol>
-<p>Regra de ouro do desenho: <strong>nada é gravado no banco antes da conferência humana.</strong> A leitura automática só sugere; quem decide é a pessoa.</p>
-<p>Também existe o caminho <strong>"Digitar manualmente"</strong>, para quando não há documento. Ele usa as mesmas regras.</p>
-<hr>
-<h2>3. Passo a passo com as telas</h2>
-<h3>3.1 Documentos de exemplo (fictícios)</h3>
-<table><thead><tr><th>Nota fiscal (DANFE fictício)</th><th>Boleto fictício</th></tr></thead><tbody><tr><td><img alt="Nota fiscal fictícia" src="img/leitura/leitura_01.webp" loading="lazy"></td><td><img alt="Boleto fictício" src="img/leitura/leitura_02.webp" loading="lazy"></td></tr></tbody></table>
-<p>A nota tem 4 itens, total de R$ 1.036,70 e <strong>duas duplicatas</strong> (26/12/2026 e 09/01/2027). O boleto é de R$ 189,90, vence em 28/12/2026 e tem uma linha digitável válida (com dígitos verificadores), emitida por um banco inexistente (999).</p>
-<h3>3.2 Escolher o tipo de documento</h3>
-<p><img alt="Escolha do tipo de documento" src="img/leitura/leitura_03.webp" loading="lazy"></p>
-<p>A primeira etapa pergunta só uma coisa: <strong>nota fiscal ou boleto</strong>. As etapas seguintes ficam bloqueadas até a anterior ser respondida, o que guia quem não tem prática.</p>
-<h3>3.3 Enviar a foto ou o PDF</h3>
-<p><img alt="Envio da nota" src="img/leitura/leitura_04.webp" loading="lazy"></p>
-<p>Um único botão abre a câmera, a galeria ou os arquivos do celular. Também dá para digitar manualmente. A leitura <strong>começa sozinha</strong> assim que o arquivo é escolhido.</p>
-<h3>3.4 Leitura do documento</h3>
-<p><img alt="Lendo a nota" src="img/leitura/leitura_05.webp" loading="lazy"></p>
-<p>Enquanto o documento é lido, a tela mostra uma prévia e as etapas: envio, reconhecimento, fornecedor e CNPJ, itens e valores, conferência do total e dos vencimentos. A barra de progresso segue o envio real do arquivo (até 25%) e depois avança por estimativa até a resposta chegar.</p>
-<h3>3.5 Conferência em etapas (assistente)</h3>
-<table><thead><tr><th>Fornecedor</th><th>Tipo da despesa</th><th>Forma de pagamento</th></tr></thead><tbody><tr><td><img alt="Fornecedor" src="img/leitura/leitura_06.webp" loading="lazy"></td><td><img alt="Tipo" src="img/leitura/leitura_07.webp" loading="lazy"></td><td><img alt="Pagamento" src="img/leitura/leitura_08.webp" loading="lazy"></td></tr></tbody></table>
-<ul><li><strong>Fornecedor:</strong> o nome lido aparece com o selo <em>novo</em> ou <em>cadastrado</em>. Fornecedor novo é cadastrado com o CNPJ da nota quando a despesa é salva.</li><li><strong>Tipo da despesa (obrigatório):</strong> é ele que manda a compra para o CMV (matéria-prima, revenda, embalagem) ou para outros grupos do fluxo de caixa (pessoal, ocupação, impostos…). Quando o fornecedor já tem lançamentos, o sistema <strong>sugere o tipo usado da última vez</strong>.</li><li><strong>Pagamento:</strong> a forma vem da nota quando está impressa ("boleto bancário" vira Boleto, "TED" vira Transferência…). A pessoa também informa se a conta <strong>já foi paga</strong> ou não.</li></ul>
-<table><thead><tr><th>Valor e vencimentos</th><th>Código de barras dos boletos</th><th>Itens da nota</th></tr></thead><tbody><tr><td><img alt="Valor e vencimentos" src="img/leitura/leitura_09.webp" loading="lazy"></td><td><img alt="Códigos dos boletos" src="img/leitura/leitura_10.webp" loading="lazy"></td><td><img alt="Itens" src="img/leitura/leitura_11.webp" loading="lazy"></td></tr></tbody></table>
-<ul><li><strong>Valor e vencimentos:</strong> as duplicatas lidas viram parcelas. Dá para mudar a quantidade de boletos; o total é dividido em partes iguais e <strong>o último leva os centavos</strong>, para a soma bater sempre.</li><li><strong>Código de barras (opcional):</strong> a câmera lê a linha de cada boleto, que fica guardada na parcela para facilitar o pagamento.</li><li><strong>Itens:</strong> cada item pode ser ligado a um insumo já cadastrado, virar um insumo novo, ir para outro departamento de custo, virar produto de revenda (com confirmação) ou ficar <strong>só como despesa</strong>. Com isso, o <strong>custo dos insumos é atualizado</strong> automaticamente.</li></ul>
-<table><thead><tr><th>Item conferido</th><th>Revisão final</th></tr></thead><tbody><tr><td><img alt="Item conferido" src="img/leitura/leitura_12.webp" loading="lazy"></td><td><img alt="Tudo pronto para salvar" src="img/leitura/leitura_13.webp" loading="lazy"></td></tr></tbody></table>
-<p>A última etapa resume tudo: fornecedor, tipo, pagamento, valor, códigos de barras e itens. Tocar numa linha volta só para aquela etapa. <strong>Nada é gravado antes de "Salvar nota".</strong></p>
-<h3>3.6 Validações ao salvar</h3>
-<table><thead><tr><th>Fornecedor não cadastrado</th><th>Confirmação</th></tr></thead><tbody><tr><td><img alt="Fornecedor novo" src="img/leitura/leitura_14.webp" loading="lazy"></td><td><img alt="Tudo salvo" src="img/leitura/leitura_15.webp" loading="lazy"></td></tr></tbody></table>
-<p>Se o nome do fornecedor não existe no cadastro, o sistema pergunta antes de criar: <strong>"Cadastrar e salvar"</strong> ou <strong>"Corrigir o nome"</strong>. Isso evita fornecedores duplicados por erro de leitura. Depois de salvar, a mensagem confirma o que foi gravado e avisa se ainda faltam itens para classificar.</p>
-<h3>3.7 Despesa lançada</h3>
-<table><thead><tr><th>Resumo da despesa salva</th><th>Contas a pagar (calendário)</th></tr></thead><tbody><tr><td><img alt="Despesa salva" src="img/leitura/leitura_16.webp" loading="lazy"></td><td><img alt="Calendário" src="img/leitura/leitura_17.webp" loading="lazy"></td></tr></tbody></table>
-<p>A despesa aparece no <strong>calendário de contas a pagar</strong>, que funciona como um mapa de calor: quanto mais escuro o dia, mais dinheiro vence nele. Repare num detalhe: a primeira duplicata vence em <strong>26/12/2026, um sábado</strong>. Como boleto não se paga em fim de semana nem feriado, o calendário a mostra no <strong>próximo dia útil, 28/12</strong>, mas o vencimento original continua registrado.</p>
-<h3>3.8 Prevenção de duplicidade</h3>
-<p><img alt="Aviso de duplicidade" src="img/leitura/leitura_18.webp" loading="lazy"></p>
-<p>Ao enviar <strong>a mesma nota de novo</strong>, o aviso aparece logo na primeira tela da conferência: "Possível despesa duplicada", com o motivo (<em>mesmo fornecedor e mesmo número de nota</em>) e os dados do lançamento que já existe. O aviso <strong>não bloqueia</strong>: a pessoa decide se sai sem lançar ou se lança mesmo assim (às vezes é uma compra legítima repetida).</p>
-<h3>3.9 Boleto sem nota fiscal (PDF)</h3>
-<table><thead><tr><th>Envio do boleto</th><th>Fornecedor = beneficiário</th></tr></thead><tbody><tr><td><img alt="Envio do boleto" src="img/leitura/leitura_19.webp" loading="lazy"></td><td><img alt="Boleto lido" src="img/leitura/leitura_20.webp" loading="lazy"></td></tr></tbody></table>
-<table><thead><tr><th>Tipo</th><th>Pagamento</th><th>Valor e vencimento</th></tr></thead><tbody><tr><td><img alt="Tipo" src="img/leitura/leitura_21.webp" loading="lazy"></td><td><img alt="Pagamento" src="img/leitura/leitura_22.webp" loading="lazy"></td><td><img alt="Valor" src="img/leitura/leitura_23.webp" loading="lazy"></td></tr></tbody></table>
-<p>Para contas de serviço que chegam só como boleto, o caminho é o mesmo, com menos etapas (7 em vez de 9). Quando o boleto é um <strong>PDF com texto</strong>, o sistema o lê <strong>sem usar inteligência artificial</strong>: extrai a linha digitável e os campos rotulados (beneficiário, CNPJ, número do documento, vencimento, valor). O <strong>valor e o vencimento são calculados a partir da própria linha digitável</strong>, que é a fonte mais confiável. O beneficiário vira o fornecedor.</p>
-<hr>
-<h2>4. Lógica técnica</h2>
-<h3>4.1 Fluxo de dados</h3>
-<pre><code>[Celular] foto/PDF ──► envio do documento
-                          │
-                          ├─ Nota fiscal ─► leitura com IA (visão) ─► validação ─┐
-                          └─ Boleto ─────► PDF com texto? ─ sim ─► regex local ──┤
-                                                         └ não ─► IA (visão) ────┤
-                                                                                 ▼
-                                    dados lidos guardados na SESSÃO (nada no banco)
-                                                                                 ▼
-                                    tela de conferência (assistente)
-                                    + aviso de duplicidade + sugestão de tipo
-                                                                                 ▼
-                                    &quot;Salvar nota&quot; ─► transação atômica:
-                                       Fornecedor (se novo) → Nota de entrada → Itens
-                                       → Conta a pagar → Parcelas → custos dos insumos
-                                                                                 ▼
-                                    Calendário de contas a pagar · Fluxo de caixa · CMV</code></pre>
-<h3>4.2 Leitura da nota fiscal</h3>
-<ul><li><strong>Preparo da imagem:</strong> foto de celular tem mais de 4.000 px e 3–4 MB. Antes do envio ela é <strong>reduzida para no máximo 2.200 px</strong> no lado maior (cerca de 0,4 MB) e <strong>corrigida pela orientação EXIF</strong>. Notas com várias páginas (até 6 fotos) são <strong>juntadas num único PDF</strong>. Formatos aceitos: JPG, PNG, WEBP e PDF, até 10 MB.</li><li><strong>Extração:</strong> um modelo de IA com visão recebe a imagem e um <em>prompt</em> que exige uma <strong>resposta em JSON</strong> com campos fixos: fornecedor, CNPJ, número, emissão, total, forma de pagamento, duplicatas (número, vencimento, valor e linha digitável quando o boleto vem anexado), itens (código, descrição, quantidade, unidade, valor unitário, total, NCM, CFOP, embalagem), paginação, confiança e observações. O prompt traz regras explícitas, como "nunca invente dado que não está visível" e "copie a quantidade como impressa, sem converter embalagem".</li><li><strong>Vários provedores:</strong> o código aceita mais de um provedor de IA, escolhido por configuração, e tem um <strong>orçamento de tempo</strong> para caber no limite do servidor (cerca de 27 s).</li><li><strong>Validação depois da IA</strong> (o resultado nunca é aceito sem conferência):<ul><li>item sem quantidade ou valor unitário legível é descartado e contado como "descartado";</li><li><strong>quantidade × valor unitário é comparada com o total impresso do item</strong>, com tolerância de R$ 0,05 ou 1%;</li><li>valores e quantidades acima de um teto são rejeitados, para evitar um número lido errado;</li><li>duplicatas sem vencimento ou valor são descartadas e as demais são <strong>ordenadas por vencimento</strong>; a linha digitável só é mantida se tiver 44, 47 ou 48 dígitos;</li><li>o CNPJ fica só com os dígitos e a forma de pagamento é normalizada para uma lista fechada;</li><li>se a página indica que "a nota continua", a tela de conferência avisa que <strong>pode faltar página</strong> e permite <strong>adicionar a próxima página</strong> sem duplicar itens.</li></ul></li><li><strong>Erros claros:</strong> qualquer falha vira uma mensagem simples para quem não é técnico (por exemplo, "tire a foto de novo com mais luz").</li></ul>
-<h3>4.3 Leitura do boleto</h3>
-<ul><li><strong>PDF com texto:</strong> extração do texto e expressões regulares para a linha digitável e os campos rotulados, <strong>sem custo de IA e de forma instantânea</strong>.</li><li><strong>Decodificação da linha digitável:</strong><ul><li>47 dígitos (boleto bancário): o <strong>fator de vencimento</strong> (posições 34–37) e o <strong>valor</strong> (posições 38–47);</li><li>44 dígitos (código de barras) e 44/48 dígitos começando com 8 (contas de consumo/arrecadação);</li><li>o fator de vencimento é calculado considerando os <strong>dois ciclos da FEBRABAN</strong> (base 07/10/1997 e a nova base de 22/02/2025, depois que o fator chegou a 9999).</li></ul></li><li><strong>Prioridade dos dados:</strong> valor e vencimento <strong>da linha digitável</strong> têm prioridade sobre o texto impresso. Se os dois divergem, a conferência mostra um aviso.</li><li><strong>Imagem ou PDF escaneado:</strong> usa a IA com um prompt próprio para boletos.</li><li><strong>Leitura pela câmera:</strong> também dá para apontar a câmera para o código de barras ou colar a linha digitável.</li></ul>
-<h3>4.4 Prevenção de duplicidade</h3>
-<p>A busca roda quando a conferência abre e mostra no máximo 5 lançamentos parecidos, em níveis:</p>
-<table><thead><tr><th>Nível</th><th>Critério</th></tr></thead><tbody><tr><td><strong>Certa</strong></td><td>mesma chave de acesso de 44 dígitos</td></tr><tr><td><strong>Quase certa</strong></td><td>mesmo fornecedor e mesmo número de nota (ignorando zeros à esquerda); ou mesmo número e mesmo valor de outro fornecedor</td></tr><tr><td><strong>Provável</strong></td><td>mesmo fornecedor, mesmo valor e mesma data de emissão</td></tr><tr><td><strong>Próxima</strong></td><td>mesmo fornecedor e mesmo valor com até 3 dias de diferença</td></tr></tbody></table>
-<p>Despesas canceladas e simples previsões não entram na comparação. O aviso <strong>orienta, mas não bloqueia</strong>: a decisão final é humana.</p>
-<h3>4.5 Gravação e integração com contas a pagar e fluxo de caixa</h3>
-<p>Tudo é gravado numa <strong>única transação atômica</strong>: ou entra tudo ou não entra nada.</p>
-<ol><li><strong>Fornecedor:</strong> criado se for novo, com o CNPJ.</li><li><strong>Nota fiscal de entrada:</strong> registrada com número, emissão e total do documento.</li><li><strong>Itens da nota:</strong> reconhecidos e ligados aos insumos ou produtos. O <strong>custo do insumo é atualizado</strong> pelo preço da nota, o que mostra ao gestor o que subiu, manteve ou caiu.</li><li><strong>Conta a pagar:</strong> com o <strong>tipo da despesa</strong> (que define o CMV), a loja e a <strong>competência no 1º dia do mês da emissão</strong>. Fica <em>Paga</em> ou <em>Aberta</em>.</li><li><strong>Parcelas:</strong> vencimento, valor, forma de pagamento, linha digitável, número do cheque ou cartão. Se o usuário muda valor ou vencimento, a linha digitável antiga é descartada, para não pagar um código que não confere.</li><li><strong>Opcional:</strong> marcar como <strong>custo fixo</strong> cria uma despesa recorrente a partir do mês seguinte.</li><li><strong>Auditoria:</strong> despesa lançada como "já paga" gera um registro no log de auditoria; quando a origem do dinheiro é informada, o fluxo de caixa sabe de onde ele saiu.</li></ol>
-<p>No lançamento manual, as mesmas regras valem com recursos extras: até 60 parcelas com intervalo em dias (o último leva os centavos); cartão de crédito com até 24 parcelas, vencimentos alinhados às <strong>faturas do cartão</strong> e verificação do <strong>limite disponível</strong>; e números de cheque únicos.</p>
-<p>Depois de salvas, as parcelas aparecem no <strong>calendário de contas a pagar</strong>, com a data movida para o próximo dia útil quando cai em fim de semana ou feriado, e no <strong>fluxo de caixa</strong> projetado.</p>
-<hr>
-<h2>5. Tecnologias (todas usadas no código)</h2>
-<ul><li><strong>Back-end:</strong> Python e Django (views, sessões, transações atômicas, ORM sobre um banco já existente).</li><li><strong>Banco de dados:</strong> PostgreSQL em produção, com segurança por linha (RLS) por usuário; SQLite no ambiente de demonstração.</li><li><strong>Leitura de documentos:</strong> API de modelos de IA com visão (provedor configurável) e resposta em JSON validada no servidor.</li><li><strong>PDF e imagem:</strong> <code>pypdf</code> (texto do boleto), <code>Pillow</code> (redução, correção de orientação EXIF e junção das páginas num PDF).</li><li><strong>Regras do boleto:</strong> expressões regulares e cálculo do fator de vencimento e do valor a partir da linha digitável (padrão FEBRABAN).</li><li><strong>Front-end:</strong> HTML e CSS com foco no celular, JavaScript puro (assistente em etapas, envio com barra de progresso real via <code>XMLHttpRequest</code>, leitura do código de barras pela câmera).</li><li><strong>Qualidade:</strong> testes automatizados por módulo e bateria completa de testes de navegador.</li></ul>
-<h2>6. Resultados e ganhos</h2>
-<p>Sem números inventados; estes são os ganhos que o próprio desenho garante:</p>
-<ul><li><strong>Menos digitação:</strong> fornecedor, CNPJ, número, datas, itens e parcelas vêm preenchidos; a pessoa só confere.</li><li><strong>Menos erro de valor e de vencimento:</strong> a soma dos itens é conferida com o total e, no boleto, valor e vencimento saem da própria linha digitável.</li><li><strong>Menos lançamentos duplicados:</strong> o aviso de duplicidade aparece antes de salvar, em quatro níveis de semelhança.</li><li><strong>CMV mais confiável:</strong> o tipo da despesa é obrigatório e vem sugerido pelo histórico do fornecedor; o custo dos insumos é atualizado pela nota.</li><li><strong>Contas a pagar em dia:</strong> a despesa entra no calendário e no fluxo de caixa no momento do lançamento, ajustada para o próximo dia útil.</li><li><strong>Feito para o dia a dia:</strong> tudo pelo celular, uma pergunta por tela, e nada é gravado sem a confirmação humana.</li></ul>
-<hr><p style="color:var(--muted);font-size:.9rem">Última atualização: <!--data-->13/12/2026<!--/data--></p></main></body></html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Foto, PDF ou boleto viram lançamento, com conferência humana. Dados fictícios.">
+<title>Notas fiscais lançadas com IA</title><link rel="stylesheet" href="css/caso.css"></head><body class="caso"><main>
+<a class="voltar" href="index.html">← Portfólio</a>
+<h1>Notas fiscais lançadas com IA</h1>
+<img class="capa" src="img/cards/card_documento_preco.webp" alt="Entrada, leitura e pareamento, conferência, custo e preço, gravação" width="540" height="675">
+<div class="sol">
+<ol class="trilha">
+<li class="t-dor"><i><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3L2.5 20h19z"/><path d="M12 10v4M12 17v.5"/></svg></i><div><small>A dor</small><p>Nota digitada à mão, com erro, atraso e preço desatualizado.</p></div></li>
+<li class="t-sol"><i><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg></i><div><small>A solução</small><p>Foto ou PDF vira lançamento. A IA sugere, a pessoa confere.</p></div></li>
+<li class="t-res"><i><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 20v-7M12 20V5M19 20v-10"/></svg></i><div><small>O resultado</small><strong>86,6%</strong><p>dos itens já chegam com sugestão, com 99,9% de acerto. Notas sintéticas; tempo não cronometrado.</p></div></li>
+</ol>
+</div>
+<h2>Na tela</h2>
+<div class="galeria celular">
+<figure><a href="img/leitura/leitura_01.webp"><img src="img/leitura/leitura_01.webp" alt="A nota" width="800" height="967" loading="lazy"></a><figcaption>A nota</figcaption></figure>
+<figure><a href="img/leitura/leitura_05.webp"><img src="img/leitura/leitura_05.webp" alt="Leitura automática" width="800" height="1688" loading="lazy"></a><figcaption>Leitura automática</figcaption></figure>
+<figure><a href="img/leitura/leitura_11.webp"><img src="img/leitura/leitura_11.webp" alt="A pessoa decide" width="800" height="1688" loading="lazy"></a><figcaption>A pessoa decide</figcaption></figure>
+<figure><a href="img/leitura/leitura_13.webp"><img src="img/leitura/leitura_13.webp" alt="Conferir e salvar" width="800" height="1688" loading="lazy"></a><figcaption>Conferir e salvar</figcaption></figure>
+<figure><a href="img/leitura/leitura_17.webp"><img src="img/leitura/leitura_17.webp" alt="Vencimento no calendário" width="800" height="2052" loading="lazy"></a><figcaption>Vencimento no calendário</figcaption></figure>
+<figure><a href="img/leitura/leitura_18.webp"><img src="img/leitura/leitura_18.webp" alt="Aviso de duplicidade" width="800" height="1688" loading="lazy"></a><figcaption>Aviso de duplicidade</figcaption></figure>
+</div>
+<p class="aviso">Telas de demonstração, com dados fictícios e leitura simulada.</p>
+<section class="cta"><h2>Quer isso na sua empresa?</h2><a class="btn" href="sobre.html#contato">Entre em contato</a></section>
+<p class="atual">Última atualização: <!--data-->13/12/2026<!--/data--></p>
+</main></body></html>

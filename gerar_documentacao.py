@@ -260,11 +260,11 @@ def site(ms: list[dict]) -> str:
         return (f'<a class="cartao-t" href="{href}"><img src="{img}" alt="{alt}" width="1080" height="1350" loading="{"eager" if eager else "lazy"}">'
                 f'<span class="cx"><small>{rotulo}</small><strong>{titulo}</strong><span class="ver">Abrir <span aria-hidden="true">→</span></span></span></a>')
     cartoes_carrossel = (
-        cartao_v("leitura_documentos.html", "img/cards/card_documento_preco.webp", "Do documento ao preço: entrada, leitura e pareamento, conferência, custo e preço, gravação", "Estudo de caso", "Do documento ao preço", True)
-        + cartao_v("fluxo_caixa_caso.html", "img/cards/card_fluxo_caixa.webp", "Em que dia o caixa aperta: saldo, entradas, saídas, cenários e sugestão", "Estudo de caso", "Fluxo de caixa projetado")
-        + cartao_v("cardapio_digital.html", "img/cards/card_cardapio.webp", "Do pedido ao caixa, sem comprovante: pedido, Pix, confirmação, aceite e caixa", "Estudo de caso", "Cardápio digital com IA e Pix")
-        + cartao_v("#cameras", "img/cards/card_cameras.webp", "A câmera avisa, você confere: câmera, indício, aviso no celular e conferência", "Módulo", "Câmeras que avisam o gestor")
-        + cartao_v("escala_equipe.html", "img/cards/card_escala.webp", "Escala justa e gestão de tarefas: regras, cálculo, equidade, minha escala e tarefas", "Estudo de caso", "Escala justa de equipe"))
+        cartao_v("leitura_documentos.html", "img/cards/card_documento_preco.webp", "Do documento ao preço: entrada, leitura e pareamento, conferência, custo e preço, gravação", "Estudo de caso", "Notas fiscais lançadas com IA", True)
+        + cartao_v("fluxo_caixa_caso.html", "img/cards/card_fluxo_caixa.webp", "Em que dia o caixa aperta: saldo, entradas, saídas, cenários e sugestão", "Estudo de caso", "Previsão de fluxo de caixa")
+        + cartao_v("cardapio_digital.html", "img/cards/card_cardapio.webp", "Do pedido ao caixa, sem comprovante: pedido, Pix, confirmação, aceite e caixa", "Estudo de caso", "Pedidos com IA e Pix automático")
+        + cartao_v("cameras_caso.html", "img/cards/card_cameras.webp", "A câmera avisa, você confere: câmera, indício, aviso no celular e conferência", "Estudo de caso", "Alerta de perdas no caixa com IA")
+        + cartao_v("escala_equipe.html", "img/cards/card_escala.webp", "Escala justa e gestão de tarefas: regras, cálculo, equidade, minha escala e tarefas", "Estudo de caso", "Escala de equipe automática"))
     nav = "".join(f'<a href="#{m["pasta"]}">{m["numero"]}. {e(m["titulo"].split(":")[0].split(" com ")[0])}</a>' for m in ms)
     return f"""<!DOCTYPE html>
 <html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -274,14 +274,14 @@ def site(ms: list[dict]) -> str:
 <link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="img/icone_192.png"><link rel="apple-touch-icon" href="img/icone_180.png">
 <link rel="stylesheet" href="css/site.css"></head><body>
 <a class="pular" href="#conteudo">Ir para o conteúdo</a>
-<header><a class="quem-sou" href="sobre.html" aria-label="Sobre Daniel Sarmento: abrir perfil profissional"><span class="avatar" aria-hidden="true"><svg viewBox="0 0 24 24" width="60%" height="60%" fill="currentColor"><circle cx="12" cy="8" r="4.2"/><path d="M3.5 21c.6-4.6 4.1-7 8.5-7s7.9 2.4 8.5 7z"/></svg>{foto_tag}</span><span class="nome"><strong>Daniel Sarmento</strong><small>Sobre mim <span aria-hidden="true">→</span></small></span></a><h1>Dados, automação e IA com controle humano</h1><p class="sub">Analista de dados. Operação de varejo e sistemas de gestão. Graduando em Ciência de Dados.</p>
+<header><a class="quem-sou" href="sobre.html" aria-label="Sobre Daniel Sarmento: abrir perfil profissional"><span class="avatar" aria-hidden="true"><svg viewBox="0 0 24 24" width="60%" height="60%" fill="currentColor"><circle cx="12" cy="8" r="4.2"/><path d="M3.5 21c.6-4.6 4.1-7 8.5-7s7.9 2.4 8.5 7z"/></svg>{foto_tag}</span><span class="nome"><strong>Daniel Sarmento</strong><small>Sobre mim <span aria-hidden="true">→</span></small></span></a><h1>Dados, automação e IA com controle humano</h1><p class="sub">Analista de dados. Graduando em Ciência de Dados.</p><p class="sub">Mais de 50 soluções de software criadas para empresas e instituições. Aqui, 5 projetos com foco em dados e IA.</p>
 <p class="atualizado">Última atualização: {hoje}</p>
 <p class="aviso">Dados 100% fictícios.</p></header>
-<section class="trabalhos" aria-labelledby="t-trab"><h2 id="t-trab"><span class="rot">TRABALHOS</span><span>Módulos já realizados</span></h2>
+<section class="trabalhos" aria-labelledby="t-trab"><h2 id="t-trab"><span class="rot">NO CELULAR E NO COMPUTADOR</span><span>Gestão na palma da mão</span></h2>
 <div class="carrossel" id="carrossel" role="region" aria-roledescription="carrossel" aria-label="Trabalhos realizados">
 <div class="trilho" id="trilho" tabindex="0">{cartoes_carrossel}</div>
 <div class="ctrl"><button type="button" id="ant" aria-label="Trabalho anterior">←</button><button type="button" id="prox" aria-label="Próximo trabalho">→</button></div></div></section>
-<nav aria-label="Módulos"><a href="leitura_documentos.html">Leitura de documentos</a><a href="fluxo_caixa_caso.html">Fluxo de caixa</a><a href="cardapio_digital.html">Cardápio e Pix</a><a href="escala_equipe.html">Escala de equipe</a>{nav}{"" if HOLD_FLUXO else '<a class="destaque" href="interativo.html">Experimente</a>'}</nav>
+<nav aria-label="Módulos"><a href="leitura_documentos.html">Notas com IA</a><a href="fluxo_caixa_caso.html">Fluxo de caixa</a><a href="cardapio_digital.html">Pedidos e Pix</a><a href="escala_equipe.html">Escala de equipe</a>{nav}{"" if HOLD_FLUXO else '<a class="destaque" href="interativo.html">Experimente</a>'}</nav>
 <main id="conteudo">
 <section class="intro"><p>Toque em um trabalho acima, ou veja abaixo os módulos com dados fictícios e medição.</p>
 </section>
@@ -372,7 +372,7 @@ nav{background:var(--bg)}
 .carrossel{margin:1rem -1.25rem 0}
 .trilho{display:flex;gap:.8rem;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:.3rem 1.25rem 1rem;scrollbar-width:none;-webkit-overflow-scrolling:touch}.trilho::-webkit-scrollbar{display:none}
 .cartao-t{flex:0 0 88%;max-width:420px;scroll-snap-align:center;display:flex;flex-direction:column;border:1px solid var(--border);border-radius:18px;overflow:hidden;text-decoration:none;color:var(--text);background:#fff;box-shadow:0 2px 10px rgba(15,23,42,.05)}
-.cartao-t img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:top center;display:block;background:var(--card)}
+.cartao-t img{width:100%;height:auto;aspect-ratio:1080/1107;object-fit:cover;object-position:bottom center;display:block;background:var(--card)}
 .cx{display:flex;flex-direction:column;gap:.2rem;padding:.8rem .95rem 1rem}.cx small{font-size:.68rem;text-transform:uppercase;letter-spacing:.09em;color:var(--brand);font-weight:600}.cx strong{font-size:.98rem;line-height:1.3;font-weight:600}
 .kpi{font-weight:650;font-size:1.25rem;font-variant-numeric:tabular-nums;margin-top:.4rem;letter-spacing:-.01em}.kpi em{display:block;font-style:normal;font-weight:400;color:var(--muted);font-size:.78rem;letter-spacing:0}
 .ctrl{display:flex;align-items:center;justify-content:center;gap:.5rem;padding:0 1.25rem}
@@ -505,7 +505,7 @@ def main() -> None:
             shutil.copy2(RAIZ / "modulos" / m["pasta"] / "imagens" / arq, RAIZ / "docs" / "img" / f"{m['pasta']}__{arq}")
     (RAIZ / "docs" / "index.html").write_text(site(ms), encoding="utf-8")
     data = datetime.date.today().strftime("%d/%m/%Y")
-    for nome in ("leitura_documentos.html", "fluxo_caixa_caso.html", "escala_equipe.html", "cardapio_digital.html", "sobre.html"):
+    for nome in ("leitura_documentos.html", "fluxo_caixa_caso.html", "escala_equipe.html", "cardapio_digital.html", "cameras_caso.html", "sobre.html"):
         caso = RAIZ / "docs" / nome
         if caso.exists():
             txt = re.sub(r"<!--data-->.*?<!--/data-->", f"<!--data-->{data}<!--/data-->", caso.read_text(encoding="utf-8"))
