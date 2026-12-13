@@ -266,6 +266,18 @@ def site(ms: list[dict]) -> str:
         + cartao_v("cameras_caso.html", "img/cards/card_cameras.webp", "A câmera avisa, você confere: câmera, indício, aviso no celular e conferência", "Estudo de caso", "Alerta de perdas no caixa com IA")
         + cartao_v("escala_equipe.html", "img/cards/card_escala.webp", "Escala justa e gestão de tarefas: regras, cálculo, equidade, minha escala e tarefas", "Estudo de caso", "Escala de equipe automática"))
     nav = "".join(f'<a href="#{m["pasta"]}">{m["numero"]}. {e(m["titulo"].split(":")[0].split(" com ")[0])}</a>' for m in ms)
+    tecnico = f"""<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Detalhes técnicos: medições e limitações</title><link rel="stylesheet" href="css/site.css"></head><body>
+<header><p><a href="index.html">← Todas as soluções</a></p><h1>Detalhes técnicos</h1><p class="sub">Módulos com dados fictícios, medição e limitações.</p></header>
+<nav aria-label="Módulos">{nav}{"" if HOLD_FLUXO else '<a class="destaque" href="interativo.html">Experimente</a>'}</nav>
+<main id="conteudo">
+<section class="intro"><p>Toque em um trabalho acima, ou veja abaixo os módulos com dados fictícios e medição.</p>
+</section>
+{''.join(secoes)}
+</main>
+</body></html>"""
+    (RAIZ / "docs" / "tecnico.html").write_text(tecnico, encoding="utf-8")
     return f"""<!DOCTYPE html>
 <html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Portfólio de módulos: dados, automação e IA com controle humano</title>
@@ -277,17 +289,12 @@ def site(ms: list[dict]) -> str:
 <header><a class="quem-sou" href="sobre.html" aria-label="Sobre Daniel Sarmento: abrir perfil profissional"><span class="avatar" aria-hidden="true"><svg viewBox="0 0 24 24" width="60%" height="60%" fill="currentColor"><circle cx="12" cy="8" r="4.2"/><path d="M3.5 21c.6-4.6 4.1-7 8.5-7s7.9 2.4 8.5 7z"/></svg>{foto_tag}</span><span class="nome"><strong>Daniel Sarmento</strong><small>Sobre mim <span aria-hidden="true">→</span></small></span></a><h1>Dados, automação e IA com controle humano</h1><p class="sub">Analista de dados. Graduando em Ciência de Dados.</p><p class="sub">Mais de 50 soluções de software criadas para empresas e instituições. Aqui, 5 projetos com foco em dados e IA.</p>
 <p class="atualizado">Última atualização: {hoje}</p>
 <p class="aviso">Dados 100% fictícios.</p></header>
-<section class="trabalhos" aria-labelledby="t-trab"><h2 id="t-trab"><span class="rot">NO CELULAR E NO COMPUTADOR</span><span>Gestão na palma da mão</span></h2>
-<div class="carrossel" id="carrossel" role="region" aria-roledescription="carrossel" aria-label="Trabalhos realizados">
+<section class="trabalhos" id="conteudo" aria-labelledby="t-trab"><h2 id="t-trab"><span class="rot">NO CELULAR E NO COMPUTADOR</span><span>Gestão na palma da mão</span></h2>
+<div class="carrossel" id="carrossel" data-carrossel role="region" aria-roledescription="carrossel" aria-label="Trabalhos realizados">
 <div class="trilho" id="trilho" tabindex="0">{cartoes_carrossel}</div>
-<div class="ctrl"><button type="button" id="ant" aria-label="Trabalho anterior">←</button><button type="button" id="prox" aria-label="Próximo trabalho">→</button></div></div></section>
-<nav aria-label="Módulos"><a href="leitura_documentos.html">Notas com IA</a><a href="fluxo_caixa_caso.html">Fluxo de caixa</a><a href="cardapio_digital.html">Pedidos e Pix</a><a href="escala_equipe.html">Escala de equipe</a>{nav}{"" if HOLD_FLUXO else '<a class="destaque" href="interativo.html">Experimente</a>'}</nav>
-<main id="conteudo">
-<section class="intro"><p>Toque em um trabalho acima, ou veja abaixo os módulos com dados fictícios e medição.</p>
-</section>
-{''.join(secoes)}
-</main>
+<div class="ctrl"><button type="button" data-ant aria-label="Trabalho anterior">←</button><span data-conta></span><button type="button" data-prox aria-label="Próximo trabalho">→</button></div></div></section>
 <footer><p class="atualizado">Última atualização: {hoje}</p><p>Daniel Sarmento · <a href="https://www.linkedin.com/in/daniel-sarmento-4a50b0169">LinkedIn</a></p>
+<p><a href="tecnico.html">Detalhes técnicos: código, medições e limitações</a></p>
 <p>Uso de tributos e de câmeras em produção exige validação com contador e com advogado de proteção de dados.</p></footer><script src="js/carrossel.js"></script></body></html>"""
 
 
@@ -416,16 +423,11 @@ h2 .n::before{content:none}
 .selo-nota{display:inline-block;margin:.2rem 0 .6rem;padding:.35rem .9rem;background:var(--brand-soft);color:var(--brand-dark);border:1px solid #C5DADD;border-radius:999px;font-size:.85rem;font-weight:600}
 .avatar svg{display:block}
 .ver{display:inline-flex;align-items:center;gap:.4rem;margin-top:.5rem;font-size:.85rem;font-weight:600;color:var(--brand-dark)}
-/* telas maiores: os cards deixam de rolar e viram grade, para ver todos de uma vez */
-@media(min-width:640px){
-.trabalhos{max-width:860px}
-.carrossel{margin:1rem 0 0}
-.trilho{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem;overflow:visible;scroll-snap-type:none;padding:.3rem 0 1rem}
-.cartao-t{flex:auto;max-width:none}
-.cartao-t:hover{border-color:var(--brand);box-shadow:0 6px 18px rgba(15,23,42,.10)}
-.ctrl{display:none}
-}
-@media(min-width:960px){.trabalhos{max-width:1100px}.trilho{grid-template-columns:repeat(3,1fr)}}
+/* telas maiores: o carrossel continua, com mais cards por vez */
+@media(min-width:640px){.trabalhos{max-width:860px}.carrossel{margin:1rem 0 0}.trilho{padding:.3rem 0 1rem}.cartao-t{flex:0 0 calc(50% - .4rem);max-width:none}.cartao-t:hover{border-color:var(--brand)}}
+@media(min-width:960px){.trabalhos{max-width:1100px}.cartao-t{flex-basis:calc(33.333% - .54rem)}}
+.cartao-t{scroll-snap-align:start}.trilho{scroll-padding-left:1.25rem}@media(min-width:640px){.trilho{scroll-padding-left:0}}
+.ctrl span{min-width:4.5rem;text-align:center;color:var(--muted);font-size:.85rem;font-weight:600}.ctrl button:disabled{opacity:.35;cursor:default}
 """
 
 

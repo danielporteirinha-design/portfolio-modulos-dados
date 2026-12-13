@@ -1,9 +1,14 @@
 <!DOCTYPE html>
 <html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Escala anual calculada, com folgas e feriados divididos. Dados fictícios.">
-<title>Escala de equipe automática</title><link rel="stylesheet" href="css/caso.css"></head><body class="caso"><main>
-<a class="voltar" href="index.html">← Portfólio</a>
+<title>Escala de equipe automática</title><link rel="stylesheet" href="css/caso.css"></head><body class="caso"><main data-carrossel data-altura>
+<a class="voltar" href="index.html">← Todas as soluções</a>
 <h1>Escala de equipe automática</h1>
+<div class="abas"><button type="button" data-ir="0">Como funciona</button><button type="button" data-ir="1">Resultado</button><button type="button" data-ir="2">Em números</button><button type="button" data-ir="3">Contato</button></div>
+<div class="trilho" tabindex="0">
+<div class="tela">
 <img class="capa" src="img/cards/card_escala.webp" alt="Regras, cálculo, equidade, minha escala e tarefas" width="540" height="675">
+</div>
+<div class="tela">
 <div class="sol">
 <ol class="trilha">
 <li class="t-dor"><i><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3L2.5 20h19z"/><path d="M12 10v4M12 17v.5"/></svg></i><div><small>A dor</small><p>Escala manual, demorada, com as mesmas pessoas nos piores dias.</p></div></li>
@@ -11,14 +16,21 @@
 <li class="t-res"><i><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 20v-7M12 20V5M19 20v-10"/></svg></i><div><small>O resultado</small><strong>100%</strong><p>das manhãs cobertas e ninguém com mais de 6 dias seguidos. Equipe fictícia.</p></div></li>
 </ol>
 </div>
-<h2>Um ano em números</h2>
+</div>
+<div class="tela">
+<h2>Em números</h2>
 <div class="num">
 <div><strong>1.902</strong><span>turnos gerados</span></div>
 <div><strong>100%</strong><span>das manhãs com 3 pessoas</span></div>
 <div><strong>104</strong><span>folgas para cada pessoa</span></div>
 <div><strong>0</strong><span>pessoas com mais de 6 dias seguidos</span></div>
 </div>
+</div>
+<div class="tela">
+<section class="cta"><h2>Quer isso na sua empresa?</h2><a class="btn" href="sobre.html#contato">Entre em contato</a><a class="outra" href="leitura_documentos.html">Próxima solução: Notas fiscais lançadas com IA →</a></section>
+</div>
+</div>
+<div class="passo"><button type="button" data-ant>← Voltar</button><span data-conta></span><button type="button" class="avanca" data-prox>Avançar →</button><a class="avanca" data-fim href="leitura_documentos.html" hidden>Próxima solução →</a></div>
 <p class="aviso">Equipe fictícia. Regras trabalhistas precisam ser validadas pela empresa.</p>
-<section class="cta"><h2>Quer isso na sua empresa?</h2><a class="btn" href="sobre.html#contato">Entre em contato</a></section>
 <p class="atual">Última atualização: <!--data-->13/12/2026<!--/data--></p>
-</main></body></html>
+</main><script src="js/carrossel.js"></script></body></html>

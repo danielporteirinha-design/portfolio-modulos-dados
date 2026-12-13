@@ -104,13 +104,8 @@ h2 .n::before{content:none}
 .selo-nota{display:inline-block;margin:.2rem 0 .6rem;padding:.35rem .9rem;background:var(--brand-soft);color:var(--brand-dark);border:1px solid #C5DADD;border-radius:999px;font-size:.85rem;font-weight:600}
 .avatar svg{display:block}
 .ver{display:inline-flex;align-items:center;gap:.4rem;margin-top:.5rem;font-size:.85rem;font-weight:600;color:var(--brand-dark)}
-/* telas maiores: os cards deixam de rolar e viram grade, para ver todos de uma vez */
-@media(min-width:640px){
-.trabalhos{max-width:860px}
-.carrossel{margin:1rem 0 0}
-.trilho{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem;overflow:visible;scroll-snap-type:none;padding:.3rem 0 1rem}
-.cartao-t{flex:auto;max-width:none}
-.cartao-t:hover{border-color:var(--brand);box-shadow:0 6px 18px rgba(15,23,42,.10)}
-.ctrl{display:none}
-}
-@media(min-width:960px){.trabalhos{max-width:1100px}.trilho{grid-template-columns:repeat(3,1fr)}}
+/* telas maiores: o carrossel continua, com mais cards por vez */
+@media(min-width:640px){.trabalhos{max-width:860px}.carrossel{margin:1rem 0 0}.trilho{padding:.3rem 0 1rem}.cartao-t{flex:0 0 calc(50% - .4rem);max-width:none}.cartao-t:hover{border-color:var(--brand)}}
+@media(min-width:960px){.trabalhos{max-width:1100px}.cartao-t{flex-basis:calc(33.333% - .54rem)}}
+.cartao-t{scroll-snap-align:start}.trilho{scroll-padding-left:1.25rem}@media(min-width:640px){.trilho{scroll-padding-left:0}}
+.ctrl span{min-width:4.5rem;text-align:center;color:var(--muted);font-size:.85rem;font-weight:600}.ctrl button:disabled{opacity:.35;cursor:default}

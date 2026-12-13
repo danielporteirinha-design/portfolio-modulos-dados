@@ -63,7 +63,26 @@ body.sobre{background:linear-gradient(180deg,#DCE8EC 0,var(--bg) 420px)}
 .aviso{color:var(--muted);font-size:.85rem;text-align:center;margin:1.4rem 0}
 .cta{background:linear-gradient(135deg,#1E3A40,#4F7C82);color:#fff;border-radius:28px;padding:1.6rem 1.2rem;text-align:center;margin:1.6rem 0}
 .cta h2{margin:0 0 1rem;color:#fff}.cta .btn{background:#fff;color:#1E3A40;min-width:220px}.cta small{display:block;margin-top:.5rem;color:#DCEAEC}
-.galeria img.curta{aspect-ratio:800/260;object-fit:cover;object-position:top}
+.tela img.curta{width:100%;aspect-ratio:800/260;object-fit:cover;object-position:top}
 .caso img.capa{aspect-ratio:1080/1107;object-fit:cover;object-position:bottom}
 .palma{display:flex;gap:.9rem;align-items:center;background:#fff;border:1px solid var(--borda);border-radius:20px;padding:.9rem 1.1rem;margin:12px 0}
 .palma .ic{width:40px;height:40px;color:var(--brand-dark)}.palma p{margin:0;font-size:.92rem;line-height:1.4;color:var(--muted)}.palma strong{display:block;color:var(--texto);font-size:1.05rem}
+/* carrossel: um passo por tela, sem rolagem vertical para navegar */
+.trilho{display:flex;align-items:flex-start;gap:16px;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;transition:height .25s}.trilho::-webkit-scrollbar{display:none}
+.tela{flex:0 0 100%;min-width:0;scroll-snap-align:start}.tela>*{margin-top:0;margin-bottom:4px}
+.passo{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:12px 0}
+.passo span{color:var(--muted);font-size:.9rem;font-weight:600}
+.passo button,.passo a{min-height:48px;min-width:56px;padding:0 1.2rem;border-radius:999px;border:1px solid var(--borda);background:#fff;color:var(--brand-dark);font:inherit;font-weight:700;display:inline-flex;align-items:center;justify-content:center;text-decoration:none;cursor:pointer}
+.passo .avanca{background:var(--brand);border-color:var(--brand);color:#fff}.passo button:disabled{opacity:.35;cursor:default}.passo [hidden]{display:none}
+.escolha{display:flex;justify-content:space-between;gap:8px}.escolha button{flex:1;min-height:52px;border-radius:16px;border:1px solid var(--borda);background:#fff;color:var(--brand-dark);cursor:pointer;display:flex;align-items:center;justify-content:center}.escolha .ic{width:26px;height:26px}
+.escolha button[aria-current="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.solucoes .sol{margin:0}
+.caso h1{font-size:1.6rem;margin:.8rem 0 .7rem}
+.abas{display:grid;grid-template-columns:repeat(4,auto);gap:4px;background:#fff;border:1px solid var(--borda);border-radius:999px;padding:4px;margin-bottom:12px}
+.abas button{min-height:40px;border:0;border-radius:999px;background:none;font:inherit;font-size:.8rem;font-weight:600;color:var(--muted);cursor:pointer;padding:0 .3rem}
+.abas button[aria-current="true"]{background:var(--brand);color:#fff}
+.caso img.capa{max-width:100%;width:auto;height:auto;max-height:64vh;margin:0 auto}
+.tela figure{margin:0;background:#fff;border:1px solid var(--borda);border-radius:20px;padding:8px;text-align:center}
+.tela figure img{display:block;width:auto;max-width:100%;height:auto;max-height:58vh;margin:0 auto;border-radius:14px}.tela figcaption{font-weight:700;padding:8px 4px 2px}
+.tela .cta{margin:0}.cta .outra{display:block;margin-top:1rem;color:#DCEAEC;font-weight:600;font-size:.9rem}
+.caso .passo{position:sticky;bottom:0;background:var(--bg);padding:8px 0;z-index:5}
