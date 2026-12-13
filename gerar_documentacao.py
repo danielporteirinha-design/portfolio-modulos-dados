@@ -329,7 +329,10 @@ def site(ms: list[dict]) -> str:
     cartao_caso = ('<a class="cartao-t" href="leitura_documentos.html"><img src="img/leitura/leitura_03.webp" alt="Tela Lançar despesa no celular" loading="eager">'
                    '<span class="cx"><small>Estudo de caso</small><strong>Leitura de notas e boletos</strong>'
                    '<span class="kpi">Foto ou PDF <em>a IA lê, a pessoa confere</em></span></span></a>')
-    cartoes_carrossel = cartao_caso + "".join(
+    cartao_fluxo = ('<a class="cartao-t" href="fluxo_caixa_caso.html"><img src="img/fluxo/fluxo_02.webp" alt="Gráfico de saldo previsto com três cenários" loading="lazy">'
+                    '<span class="cx"><small>Estudo de caso</small><strong>Fluxo de caixa projetado</strong>'
+                    '<span class="kpi">Saldo dia a dia <em>três cenários e alertas</em></span></span></a>')
+    cartoes_carrossel = cartao_caso + cartao_fluxo + "".join(
         f'<a class="cartao-t" href="#{m["pasta"]}"><img src="img/{m["pasta"]}__{m["imagens"][0][0]}" alt="{e(m["imagens"][0][1])}" loading="lazy">'
         f'<span class="cx"><small>Módulo {m["numero"]}</small><strong>{e(m["titulo"].split(":")[0].split(" com ")[0])}</strong>'
         f'<span class="kpi">{e(m["destaques"][0][0])} <em>{e(m["destaques"][0][1])}</em></span></span></a>'
@@ -348,9 +351,10 @@ def site(ms: list[dict]) -> str:
 <header><p class="eyebrow">Daniel Sarmento</p><h1>Dados, automação e IA com controle humano</h1><p class="sub">Gestão de operação e desenvolvimento de sistemas para varejo alimentício. Graduando em Ciência de Dados.</p>
 <p class="atualizado">Última atualização: {hoje}</p>
 <p class="aviso">Todos os dados deste portfólio são sintéticos. Nenhuma empresa, cliente, fornecedor ou pessoa real, e nenhum reconhecimento facial.</p></header>
-<section class="trabalhos destaque-caso" aria-labelledby="t-dest"><h2 id="t-dest"><span class="rot">EM DESTAQUE</span><span>Leitura de notas fiscais e boletos por foto ou PDF</span></h2>
-<p>Estudo de caso do sistema de gestão: a pessoa fotografa o documento, a IA preenche fornecedor, itens e vencimentos, e nada é gravado antes da conferência humana. Telas e documentos fictícios.</p>
-<p class="chamada"><a href="leitura_documentos.html"><span><strong>Ler o estudo de caso</strong><br>Passo a passo com 23 telas, prevenção de duplicidade e integração com contas a pagar</span><span aria-hidden="true">→</span></a></p></section>
+<section class="trabalhos destaque-caso" aria-labelledby="t-dest"><h2 id="t-dest"><span class="rot">EM DESTAQUE</span><span>Dois estudos de caso do sistema de gestão</span></h2>
+<p><strong>Leitura de notas e boletos:</strong> a pessoa fotografa o documento, a IA preenche fornecedor, itens e vencimentos, e nada é gravado antes da conferência humana. <strong>Fluxo de caixa:</strong> projeção diária do saldo para saber em qual dia o caixa aperta. Telas e documentos fictícios.</p>
+<p class="chamada"><a href="leitura_documentos.html"><span><strong>Ler o estudo de caso</strong><br>Passo a passo com 23 telas, prevenção de duplicidade e integração com contas a pagar</span><span aria-hidden="true">→</span></a></p>
+<p class="chamada"><a href="fluxo_caixa_caso.html"><span><strong>Ler o estudo de caso: fluxo de caixa projetado</strong><br>Saldo dia a dia, três cenários, alertas e sugestões de remanejamento (18 telas)</span><span aria-hidden="true">→</span></a></p></section>
 <section class="sobre" aria-labelledby="t-sobre"><h2 id="t-sobre"><span class="rot">SOBRE</span><span>Gestor que programa, programador que conhece a operação</span></h2>
 <p>Atuo na operação de varejo alimentício desde 1999 e hoje faço a gestão de dados e sistemas de uma empresa com matriz e duas filiais. Isso me dá o contexto para escrever software que resolve problema de balcão, estoque e caixa, e a disciplina para medir se resolveu.</p>
 <div class="indic"><div class="num"><strong>25+ anos</strong><span>na operação de varejo alimentício</span></div><div class="num"><strong>3 lojas</strong><span>com sistemas que desenvolvi em uso</span></div><div class="num"><strong>−70%</strong><span>no tempo de emissão de relatórios, em sistema multiusuário (Excel/VBA e Access)</span></div><div class="num"><strong>300+</strong><span>alunos de Excel, do básico ao avançado</span></div></div>
@@ -362,7 +366,7 @@ def site(ms: list[dict]) -> str:
 <div class="carrossel" id="carrossel" role="region" aria-roledescription="carrossel" aria-label="Trabalhos realizados">
 <div class="trilho" id="trilho" tabindex="0">{cartoes_carrossel}</div>
 <div class="ctrl"><button type="button" id="ant" aria-label="Trabalho anterior">←</button><div class="pontos" id="pontos"></div><button type="button" id="prox" aria-label="Próximo trabalho">→</button><button type="button" id="pausa" aria-pressed="false" aria-label="Pausar rotação automática">Pausar</button></div></div></section>
-<nav aria-label="Módulos"><a href="leitura_documentos.html">Leitura de documentos</a>{nav}{"" if HOLD_FLUXO else '<a class="destaque" href="interativo.html">Experimente</a>'}</nav>
+<nav aria-label="Módulos"><a href="leitura_documentos.html">Leitura de documentos</a><a href="fluxo_caixa_caso.html">Fluxo de caixa</a>{nav}{"" if HOLD_FLUXO else '<a class="destaque" href="interativo.html">Experimente</a>'}</nav>
 <main id="conteudo">
 <section class="intro"><p>Cada módulo é independente e foi reconstruído do zero a partir de um problema real de gestão. Todos têm testes, uma medição explícita do resultado e uma seção honesta sobre o que não funcionou.</p>
 {"" if HOLD_FLUXO else '<p class="chamada"><a href="interativo.html"><span><strong>Experimente no navegador</strong><br>Projeção de caixa com filtros e simulador de compra à vista ou parcelada</span><span aria-hidden="true">→</span></a></p>'}
@@ -546,10 +550,11 @@ def main() -> None:
         for arq, *_ in m["imagens"]:
             shutil.copy2(RAIZ / "modulos" / m["pasta"] / "imagens" / arq, RAIZ / "docs" / "img" / f"{m['pasta']}__{arq}")
     (RAIZ / "docs" / "index.html").write_text(site(ms), encoding="utf-8")
-    caso = RAIZ / "docs" / "leitura_documentos.html"
-    if caso.exists():
-        data = datetime.date.today().strftime("%d/%m/%Y")
-        caso.write_text(re.sub(r"<!--data-->.*?<!--/data-->", f"<!--data-->{data}<!--/data-->", caso.read_text(encoding="utf-8")), encoding="utf-8")
+    data = datetime.date.today().strftime("%d/%m/%Y")
+    for nome in ("leitura_documentos.html", "fluxo_caixa_caso.html"):
+        caso = RAIZ / "docs" / nome
+        if caso.exists():
+            caso.write_text(re.sub(r"<!--data-->.*?<!--/data-->", f"<!--data-->{data}<!--/data-->", caso.read_text(encoding="utf-8")), encoding="utf-8")
     _icones_e_manifesto()
     (RAIZ / "docs" / ".nojekyll").write_text("", encoding="utf-8")
     (RAIZ / "linkedin").mkdir(exist_ok=True)
