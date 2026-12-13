@@ -24,3 +24,27 @@ th,td{padding:10px 14px;border-bottom:1px solid var(--borda);text-align:left;ver
 .avatar img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border:0;border-radius:0;margin:0;box-shadow:none}
 .duplo{display:grid;gap:12px;margin:14px 0}.caixa small{display:block;font-size:.72rem;text-transform:uppercase;letter-spacing:.09em;color:var(--brand);font-weight:700;margin-bottom:.2rem}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 1.4rem;border-radius:999px;background:var(--brand);color:#fff;text-decoration:none;font-weight:600}
+/* Sobre: dor, remedio e medicao */
+.guia{color:var(--muted);margin:-.2rem 0 1rem}
+.sol{background:#fff;border:1px solid var(--borda);border-radius:20px;padding:1rem;margin:14px 0;box-shadow:0 1px 3px rgba(15,23,42,.05)}
+.sol header{display:flex;align-items:center;gap:.9rem;margin-bottom:.8rem}
+.sol h3{margin:0;font-size:1.2rem;font-weight:800;letter-spacing:-.02em;line-height:1.25}
+.sol dl{margin:0 0 .6rem;display:grid;gap:6px}.sol dl div{border-radius:12px;padding:.55rem .8rem;border-left:5px solid}
+.sol dt{font-size:.72rem;text-transform:uppercase;letter-spacing:.09em;font-weight:800}.sol dd{margin:0;font-size:.95rem;line-height:1.45}
+.sol .dor{background:#FDF0EE;border-color:#B4473A}.sol .dor dt{color:#9F3A2F}
+.sol .remedio{background:#E8F1F2;border-color:var(--brand)}.sol .remedio dt{color:var(--brand-dark)}
+.sol .medida{background:var(--creme);border-color:var(--ouro)}.sol .medida dt{color:#8A5A12}
+.sol a{font-size:.9rem;font-weight:600}
+.ic{width:1.15em;height:1.15em;flex:none}
+body.sobre{background:linear-gradient(180deg,#DCE8EC 0,var(--bg) 420px)}
+.sobre .topo{background:linear-gradient(135deg,#27464B,#4F7C82);color:#fff;border-radius:28px;padding:1.6rem 1.4rem;margin:16px 0 12px;text-align:center;box-shadow:0 12px 30px rgba(39,70,75,.25)}
+.sobre .topo .avatar{width:96px;height:96px;margin:0 auto .2rem;border:3px solid #fff}
+.sobre .topo h1{margin:.6rem 0 .5rem}.sobre .topo p{margin:.8rem 0 0;color:#E6F0F2}
+.sobre .topo .etiqueta{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.35);color:#fff}
+.sobre .num div{border-radius:20px;box-shadow:0 4px 14px rgba(15,23,42,.06)}
+.sobre .num .ic{width:36px;height:36px;padding:7px;border-radius:12px;background:#E8F1F2;color:var(--brand-dark);margin-bottom:.5rem}
+.sobre .num span{display:block;line-height:1.4}
+.sobre .sol{border-radius:24px;box-shadow:0 6px 20px rgba(15,23,42,.07)}
+.selo{width:52px;height:52px;flex:none;border-radius:16px;background:linear-gradient(135deg,#4F7C82,#2F5258);color:#fff;display:flex;align-items:center;justify-content:center}.selo .ic{width:28px;height:28px}
+.sol dl div{border-left:0}.sol dt{display:flex;align-items:center;gap:.4rem}.sol dt .ic{width:17px;height:17px}
+.sol a{display:inline-flex;align-items:center;gap:.35rem;min-height:40px;padding:0 1rem;border-radius:999px;border:1px solid var(--borda);text-decoration:none}
