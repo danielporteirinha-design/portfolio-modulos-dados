@@ -282,3 +282,4 @@ body.sobre main:has(.portfolio .aberto:target)>:not(.portfolio){display:none}
 .app .destaque:has(+.pares),.app .destaque:has(+.colunas){flex:1 1 0;min-height:0}.app .destaque+.pares,.app .destaque+.colunas{flex:2.6 1 0;min-height:0}
 .app .fluxo-linha+.lista-app{flex:0 0 auto}.app .fluxo-linha+.lista-app li{flex:0 0 auto;padding-block:.35em}
 @container (max-height:440px){.app .fluxo-linha>small,.app .fluxo-linha+.lista-app em,.app .destaque:has(+.colunas) span{display:none}.app .fluxo-linha+.lista-app li{padding-block:.1em}}
+.atalho .ver{font-style:normal;font-weight:500;font-size:.78rem;line-height:1.2;color:var(--brand);background:none;border:0;border-radius:0;box-shadow:none;padding:0;min-height:0;width:auto;margin:0}.atalho .ver::after{content:" →"}

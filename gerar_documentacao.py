@@ -271,7 +271,7 @@ def site(ms: list[dict]) -> str:
                 + parte("alerta", "O desafio", desafio) + parte("ideia", "A solução", solucao, "bloco" + humano)
                 + parte("linhas", "O resultado", f"<b>{valor}</b>{legenda}{"<em>" + ressalva + "</em>" if ressalva else ""}")
                 + f'</span><a class="ver" href="{href}">Confira <span aria-hidden="true">→</span></a></div></div>',
-                f'<a class="atalho" href="#sol-{chave}">{icone(simbolo)}<span>{titulo}</span>' + (f'<small>{CHAMADA[chave]}</small>' if chave in CHAMADA else "") + '</a>')
+                f'<a class="atalho" href="#sol-{chave}">{icone(simbolo)}<span>{titulo}</span>' + (f'<small>{CHAMADA[chave]}</small>' if chave in CHAMADA else "") + '<em class="ver">Ver mais</em></a>')
     trabalhos = [cartao(*c) for c in (
         ("leitura", "busca", "leitura_documentos.html", "Entrada de mercadorias com IA",
          "Notas de compra digitadas à mão, com erros e atraso na atualização de preços.",
