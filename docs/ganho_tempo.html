@@ -4,15 +4,15 @@
 <meta name="description" content="Como a IA sugere e a pessoa decide na conferência de notas fiscais, e um simulador do tempo economizado com premissas ajustáveis. Dados sintéticos.">
 <meta name="theme-color" content="#FFFFFF"><meta name="color-scheme" content="light">
 <link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="img/icone_192.png"><link rel="apple-touch-icon" href="img/icone_180.png">
-<link rel="stylesheet" href="css/site.css?v=fe608ec6"><link rel="stylesheet" href="css/interativo.css?v=1e7b8823">
+<link rel="stylesheet" href="css/site.css?v=88a99c40"><link rel="stylesheet" href="css/interativo.css?v=1e7b8823">
 <style>
 .n::before{content:"PARTE "}
 .passos{list-style:none;margin:1.2rem 0;padding:0;display:grid;gap:.7rem;counter-reset:p}
 .passos li{counter-increment:p;position:relative;background:var(--card);border-radius:14px;padding:.8rem .9rem .8rem 3.2rem;min-height:48px}
-.passos li::before{content:counter(p);position:absolute;left:.8rem;top:.8rem;width:1.7rem;height:1.7rem;border-radius:50%;background:var(--brand);color:#fff;font-weight:700;font-size:.85rem;display:flex;align-items:center;justify-content:center}
+.passos li::before{content:counter(p);position:absolute;left:.8rem;top:.8rem;width:1.7rem;height:1.7rem;border-radius:50%;background:var(--brand);color:#fff;font-weight:600;font-size:.85rem;display:flex;align-items:center;justify-content:center}
 .passos li:not(:last-child)::after{content:"";position:absolute;left:1.55rem;bottom:-.7rem;height:.7rem;width:2px;background:#C9D6D8}
 .passos strong{display:block;font-size:.95rem}.passos span.t{display:block;color:var(--muted);font-size:.85rem;margin-top:.15rem}
-.quem{display:inline-block;margin-top:.4rem;padding:.12rem .55rem;border-radius:999px;font-size:.72rem;font-weight:700}
+.quem{display:inline-block;margin-top:.4rem;padding:.12rem .55rem;border-radius:999px;font-size:.72rem;font-weight:600}
 .quem.ia{background:var(--brand-soft);color:var(--brand-dark)}.quem.pessoa{background:#FFF4DC;color:#92400E}
 .semaforo{display:grid;gap:.6rem;margin:1rem 0}
 .situ{display:flex;gap:.8rem;align-items:flex-start;background:var(--card);border-radius:14px;padding:.8rem .9rem}
@@ -20,7 +20,7 @@
 .situ i{flex:none;width:12px;height:12px;border-radius:50%;margin-top:.5rem}
 .c-pre{background:#2F7D4F}.c-opc{background:#E0A526}.c-sem{background:#94A3B8}
 .situ span{color:var(--muted);font-size:.85rem}
-.etq{display:inline-block;margin-left:.4rem;padding:.08rem .5rem;border-radius:6px;font-size:.68rem;font-weight:700;vertical-align:middle;text-transform:uppercase;letter-spacing:.05em}
+.etq{display:inline-block;margin-left:.4rem;padding:.08rem .5rem;border-radius:6px;font-size:.68rem;font-weight:600;vertical-align:middle;text-transform:uppercase;letter-spacing:.05em}
 .etq.med{background:#EAF5EE;color:#2F7D4F}.etq.prem{background:#FFF4DC;color:#92400E}
 .barra{display:flex;height:34px;border-radius:8px;overflow:hidden;background:#EEF1F5;margin:.3rem 0}
 .barra .manual{background:#64748B;height:100%}
@@ -30,7 +30,7 @@
 .detalhes i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:.5rem}
 .detalhes li{margin:.2rem 0}.detalhes strong{color:var(--text)}
 button.sec{min-height:48px;padding:0 1.1rem;border:1px solid var(--border);border-radius:10px;background:#fff;font:inherit;font-weight:600;color:var(--text);cursor:pointer}
-</style></head><body>
+strong,b,th,h1,h2,h3{font-weight:600}h1,h2{font-weight:500}</style></head><body>
 <a class="pular" href="#simulador">Ir para o simulador</a>
 <header><h1>Nota fiscal com IA</h1><p class="sub">A IA sugere, a pessoa decide. Veja o passo a passo e quanto tempo isso economiza.</p>
 <p class="aviso">Dados sintéticos. Os percentuais de sugestão foram medidos no módulo; os tempos por ação são <strong>premissas suas para ajustar</strong>, não foram cronometrados. O cálculo roda no seu navegador.</p></header>

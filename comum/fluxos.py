@@ -24,36 +24,36 @@ ICONES = {
     "tarefas": '<rect x="3" y="3" width="18" height="18" rx="3"/><path d="M7 9l1.500 1.500L11 8M13 9h4M7 16v-2M11 17v-4M15 17v-3"/>',
 }
 
-# (icone, titulo, descricao); "foco" = indice do passo destacado; "rodape" = selos do fim
+# (icone, titulo, descricao); "foco" = passos com intervencao humana (unicos em laranja); "rodape" = selos do fim
 FLUXOS = {
-    "leitura": {"foco": 2, "passos": [
+    "leitura": {"foco": (2, 4), "passos": [
         ("celular", "Entrada", "Fotografe, envie o PDF ou digite"),
         ("busca", "Leitura e pareamento", "A IA lê e sugere o produto de cada item"),
         ("conferir", "Conferência", "Avisa duplicidade. No empate, você escolhe"),
         ("etiqueta", "Custo e preço", "Barra custo suspeito e propõe o preço"),
         ("salvar", "Gravação", "Só salva depois do seu OK")],
         "rodape": ["Contas a pagar", "Fluxo de caixa", "Custo de mercadoria"]},
-    "fluxo": {"foco": 4, "passos": [
+    "fluxo": {"foco": (4,), "passos": [
         ("banco", "Saldo de agora", "Bancos e cofre, conferidos"),
         ("entra", "Entradas", "Vendas a cair e vendas previstas"),
         ("sai", "Saídas", "Contas, cheques e compras estimadas"),
         ("linhas", "Cenários", "Cauteloso, provável e otimista"),
         ("ideia", "Sugestão", "Você decide se remaneja")],
         "rodape": ["<i class=\"ponto verde\"></i>Verde", "<i class=\"ponto amarelo\"></i>Amarelo", "<i class=\"ponto vermelho\"></i>Vermelho"]},
-    "pedidos": {"foco": 2, "passos": [
+    "pedidos": {"foco": (), "passos": [
         ("celular", "Cardápio digital", "O cliente faz o pedido com apoio da IA"),
         ("qr", "Pix", "Cobrança com valor e prazo"),
         ("avisa", "Baixa automática", "O banco confirma o Pix na hora"),
         ("panela", "Aceite", "O pedido entra sozinho na cozinha"),
         ("caixa", "Caixa", "Venda baixada e conferida com o extrato")],
         "rodape": ["Cancelou? Pix devolvido", "Conferência a cada minuto"]},
-    "perdas": {"foco": 2, "passos": [
+    "perdas": {"foco": (3,), "passos": [
         ("camera", "Câmeras e PDV", "Monitoramento do caixa integrado ao PDV"),
         ("alerta", "Indício", "A IA marca um possível erro ou furto"),
         ("avisa", "Aviso", "Notificação no celular do gestor"),
         ("video", "Conferência", "Você vê as imagens e decide")],
         "rodape": ["Só indício, nunca prova", "Quem decide é o gestor"]},
-    "escala": {"foco": 4, "passos": [
+    "escala": {"foco": (0,), "passos": [
         ("regras", "Regras", "Turnos, folgas e feriados definidos"),
         ("calculo", "Cálculo", "A otimização monta o ano inteiro"),
         ("balanca", "Equidade", "Folgas e turnos divididos com justiça"),
@@ -76,7 +76,7 @@ def fluxo(chave: str) -> str:
     dados = FLUXOS[chave]
     partes = []
     for i, (ic, titulo, desc) in enumerate(dados["passos"]):
-        classe = "passo-f foco" if i == dados["foco"] else "passo-f"
+        classe = "passo-f foco" if i in dados["foco"] else "passo-f"
         partes.append(f'<li class="{classe}"><i class="ico">{icone(ic)}</i><span class="txt"><strong>{titulo}</strong><span>{desc}</span></span></li>')
     selos = "".join(f"<span>{s}</span>" for s in dados["rodape"])
     partes.append(f'<li class="rodape-f">{selos}</li>')
