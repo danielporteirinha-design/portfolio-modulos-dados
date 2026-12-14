@@ -12,7 +12,7 @@ Repositorio PUBLICO. Tudo o que for commitado fica visivel. Site: https://daniel
 ## Fluxo de trabalho
 - Regenerar tudo: `python rodar_tudo.py` e depois `python gerar_documentacao.py`.
 - Testes: `python rodar_tudo.py --so-testes` e `node docs/js/testar_js.js`.
-- O texto do site e gerado por `gerar_documentacao.py`: edite o gerador, nao o `docs/index.html`.
+- O texto do site e gerado por `gerar_documentacao.py`: edite o gerador, nao o `docs/index.html`. O perfil da pagina inicial fica em `comum/pagina_inicial.html` (`docs/sobre.html` so encaminha para a inicial).
 
 ## Contexto completo
 - Se existir `_handoff/handoff_portfolio.md` (pasta ignorada pelo Git, privada), leia-o antes de qualquer tarefa grande.

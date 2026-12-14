@@ -25,7 +25,6 @@ th,td{padding:10px 14px;border-bottom:1px solid var(--borda);text-align:left;ver
 .duplo{display:grid;gap:12px;margin:14px 0}.caixa small{display:block;font-size:.72rem;text-transform:uppercase;letter-spacing:.09em;color:var(--brand);font-weight:700;margin-bottom:.2rem}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 1.4rem;border-radius:999px;background:var(--brand);color:#fff;text-decoration:none;font-weight:600}
 /* Sobre: dor, remedio e medicao */
-.guia{color:var(--muted);margin:-.2rem 0 1rem}
 .sol{background:#fff;border:1px solid var(--borda);border-radius:20px;padding:1rem;margin:14px 0;box-shadow:0 1px 3px rgba(15,23,42,.05)}
 .sol header{display:flex;align-items:center;gap:.9rem;margin-bottom:.8rem}
 .sol h3{margin:0;font-size:1.2rem;font-weight:800;letter-spacing:-.02em;line-height:1.25}
@@ -40,7 +39,6 @@ body.sobre{background:linear-gradient(180deg,#DCE8EC 0,var(--bg) 420px)}
 .sobre .num .ic{width:36px;height:36px;padding:7px;border-radius:12px;background:#E8F1F2;color:var(--brand-dark);margin-bottom:.5rem}
 .sobre .num span{display:block;line-height:1.4}
 .sobre .sol{border-radius:24px;box-shadow:0 6px 20px rgba(15,23,42,.07)}
-.selo{width:52px;height:52px;flex:none;border-radius:16px;background:linear-gradient(135deg,#4F7C82,#2F5258);color:#fff;display:flex;align-items:center;justify-content:center}.selo .ic{width:28px;height:28px}
 .sol a{display:inline-flex;align-items:center;gap:.35rem;min-height:40px;padding:0 1rem;border-radius:999px;border:1px solid var(--borda);text-decoration:none}
 /* trilha dor -> solucao -> resultado, numa cor so */
 .trilha{list-style:none;margin:0 0 .8rem;padding:0}
@@ -65,8 +63,6 @@ body.sobre{background:linear-gradient(180deg,#DCE8EC 0,var(--bg) 420px)}
 .cta h2{margin:0 0 1rem;color:#fff}.cta .btn{background:#fff;color:#1E3A40;min-width:220px}.cta small{display:block;margin-top:.5rem;color:#DCEAEC}
 .tela img.curta{width:100%;aspect-ratio:800/260;object-fit:cover;object-position:top}
 .caso img.capa{aspect-ratio:1080/1107;object-fit:cover;object-position:bottom}
-.palma{display:flex;gap:.9rem;align-items:center;background:#fff;border:1px solid var(--borda);border-radius:20px;padding:.9rem 1.1rem;margin:12px 0}
-.palma .ic{width:40px;height:40px;color:var(--brand-dark)}.palma p{margin:0;font-size:.92rem;line-height:1.4;color:var(--muted)}.palma strong{display:block;color:var(--texto);font-size:1.05rem;font-weight:600;letter-spacing:-.01em}
 /* carrossel: um passo por tela, sem rolagem vertical para navegar */
 .trilho{display:flex;align-items:flex-start;gap:16px;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;transition:height .25s}.trilho::-webkit-scrollbar{display:none}
 .tela{flex:0 0 100%;min-width:0;scroll-snap-align:start;scroll-snap-stop:always}.tela>*{margin-top:0;margin-bottom:4px}
@@ -74,9 +70,6 @@ body.sobre{background:linear-gradient(180deg,#DCE8EC 0,var(--bg) 420px)}
 .passo span{color:var(--muted);font-size:.9rem;font-weight:600}
 .passo button,.passo a{min-height:48px;min-width:56px;padding:0 1.2rem;border-radius:999px;border:1px solid var(--borda);background:#fff;color:var(--brand-dark);font:inherit;font-weight:700;display:inline-flex;align-items:center;justify-content:center;text-decoration:none;cursor:pointer}
 .passo .avanca{background:var(--brand);border-color:var(--brand);color:#fff}.passo button:disabled{opacity:.35;cursor:default}.passo [hidden]{display:none}
-.escolha{display:flex;justify-content:space-between;gap:8px}.escolha button{flex:1;min-height:52px;border-radius:16px;border:1px solid var(--borda);background:#fff;color:var(--brand-dark);cursor:pointer;display:flex;align-items:center;justify-content:center}.escolha .ic{width:26px;height:26px}
-.escolha button[aria-current="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
-.solucoes .sol{margin:0}
 .caso h1{font-size:1.6rem;margin:.8rem 0 .7rem}
 .abas{display:grid;grid-template-columns:repeat(4,auto);gap:4px;background:#fff;border:1px solid var(--borda);border-radius:999px;padding:4px;margin-bottom:12px}
 .abas button{min-height:40px;border:0;border-radius:999px;background:none;font:inherit;font-size:.8rem;font-weight:600;color:var(--muted);cursor:pointer;padding:0 .3rem}
@@ -126,14 +119,6 @@ body.sobre{background:linear-gradient(180deg,#DCE8EC 0,var(--bg) 420px)}
 .caso .tela>h2~.num{flex:1 0 auto;grid-auto-rows:1fr;align-self:stretch;margin:12px 0 0}
 .caso .tela>h2~.num>div{display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}
 .caso .tela>h2{margin:0}
-/* Sobre: o carrossel de solucoes ocupa uma tela inteira */
-.sobre .solucoes{display:flex;flex-direction:column;height:calc(100vh - 16px);height:calc(100dvh - 16px);min-height:560px;scroll-margin-top:8px}
-.sobre .solucoes>.trilho{flex:1;min-height:0;align-items:stretch}
-.sobre .solucoes .tela{display:flex;flex-direction:column}
-.sobre .solucoes .sol{flex:1;min-height:0;display:flex;flex-direction:column;overflow-y:auto}
-.sobre .solucoes .trilha{flex:1;display:flex;flex-direction:column}
-.sobre .solucoes .trilha li{flex:1 0 auto;align-content:start}.sobre .solucoes .trilha li:last-child{flex:none}
-.sobre .solucoes .sol>a{align-self:center;flex:none}
 @media(max-height:700px){.caso .tela>.fluxo{gap:8px}.fluxo .passo-f{gap:.5rem;padding:2px .6rem;border-radius:14px}.fluxo .passo-f::after{height:8px;font-size:.6rem}.fluxo .passo-f::before{width:20px;height:20px;font-size:.7rem}.fluxo .ico{width:28px;height:28px}.fluxo .txt{line-height:1.2}.fluxo .txt strong{font-size:.85rem}.fluxo .txt span{font-size:.7rem}.rodape-f span{font-size:.66rem;padding:.1rem .5rem}}
 @media(max-height:700px){.caso .tela>h2~.num{gap:6px;margin-top:6px}.caso .tela>h2~.num>div{padding:6px 8px}.caso .tela>h2~.num strong{font-size:1.15rem}.caso .tela>h2~.num span{font-size:.75rem;line-height:1.25}.fluxo .ico{width:28px;height:28px}.fluxo .txt strong{font-size:.85rem}.fluxo .txt span{font-size:.7rem}}
 /* cena das cameras: recorta o titulo da propria imagem (o da pagina ja diz); o toque abre a imagem inteira */
@@ -147,3 +132,25 @@ body.sobre{background:linear-gradient(180deg,#DCE8EC 0,var(--bg) 420px)}
 .proposta span{color:var(--muted);font-size:.9rem;line-height:1.4}.proposta strong{display:block;color:var(--texto);font-size:1.05rem}
 .proposta .btn{flex:none;min-height:52px}
 @media(max-height:700px){.proposta{gap:6px}.proposta h2{font-size:1.1rem;margin:0}.proposta ul{gap:6px}.proposta li{padding:4px 10px}.proposta i{width:32px;height:32px}.proposta i .ic{width:18px;height:18px}.proposta span{font-size:.72rem;line-height:1.25}.proposta strong{font-size:.85rem}.proposta .btn{min-height:44px}}
+/* pagina inicial: perfil em paragrafos e, logo abaixo, o portfolio em tela cheia */
+.sobre .topo p+p{margin-top:.7rem}
+.portfolio{display:flex;flex-direction:column;min-height:100vh;min-height:100dvh;padding:14px 0 10px}
+.portfolio h2{margin:0;font-size:1.35rem;font-weight:600;letter-spacing:-.01em}
+.portfolio .perso{margin:.2rem 0 0;font-size:.88rem;line-height:1.4;color:var(--brand-dark)}
+.portfolio .ficticio{margin:.15rem 0 .6rem;font-size:.75rem;color:var(--muted)}
+.portfolio .carrossel{flex:1 0 auto;display:flex;flex-direction:column}
+.portfolio .trilho{flex:1 0 auto;align-items:stretch}
+.portfolio .passo{margin:8px 0 0}
+.portfolio .cartao-t{flex:0 0 100%;min-width:0;scroll-snap-align:start;scroll-snap-stop:always;display:flex;flex-direction:column;gap:.5rem;padding:.7rem;border:1px solid var(--borda);border-radius:24px;background:#F8FAFC;color:var(--texto);text-decoration:none}
+.portfolio .tit{font-size:1rem;line-height:1.25;text-align:center}
+.portfolio .ver{display:flex;justify-content:center;align-items:center;gap:.4rem;min-height:44px;border-radius:999px;background:var(--brand);color:#fff;font-weight:600;font-size:.95rem}
+.brief{flex:1 0 auto;display:flex;flex-direction:column;gap:6px}
+.brief .bloco{flex:1 0 auto;display:flex;align-items:center;gap:.7rem;padding:.4rem .7rem;background:#fff;border:1px solid var(--borda);border-radius:14px;font-size:clamp(.8rem,1.9vh,1.05rem);line-height:1.35}
+.brief .ico{flex:none;display:flex;color:var(--brand-dark)}.brief .ic{width:clamp(20px,3.6vh,34px);height:clamp(20px,3.6vh,34px)}
+.brief .txt,.brief small,.brief b,.brief em{display:block}
+.brief small{font-size:.66rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.brief b{font-size:1.5em;font-weight:650;line-height:1.15;letter-spacing:-.02em}
+.brief em{font-style:normal;font-size:.72rem;line-height:1.3;color:var(--muted)}
+.brief .res{background:var(--creme);border-color:var(--ouro)}
+footer.atual p{margin:.3rem 0}
+@media(max-height:700px){.brief{gap:4px}.brief .bloco{gap:.5rem;padding:.25rem .55rem;line-height:1.25}}
