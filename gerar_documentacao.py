@@ -270,9 +270,9 @@ def site(ms: list[dict]) -> str:
                 + '</span><span class="ver">Confira <span aria-hidden="true">→</span></span></a></div>',
                 f'<a class="atalho" href="#sol-{chave}">{icone(simbolo)}<span>{titulo}</span></a>')
     trabalhos = [cartao(*c) for c in (
-        ("leitura", "busca", "leitura_documentos.html", "Notas fiscais lançadas com IA",
-         "Nota digitada à mão, com erro, atraso e preço desatualizado.",
-         "Foto ou PDF vira lançamento. A IA sugere o produto e o preço, e a pessoa confere antes de salvar.",
+        ("leitura", "busca", "leitura_documentos.html", "Entrada de mercadorias com IA",
+         "Notas de compra digitadas à mão, com erro, atraso e preço desatualizado.",
+         "Nota de balcão, PDF ou nota fiscal vira lançamento. A IA sugere o produto e o preço, e a pessoa confere antes de salvar.",
          "86,6%", "dos itens já chegam com sugestão, com 99,9% de acerto.", "Notas sintéticas; tempo não cronometrado."),
         ("fluxo", "linhas", "fluxo_caixa_caso.html", "Projeção de fluxo de caixa",
          "A planilha não mostrava com antecedência o dia crítico.",

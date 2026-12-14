@@ -173,3 +173,4 @@ h1,h2,h3{font-weight:600}
 .lista-in{list-style:none;margin:0;padding:0 1.1rem;background:#fff;border:1px solid var(--borda);border-radius:20px}
 .lista-in li{padding:.8rem 0;margin:0}.lista-in li+li{border-top:1px solid var(--borda)}
 .lista-in strong{display:block;font-size:1rem;line-height:1.3}.lista-in span{display:block;color:var(--muted);font-size:.9rem;line-height:1.5}
+.sobre .topo .subtitulo{margin:0;font-size:1.02rem;line-height:1.4;color:#E6F0F2}

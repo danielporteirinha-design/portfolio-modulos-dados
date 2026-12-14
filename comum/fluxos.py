@@ -27,7 +27,7 @@ ICONES = {
 # (icone, titulo, descricao); "foco" = passos com intervencao humana (unicos em laranja); "rodape" = selos do fim
 FLUXOS = {
     "leitura": {"foco": (2, 4), "passos": [
-        ("celular", "Entrada", "Fotografe, envie o PDF ou digite"),
+        ("celular", "Entrada", "Nota de balcão, PDF ou nota fiscal"),
         ("busca", "Leitura e pareamento", "A IA lê e sugere o produto de cada item"),
         ("conferir", "Conferência", "Avisa duplicidade. No empate, você escolhe"),
         ("etiqueta", "Custo e preço", "Barra custo suspeito e propõe o preço"),
