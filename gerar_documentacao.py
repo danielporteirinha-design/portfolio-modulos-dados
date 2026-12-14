@@ -290,7 +290,7 @@ def site(ms: list[dict]) -> str:
         ("escala", "calculo", "escala_equipe.html", "Escala de equipe automática",
          "Trabalho dividido de memória e cobrança verbal, sem mostrar que era justo.",
          "Cálculo que monta a escala do ano, checklist por função e conferência pelo gestor.",
-         "100%", "das manhãs cobertas e ninguém com mais de 6 dias seguidos.", "Versão beta, em aprimoramento. Equipe fictícia."))]
+         "100%", "dos turnos cobertos, com o limite de dias seguidos respeitado.", "Versão beta, em aprimoramento. Equipe fictícia."))]
     abertos = "".join(t[0] for t in trabalhos)
     atalhos = "".join(t[1] for t in trabalhos)
     nav = "".join(f'<a href="#{m["pasta"]}">{m["numero"]}. {e(m["titulo"].split(":")[0].split(" com ")[0])}</a>' for m in ms)

@@ -54,9 +54,9 @@ FLUXOS = {
         ("video", "Conferência", "Você vê as imagens e decide")],
         "rodape": ["Só indício, nunca prova", "Quem decide é o gestor"]},
     "escala": {"foco": (0, 4), "passos": [
-        ("regras", "Regras", "Turnos, folgas e feriados definidos"),
+        ("regras", "Regras", "Turnos, folgas e limites definidos"),
         ("calculo", "Cálculo", "A otimização monta o ano inteiro"),
-        ("balanca", "Equidade", "Folgas e turnos divididos com justiça"),
+        ("balanca", "Equidade", "Turnos e folgas divididos com justiça"),
         ("celular", "Minha escala", "Cada funcionário vê seu turno e funções"),
         ("tarefas", "Tarefas", "Checklist por função, com conferência do gestor")],
         "rodape": ["Todos os turnos cobertos", "Nota mensal por funcionário"]},
