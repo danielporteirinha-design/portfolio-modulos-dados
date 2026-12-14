@@ -293,7 +293,7 @@ def site(ms: list[dict]) -> str:
 <header><a class="quem-sou" href="sobre.html" aria-label="Sobre Daniel Sarmento: abrir perfil profissional"><span class="avatar" aria-hidden="true"><svg viewBox="0 0 24 24" width="48" height="48" fill="currentColor"><circle cx="12" cy="8" r="4.2"/><path d="M3.5 21c.6-4.6 4.1-7 8.5-7s7.9 2.4 8.5 7z"/></svg>{foto_tag}</span><span class="nome"><strong>Daniel Sarmento</strong><small>Sobre mim <span aria-hidden="true">→</span></small></span></a><h1>Dados, automação e IA com controle humano</h1><p class="sub">Analista de dados. Graduando em Ciência de Dados.</p><p class="sub">Mais de 50 soluções de software criadas para empresas e instituições. Aqui, 5 projetos com foco em dados e IA.</p>
 <p class="atualizado">Última atualização: {hoje}</p>
 <p class="aviso">Dados 100% fictícios.</p></header>
-<section class="trabalhos" id="conteudo" aria-labelledby="t-trab"><h2 id="t-trab"><span>No celular e no computador</span></h2><p class="perso">Todas as soluções são personalizáveis para a sua empresa.</p>
+<section class="trabalhos" id="conteudo" aria-labelledby="t-trab"><h2 id="t-trab"><span>Design responsivo</span></h2><p class="perso">Adaptado a qualquer plataforma. Soluções personalizáveis para a sua empresa.</p>
 <div class="carrossel" id="carrossel" data-carrossel role="region" aria-roledescription="carrossel" aria-label="Trabalhos realizados">
 <div class="trilho" id="trilho" tabindex="0">{cartoes_carrossel}</div>
 <div class="ctrl"><button type="button" data-ant aria-label="Trabalho anterior">←</button><span data-conta></span><button type="button" data-prox aria-label="Próximo trabalho">→</button></div></div></section>
@@ -381,9 +381,9 @@ nav{background:var(--bg)}
 .links{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.1rem 0 .4rem}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 1.2rem;border-radius:12px;background:var(--ink);color:#fff;text-decoration:none;font-weight:600;font-size:.92rem}
 .btn.sec{background:var(--card);color:var(--text)}
-.carrossel{margin:1rem -1.25rem 0}
-.trilho{display:flex;gap:.8rem;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:.3rem 1.25rem 1rem;scrollbar-width:none;-webkit-overflow-scrolling:touch}.trilho::-webkit-scrollbar{display:none}
-.cartao-t{flex:0 0 88%;max-width:420px;scroll-snap-align:center;display:flex;flex-direction:column;border:1px solid var(--border);border-radius:18px;overflow:hidden;text-decoration:none;color:var(--text);background:#fff;box-shadow:0 2px 10px rgba(15,23,42,.05)}
+.carrossel{margin:1rem 0 0}
+.trilho{display:flex;gap:1rem;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:.3rem 0 1rem;scrollbar-width:none;-webkit-overflow-scrolling:touch}.trilho::-webkit-scrollbar{display:none}
+.cartao-t{flex:0 0 100%;min-width:0;scroll-snap-align:start;scroll-snap-stop:always;display:flex;flex-direction:column;border:1px solid var(--border);border-radius:18px;overflow:hidden;text-decoration:none;color:var(--text);background:#fff;box-shadow:0 2px 10px rgba(15,23,42,.05)}
 .cartao-t img{width:100%;height:auto;aspect-ratio:1080/1107;object-fit:cover;object-position:bottom center;display:block;background:var(--card)}
 .cx{display:flex;flex-direction:column;gap:.2rem;padding:.8rem .95rem 1rem}.cx small{font-size:.68rem;text-transform:uppercase;letter-spacing:.09em;color:var(--brand);font-weight:600}.cx strong{font-size:.98rem;line-height:1.3;font-weight:600}
 .kpi{font-weight:650;font-size:1.25rem;font-variant-numeric:tabular-nums;margin-top:.4rem;letter-spacing:-.01em}.kpi em{display:block;font-style:normal;font-weight:400;color:var(--muted);font-size:.78rem;letter-spacing:0}
@@ -428,10 +428,10 @@ h2 .n::before{content:none}
 .selo-nota{display:inline-block;margin:.2rem 0 .6rem;padding:.35rem .9rem;background:var(--brand-soft);color:var(--brand-dark);border:1px solid #C5DADD;border-radius:999px;font-size:.85rem;font-weight:600}
 .avatar svg{display:block}
 .ver{display:inline-flex;align-items:center;gap:.4rem;margin-top:.5rem;font-size:.85rem;font-weight:600;color:var(--brand-dark)}
-/* telas maiores: o carrossel continua, com mais cards por vez */
-@media(min-width:640px){.trabalhos{max-width:860px}.carrossel{margin:1rem 0 0}.trilho{padding:.3rem 0 1rem}.cartao-t{flex:0 0 calc(50% - .4rem);max-width:none}.cartao-t:hover{border-color:var(--brand)}}
-@media(min-width:960px){.trabalhos{max-width:1100px}.cartao-t{flex-basis:calc(33.333% - .54rem)}}
-.cartao-t{scroll-snap-align:start}.trilho{scroll-padding-left:1.25rem}@media(min-width:640px){.trilho{scroll-padding-left:0}}
+/* uma solucao por vez em qualquer tela: em telas maiores o painel fica mais estreito */
+@media(min-width:640px){.trabalhos{max-width:560px}.cartao-t:hover{border-color:var(--brand)}}
+
+
 .ctrl span{min-width:4.5rem;text-align:center;color:var(--muted);font-size:.85rem;font-weight:600}.ctrl button:disabled{opacity:.35;cursor:default}
 
 /* inicial em tela cheia: cabecalho + carrossel ocupam a altura do aparelho; o rodape fica abaixo */
@@ -440,7 +440,7 @@ h2 .n::before{content:none}
 .inicio header h1{font-size:1.4rem;margin-bottom:.3rem}.inicio header .sub{font-size:.85rem;line-height:1.4}
 .inicio header .atualizado{display:none}.inicio header .aviso{margin-top:.4rem;padding:.3rem .6rem;font-size:.75rem}
 .inicio .trabalhos{flex:1;min-height:0;width:calc(100% - 1.5rem);display:flex;flex-direction:column;margin:.4rem auto .6rem;padding:.8rem 1rem .5rem}
-.inicio .trabalhos h2{margin-bottom:0}.inicio .perso{margin:.2rem 0 0;font-size:.85rem;line-height:1.35;font-weight:600;color:var(--brand-dark)}
+.inicio .trabalhos h2{margin-bottom:0;font-size:1.3rem;font-weight:600;letter-spacing:-.01em;color:var(--ink)}.inicio .perso{margin:.2rem 0 0;font-size:.85rem;line-height:1.4;font-weight:400;color:var(--brand-dark)}
 .inicio .carrossel{flex:1;min-height:0;display:flex;flex-direction:column;margin-top:.5rem}
 .inicio .carrossel .trilho{flex:1;min-height:0;align-items:stretch;padding-top:.2rem;padding-bottom:.4rem}
 .inicio .cartao-t{gap:.5rem;padding:.7rem;background:#F8FAFC}
