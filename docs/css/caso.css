@@ -251,3 +251,4 @@ h1,h2,h3{font-weight:600}
 .app .resto{flex:0 0 auto}
 /* solucao aberta: so ela fica na tela, sem perfil, numeros ou rodape */
 body.sobre main:has(.portfolio .aberto:target)>:not(.portfolio){display:none}
+.atalho small{font-weight:400;font-size:.8rem;line-height:1.35;color:var(--muted)}

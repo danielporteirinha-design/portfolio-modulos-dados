@@ -262,6 +262,8 @@ def site(ms: list[dict]) -> str:
         return (f'<span class="{classe}"><i class="ico">{icone(nome)}</i>'
                 f'<span class="txt"><small>{rotulo}</small>{texto}</span></span>')
 
+    CHAMADA = {"escala": "Acompanhe o desempenho de cada funcionário."}
+
     def cartao(chave, simbolo, href, titulo, desafio, solucao, valor, legenda, ressalva):
         humano = " humano" if chave in ("leitura", "fluxo", "perdas") else ""  # laranja so com intervencao humana
         return (f'<div class="aberto" id="sol-{chave}"><a class="voltar" href="#portfolio">← Portfólio</a><div class="cartao-t"><strong class="tit">{titulo}</strong><span class="brief">'
@@ -269,7 +271,7 @@ def site(ms: list[dict]) -> str:
                 + parte("alerta", "O desafio", desafio) + parte("ideia", "A solução", solucao, "bloco" + humano)
                 + parte("linhas", "O resultado", f"<b>{valor}</b>{legenda}{"<em>" + ressalva + "</em>" if ressalva else ""}")
                 + f'</span><a class="ver" href="{href}">Confira <span aria-hidden="true">→</span></a></div></div>',
-                f'<a class="atalho" href="#sol-{chave}">{icone(simbolo)}<span>{titulo}</span></a>')
+                f'<a class="atalho" href="#sol-{chave}">{icone(simbolo)}<span>{titulo}</span>' + (f'<small>{CHAMADA[chave]}</small>' if chave in CHAMADA else "") + '</a>')
     trabalhos = [cartao(*c) for c in (
         ("leitura", "busca", "leitura_documentos.html", "Entrada de mercadorias com IA",
          "Notas de compra digitadas à mão, com erros e atraso na atualização de preços.",
@@ -287,9 +289,9 @@ def site(ms: list[dict]) -> str:
          "Erro ou desvio no caixa só aparecia no fechamento.",
          "Inteligência artificial integrada às câmeras de monitoramento e ao sistema PDV. A IA marca o indício, e o gestor confere e decide.",
          "91–99%", "dos pixels de pessoas cobertos na privacidade.", "Medido em imagens fictícias."),
-        ("escala", "calculo", "escala_equipe.html", "Escala de equipe automática",
-         "Trabalho dividido de memória e cobrança verbal, sem mostrar que era justo.",
-         "Cálculo que monta a escala do ano, checklist por função e conferência pelo gestor.",
+        ("escala", "calculo", "escala_equipe.html", "Escalas e funções com rapidez e segurança",
+         "Montar escala à mão demora e deixa dúvida sobre quem faz o quê.",
+         "Escalas e funções elaboradas de forma rápida e segura, com tarefas definidas e conferência do gestor.",
          "100%", "dos turnos cobertos, com o limite de dias seguidos respeitado.", "Versão beta, em aprimoramento. Equipe fictícia."))]
     abertos = "".join(t[0] for t in trabalhos)
     atalhos = "".join(t[1] for t in trabalhos)
