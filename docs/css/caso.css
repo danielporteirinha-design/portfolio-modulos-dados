@@ -249,3 +249,5 @@ h1,h2,h3{font-weight:600}
 .app .podio b{font-weight:600;font-size:1.35em;color:var(--brand-dark)}.app .podio em{font-style:normal;font-weight:500}
 .app .podio li>i{flex:0 1 auto}
 .app .resto{flex:0 0 auto}
+/* solucao aberta: so ela fica na tela, sem perfil, numeros ou rodape */
+body.sobre main:has(.portfolio .aberto:target)>:not(.portfolio){display:none}
