@@ -26,7 +26,7 @@ ICONES = {
 
 # (icone, titulo, descricao); "foco" = passos com intervencao humana (unicos em laranja); "rodape" = selos do fim
 FLUXOS = {
-    "leitura": {"grade": True, "foco": (2, 4), "passos": [
+    "leitura": {"foco": (2, 4), "passos": [
         ("celular", "Entrada", "Nota de balcão, PDF ou nota fiscal"),
         ("busca", "Leitura e pareamento", "A IA lê e sugere o produto de cada item"),
         ("conferir", "Conferência", "Avisa duplicidade. No empate, você escolhe"),
@@ -79,14 +79,17 @@ def fluxo(chave: str) -> str:
         partes.append('<li class="legenda"><i></i>Amarelo: conferência e decisão humana</li>')
     for i, (ic, titulo, desc) in enumerate(dados["passos"]):
         classe = "passo-f foco" if i in dados["foco"] else "passo-f"
-        if dados.get("grade"):  # duas etapas por linha; a classe diz para onde a seta aponta
-            if i == len(dados["passos"]) - 1:
-                classe += " fim" if i % 2 else " fim so"
-            else:
-                classe += " dir" if i % 2 else " esq"
+        if i == len(dados["passos"]) - 1:  # duas etapas por linha; a classe diz para onde a seta aponta
+            classe += " fim" if i % 2 else " fim so"
+        else:
+            classe += " dir" if i % 2 else " esq"
         partes.append(f'<li class="{classe}"><i class="ico">{icone(ic)}</i><span class="txt"><strong>{titulo}</strong><span>{desc}</span></span></li>')
     selos = "".join(f"<span>{s}</span>" for s in dados["rodape"])
     if selos:
         partes.append(f'<li class="rodape-f">{selos}</li>')
-    grade = " grade" if dados.get("grade") else ""
-    return f'<ol class="fluxo{grade}">{"".join(partes)}</ol>'
+    linhas = f"repeat({(len(dados['passos']) + 1) // 2},minmax(0,1fr))"
+    if dados["foco"]:
+        linhas = "auto " + linhas
+    if selos:
+        linhas += " auto"
+    return f'<ol class="fluxo grade" style="grid-template-rows:{linhas}">{"".join(partes)}</ol>'
