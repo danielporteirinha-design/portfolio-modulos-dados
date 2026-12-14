@@ -66,7 +66,7 @@ body.sobre{background:linear-gradient(180deg,#DCE8EC 0,var(--bg) 420px)}
 .passo button,.passo a{min-height:48px;min-width:56px;padding:0 1.2rem;border-radius:999px;border:1px solid var(--borda);background:#fff;color:var(--brand-dark);font:inherit;font-weight:600;display:inline-flex;align-items:center;justify-content:center;text-decoration:none;cursor:pointer}
 .passo .avanca{background:var(--brand);border-color:var(--brand);color:#fff}.passo button:disabled{opacity:.35;cursor:default}.passo [hidden]{display:none}
 .caso h1{font-size:1.6rem;margin:.8rem 0 .7rem}
-.abas{display:grid;grid-template-columns:repeat(3,auto);gap:4px;background:#fff;border:1px solid var(--borda);border-radius:999px;padding:4px;margin-bottom:12px}
+.abas{display:grid;grid-auto-flow:column;grid-auto-columns:auto;gap:4px;background:#fff;border:1px solid var(--borda);border-radius:999px;padding:4px;margin-bottom:12px}
 .abas button{min-height:40px;border:0;border-radius:999px;background:none;font:inherit;font-size:.8rem;font-weight:600;color:var(--muted);cursor:pointer;padding:0 .3rem}
 .abas button[aria-current="true"]{background:var(--brand);color:#fff}
 .caso img.capa{max-width:100%;width:auto;height:auto;max-height:64vh;margin:0 auto}
