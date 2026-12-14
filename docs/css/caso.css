@@ -215,3 +215,8 @@ h1,h2,h3{font-weight:600}
 .app .nota-fim{margin:0;text-align:center;color:var(--muted);font-size:.9em}
 .app table,.app table th,.app table td{background:none;border-left:0;border-right:0;border-radius:0}
 @container (max-height:440px){.caso .tela>.app{gap:.3em;font-size:12.5px}.app h2{font-size:1.1em}.app .bl{padding:.2em .6em;border-radius:12px}.app .num-app b{font-size:1.45em}.app .destaque b{font-size:1.8em}.app th,.app td{padding:.18em .1em}.app .graf svg{min-height:3.5em;height:6em}.app .lista-app li{padding:.1em 0}.app .bot{padding:.4em}}
+/* taxa de acerto: um numero grande e, abaixo, a nota de privacidade com a ilustracao */
+.app.priv .destaque{flex:3 1 0}.app.priv .destaque b{font-size:3.6em;line-height:1.1}
+.app .privacidade{flex:2 1 0;min-height:0;align-items:center;text-align:center}
+.app .privacidade svg{flex:1 1 0;min-height:2.5em;width:100%}
+.app .intro{margin:0;text-align:center;line-height:1.35}
