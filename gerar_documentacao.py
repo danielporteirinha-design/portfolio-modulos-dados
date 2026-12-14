@@ -264,11 +264,11 @@ def site(ms: list[dict]) -> str:
 
     def cartao(chave, simbolo, href, titulo, desafio, solucao, valor, legenda, ressalva):
         humano = " humano" if chave in ("leitura", "fluxo", "perdas") else ""  # laranja so com intervencao humana
-        return (f'<div class="aberto" id="sol-{chave}"><a class="voltar" href="#portfolio">← Portfólio</a><a class="cartao-t" href="{href}"><strong class="tit">{titulo}</strong><span class="brief">'
+        return (f'<div class="aberto" id="sol-{chave}"><a class="voltar" href="#portfolio">← Portfólio</a><div class="cartao-t"><strong class="tit">{titulo}</strong><span class="brief">'
                 + ('<span class="legenda"><i></i>Amarelo: conferência e decisão humana</span>' if humano else "")
                 + parte("alerta", "O desafio", desafio) + parte("ideia", "A solução", solucao, "bloco" + humano)
                 + parte("linhas", "O resultado", f"<b>{valor}</b>{legenda}{"<em>" + ressalva + "</em>" if ressalva else ""}")
-                + '</span><span class="ver">Confira <span aria-hidden="true">→</span></span></a></div>',
+                + f'</span><a class="ver" href="{href}">Confira <span aria-hidden="true">→</span></a></div></div>',
                 f'<a class="atalho" href="#sol-{chave}">{icone(simbolo)}<span>{titulo}</span></a>')
     trabalhos = [cartao(*c) for c in (
         ("leitura", "busca", "leitura_documentos.html", "Entrada de mercadorias com IA",
