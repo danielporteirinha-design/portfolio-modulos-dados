@@ -15,7 +15,7 @@ import re
 import shutil
 from pathlib import Path
 
-from comum.fluxos import PAGINAS, fluxo
+from comum.fluxos import PAGINAS, fluxo, icone
 
 RAIZ = Path(__file__).resolve().parent
 AVISO = "Todos os dados deste repositório são **sintéticos** (gerados com semente fixa). Nada aqui representa empresa, cliente, fornecedor ou pessoa real."
@@ -259,15 +259,36 @@ def site(ms: list[dict]) -> str:
 </section>""")
     hoje = datetime.date.today().strftime("%d/%m/%Y")
     foto_tag = '<img src="img/perfil.webp" alt="">' if (RAIZ / "docs" / "img" / "perfil.webp").exists() else ""
-    def cartao_v(href, chave, titulo):
-        return (f'<a class="cartao-t" href="{href}"><strong class="tit">{titulo}</strong>{fluxo(chave, compacto=True)}'
-                '<span class="ver">Abrir <span aria-hidden="true">→</span></span></a>')
-    cartoes_carrossel = "".join(cartao_v(href, chave, titulo) for href, chave, titulo in (
-        ("leitura_documentos.html", "leitura", "Notas fiscais lançadas com IA"),
-        ("fluxo_caixa_caso.html", "fluxo", "Previsão de fluxo de caixa"),
-        ("cardapio_digital.html", "pedidos", "Pedidos com IA e Pix automático"),
-        ("cameras_caso.html", "perdas", "Alerta de perdas no caixa com IA"),
-        ("escala_equipe.html", "escala", "Escala de equipe automática")))
+    def parte(nome, rotulo, texto, classe="bloco"):
+        return (f'<span class="{classe}"><i class="ico">{icone(nome)}</i>'
+                f'<span class="txt"><small>{rotulo}</small>{texto}</span></span>')
+
+    def cartao(href, titulo, desafio, solucao, valor, legenda, ressalva):
+        return (f'<a class="cartao-t" href="{href}"><strong class="tit">{titulo}</strong><span class="brief">'
+                + parte("alerta", "O desafio", desafio) + parte("ideia", "A solução", solucao)
+                + parte("linhas", "O resultado", f"<b>{valor}</b>{legenda}<em>{ressalva}</em>", "bloco res")
+                + '</span><span class="ver">Confira <span aria-hidden="true">→</span></span></a>')
+    cartoes_carrossel = "".join(cartao(*c) for c in (
+        ("leitura_documentos.html", "Notas fiscais lançadas com IA",
+         "Nota digitada à mão, com erro, atraso e preço desatualizado.",
+         "Foto ou PDF vira lançamento. A IA sugere o produto e o preço, e a pessoa confere antes de salvar.",
+         "86,6%", "dos itens já chegam com sugestão, com 99,9% de acerto.", "Notas sintéticas; tempo não cronometrado."),
+        ("fluxo_caixa_caso.html", "Previsão de fluxo de caixa",
+         "A planilha não mostrava com antecedência o dia crítico.",
+         "Saldo projetado dia a dia, em três cenários, com sugestão de remanejamento para o gestor decidir.",
+         "12 semanas", "de saldo projetado à frente, no máximo ajustável.", "Valores de demonstração."),
+        ("cardapio_digital.html", "Pedidos com IA e Pix automático",
+         "Pedido anotado à mão e comprovante de Pix para conferir.",
+         "Cardápio com IA e Pix confirmado pelo banco. O pedido entra sozinho na cozinha.",
+         "Zero", "comprovantes para conferir: o banco confirma o Pix.", "Tempo não medido."),
+        ("cameras_caso.html", "Alerta de perdas no caixa com IA",
+         "Erro ou desvio no caixa só aparecia no fechamento.",
+         "A IA marca o indício e avisa o gestor, que confere as imagens e decide.",
+         "91–99%", "dos pixels de pessoas cobertos na privacidade.", "Dados sintéticos; detecção não medida."),
+        ("escala_equipe.html", "Escala de equipe automática",
+         "Escala manual, demorada, com as mesmas pessoas nos piores dias.",
+         "Cálculo que monta o ano e divide turnos, folgas e feriados. Cada funcionário consulta o seu.",
+         "100%", "das manhãs cobertas e ninguém com mais de 6 dias seguidos.", "Equipe fictícia.")))
     nav = "".join(f'<a href="#{m["pasta"]}">{m["numero"]}. {e(m["titulo"].split(":")[0].split(" com ")[0])}</a>' for m in ms)
     tecnico = f"""<!DOCTYPE html>
 <html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
@@ -435,22 +456,26 @@ h2 .n::before{content:none}
 .ctrl span{min-width:4.5rem;text-align:center;color:var(--muted);font-size:.85rem;font-weight:600}.ctrl button:disabled{opacity:.35;cursor:default}
 
 /* inicial em tela cheia: cabecalho + carrossel ocupam a altura do aparelho; o rodape fica abaixo */
-.inicio .tela-inicial{display:flex;flex-direction:column;height:100vh;height:100dvh;min-height:600px}
+.inicio .tela-inicial{display:flex;flex-direction:column;min-height:100vh;min-height:100dvh}
 .inicio header{width:100%;flex:none;padding-top:calc(.8rem + env(safe-area-inset-top));padding-bottom:.4rem}
 .inicio header h1{font-size:1.4rem;margin-bottom:.3rem}.inicio header .sub{font-size:.85rem;line-height:1.4}
 .inicio header .atualizado{display:none}.inicio header .aviso{margin-top:.4rem;padding:.3rem .6rem;font-size:.75rem}
-.inicio .trabalhos{flex:1;min-height:0;width:calc(100% - 1.5rem);display:flex;flex-direction:column;margin:.4rem auto .6rem;padding:.8rem 1rem .5rem}
+.inicio .trabalhos{flex:1 0 auto;width:calc(100% - 1.5rem);display:flex;flex-direction:column;margin:.4rem auto .6rem;padding:.8rem 1rem .5rem}
 .inicio .trabalhos h2{margin-bottom:0;font-size:1.3rem;font-weight:600;letter-spacing:-.01em;color:var(--ink)}.inicio .perso{margin:.2rem 0 0;font-size:.85rem;line-height:1.4;font-weight:400;color:var(--brand-dark)}
-.inicio .carrossel{flex:1;min-height:0;display:flex;flex-direction:column;margin-top:.5rem}
-.inicio .carrossel .trilho{flex:1;min-height:0;align-items:stretch;padding-top:.2rem;padding-bottom:.4rem}
+.inicio .carrossel{flex:1 0 auto;display:flex;flex-direction:column;margin-top:.5rem}
+.inicio .carrossel .trilho{flex:1 0 auto;align-items:stretch;padding-top:.2rem;padding-bottom:.4rem}
 .inicio .cartao-t{gap:.5rem;padding:.7rem;background:#F8FAFC}
 .inicio .cartao-t .tit{font-size:1rem;line-height:1.25;text-align:center}
-.inicio .cartao-t .ver{flex:none;text-align:center;color:var(--brand-dark);font-weight:700;font-size:.9rem}
-.mini{flex:1;min-height:0;display:flex;flex-direction:column;gap:6px;container-type:size}
-.mini .passo-f{flex:1;display:flex;align-items:center;gap:.6rem;padding:0 .6rem;background:#fff;border:1px solid var(--border);border-radius:12px;font-weight:600;font-size:clamp(.78rem,4.6cqh,1rem)}
-.mini .foco{background:#FFF7E6;border-color:var(--dourado-forte)}
-.mini .ico{display:flex;color:var(--brand-dark)}.mini .ic{width:clamp(18px,8cqh,32px);height:clamp(18px,8cqh,32px)}
-@media(max-height:700px){.inicio header .sub+.sub{display:none}.mini{gap:3px}}
+.inicio .cartao-t .ver{flex:none;display:flex;justify-content:center;align-items:center;min-height:44px;margin:0;border-radius:999px;background:var(--brand);color:#fff;font-weight:600;font-size:.95rem}
+.brief{flex:1 0 auto;display:flex;flex-direction:column;gap:6px}
+.brief .bloco{flex:1 0 auto;display:flex;align-items:center;gap:.7rem;padding:.4rem .7rem;background:#fff;border:1px solid var(--border);border-radius:14px;font-size:clamp(.8rem,1.9vh,1.05rem);line-height:1.35}
+.brief .ico{flex:none;display:flex;color:var(--brand-dark)}.brief .ic{width:clamp(20px,3.6vh,34px);height:clamp(20px,3.6vh,34px)}
+.brief .txt,.brief small,.brief b,.brief em{display:block}
+.brief small{font-size:.66rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.brief b{font-size:1.5em;font-weight:650;line-height:1.15;letter-spacing:-.02em}
+.brief em{font-style:normal;font-size:.72rem;line-height:1.3;color:var(--muted)}
+.brief .res{background:#FFF7E6;border-color:var(--dourado-forte)}
+@media(max-height:700px){.inicio header .sub+.sub{display:none}.brief{gap:4px}.brief .bloco{gap:.5rem;padding:.25rem .55rem;line-height:1.25}}
 """
 
 

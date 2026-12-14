@@ -71,17 +71,13 @@ def icone(nome: str) -> str:
             f'stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">{ICONES[nome]}</svg>')
 
 
-def fluxo(chave: str, compacto: bool = False) -> str:
-    """Lista de passos. Compacto (pagina inicial): so icone e titulo, sem rodape."""
+def fluxo(chave: str) -> str:
+    """Lista de passos da pagina de cada caso, com os selos do fim."""
     dados = FLUXOS[chave]
-    tag, item = ("span", "span") if compacto else ("ol", "li")
     partes = []
     for i, (ic, titulo, desc) in enumerate(dados["passos"]):
         classe = "passo-f foco" if i == dados["foco"] else "passo-f"
-        texto = titulo if compacto else f"<strong>{titulo}</strong><span>{desc}</span>"
-        partes.append(f'<{item} class="{classe}"><i class="ico">{icone(ic)}</i><span class="txt">{texto}</span></{item}>')
-    if not compacto:
-        selos = "".join(f"<span>{s}</span>" for s in dados["rodape"])
-        partes.append(f'<li class="rodape-f">{selos}</li>')
-    classe = "mini" if compacto else "fluxo"
-    return f'<{tag} class="{classe}">{"".join(partes)}</{tag}>'
+        partes.append(f'<li class="{classe}"><i class="ico">{icone(ic)}</i><span class="txt"><strong>{titulo}</strong><span>{desc}</span></span></li>')
+    selos = "".join(f"<span>{s}</span>" for s in dados["rodape"])
+    partes.append(f'<li class="rodape-f">{selos}</li>')
+    return f'<ol class="fluxo">{"".join(partes)}</ol>'
