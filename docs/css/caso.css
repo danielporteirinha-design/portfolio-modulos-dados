@@ -138,10 +138,18 @@ body.sobre{background:linear-gradient(180deg,#DCE8EC 0,var(--bg) 420px)}
 .portfolio h2{margin:0;font-size:1.35rem;font-weight:600;letter-spacing:-.01em}
 .portfolio .perso{margin:.2rem 0 0;font-size:.88rem;line-height:1.4;color:var(--brand-dark)}
 .portfolio .ficticio{margin:.15rem 0 .6rem;font-size:.75rem;color:var(--muted)}
-.portfolio .carrossel{flex:1 0 auto;display:flex;flex-direction:column}
-.portfolio .trilho{flex:1 0 auto;align-items:stretch}
-.portfolio .passo{margin:8px 0 0}
-.portfolio .cartao-t{flex:0 0 100%;min-width:0;scroll-snap-align:start;scroll-snap-stop:always;display:flex;flex-direction:column;gap:.5rem;padding:.7rem;border:1px solid var(--borda);border-radius:24px;background:#F8FAFC;color:var(--texto);text-decoration:none}
+/* so os icones ficam a vista; o trabalho aparece ao tocar no icone (:target, o botao voltar do aparelho funciona) */
+.portfolio .menu{flex:1;display:flex;flex-direction:column}
+.portfolio .atalhos{flex:1;display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:1fr;gap:10px}
+.atalho{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.6rem;min-height:104px;padding:.8rem;border:1px solid var(--borda);border-radius:22px;background:#fff;color:var(--texto);text-decoration:none;text-align:center;font-weight:600;font-size:.9rem;line-height:1.3}
+.atalho:last-child:nth-child(odd){grid-column:1/-1}
+.atalho:hover,.atalho:focus-visible{border-color:var(--brand)}
+.atalho .ic{box-sizing:content-box;width:clamp(26px,4.2vh,40px);height:clamp(26px,4.2vh,40px);padding:12px;border-radius:18px;background:#E8F1F2;color:var(--brand-dark)}
+.portfolio .aberto{display:none}
+.portfolio .aberto:target{flex:1;display:flex;flex-direction:column;gap:8px}
+.portfolio .aberto:target~.menu,.portfolio .aberto:target~.aberto{display:none}
+.portfolio .aberto .voltar{align-self:flex-start}
+.portfolio .cartao-t{flex:1;display:flex;flex-direction:column;gap:.5rem;padding:.7rem;border:1px solid var(--borda);border-radius:24px;background:#F8FAFC;color:var(--texto);text-decoration:none}
 .portfolio .tit{font-size:1rem;line-height:1.25;text-align:center}
 .portfolio .ver{display:flex;justify-content:center;align-items:center;gap:.4rem;min-height:44px;border-radius:999px;background:var(--brand);color:#fff;font-weight:600;font-size:.95rem}
 .brief{flex:1 0 auto;display:flex;flex-direction:column;gap:6px}

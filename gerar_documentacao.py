@@ -262,32 +262,35 @@ def site(ms: list[dict]) -> str:
         return (f'<span class="{classe}"><i class="ico">{icone(nome)}</i>'
                 f'<span class="txt"><small>{rotulo}</small>{texto}</span></span>')
 
-    def cartao(href, titulo, desafio, solucao, valor, legenda, ressalva):
-        return (f'<a class="cartao-t" href="{href}"><strong class="tit">{titulo}</strong><span class="brief">'
+    def cartao(chave, simbolo, href, titulo, desafio, solucao, valor, legenda, ressalva):
+        return (f'<div class="aberto" id="sol-{chave}"><a class="voltar" href="#portfolio">← Portfólio</a><a class="cartao-t" href="{href}"><strong class="tit">{titulo}</strong><span class="brief">'
                 + parte("alerta", "O desafio", desafio) + parte("ideia", "A solução", solucao)
                 + parte("linhas", "O resultado", f"<b>{valor}</b>{legenda}<em>{ressalva}</em>", "bloco res")
-                + '</span><span class="ver">Confira <span aria-hidden="true">→</span></span></a>')
-    cartoes_carrossel = "".join(cartao(*c) for c in (
-        ("leitura_documentos.html", "Notas fiscais lançadas com IA",
+                + '</span><span class="ver">Confira <span aria-hidden="true">→</span></span></a></div>',
+                f'<a class="atalho" href="#sol-{chave}">{icone(simbolo)}<span>{titulo}</span></a>')
+    trabalhos = [cartao(*c) for c in (
+        ("leitura", "busca", "leitura_documentos.html", "Notas fiscais lançadas com IA",
          "Nota digitada à mão, com erro, atraso e preço desatualizado.",
          "Foto ou PDF vira lançamento. A IA sugere o produto e o preço, e a pessoa confere antes de salvar.",
          "86,6%", "dos itens já chegam com sugestão, com 99,9% de acerto.", "Notas sintéticas; tempo não cronometrado."),
-        ("fluxo_caixa_caso.html", "Previsão de fluxo de caixa",
+        ("fluxo", "linhas", "fluxo_caixa_caso.html", "Previsão de fluxo de caixa",
          "A planilha não mostrava com antecedência o dia crítico.",
          "Saldo projetado dia a dia, em três cenários, com sugestão de remanejamento para o gestor decidir.",
          "12 semanas", "de saldo projetado à frente, no máximo ajustável.", "Valores de demonstração."),
-        ("cardapio_digital.html", "Pedidos com IA e Pix automático",
+        ("pedidos", "qr", "cardapio_digital.html", "Pedidos com IA e Pix automático",
          "Pedido anotado à mão e comprovante de Pix para conferir.",
          "Cardápio com IA e Pix confirmado pelo banco. O pedido entra sozinho na cozinha.",
          "Zero", "comprovantes para conferir: o banco confirma o Pix.", "Tempo não medido."),
-        ("cameras_caso.html", "Alerta de perdas no caixa com IA",
+        ("perdas", "camera", "cameras_caso.html", "Alerta de perdas no caixa com IA",
          "Erro ou desvio no caixa só aparecia no fechamento.",
          "A IA marca o indício e avisa o gestor, que confere as imagens e decide.",
          "91–99%", "dos pixels de pessoas cobertos na privacidade.", "Dados sintéticos; detecção não medida."),
-        ("escala_equipe.html", "Escala de equipe automática",
+        ("escala", "calculo", "escala_equipe.html", "Escala de equipe automática",
          "Escala manual, demorada, com as mesmas pessoas nos piores dias.",
          "Cálculo que monta o ano e divide turnos, folgas e feriados. Cada funcionário consulta o seu.",
-         "100%", "das manhãs cobertas e ninguém com mais de 6 dias seguidos.", "Equipe fictícia.")))
+         "100%", "das manhãs cobertas e ninguém com mais de 6 dias seguidos.", "Equipe fictícia."))]
+    abertos = "".join(t[0] for t in trabalhos)
+    atalhos = "".join(t[1] for t in trabalhos)
     nav = "".join(f'<a href="#{m["pasta"]}">{m["numero"]}. {e(m["titulo"].split(":")[0].split(" com ")[0])}</a>' for m in ms)
     tecnico = f"""<!DOCTYPE html>
 <html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
@@ -302,11 +305,10 @@ def site(ms: list[dict]) -> str:
 </body></html>"""
     (RAIZ / "docs" / "tecnico.html").write_text(tecnico, encoding="utf-8")
     portfolio = f"""<section class="portfolio" id="portfolio" aria-labelledby="t-trab">
+{abertos}<div class="menu">
 <h2 id="t-trab">Design responsivo</h2><p class="perso">Adaptado a qualquer plataforma. Soluções personalizáveis para a sua empresa.</p>
-<p class="ficticio">5 projetos com foco em dados e IA. Dados 100% fictícios.</p>
-<div class="carrossel" data-carrossel role="region" aria-roledescription="carrossel" aria-label="Trabalhos realizados">
-<div class="trilho" tabindex="0">{cartoes_carrossel}</div>
-<div class="passo"><button type="button" data-ant aria-label="Trabalho anterior">←</button><span data-conta></span><button type="button" class="avanca" data-prox aria-label="Próximo trabalho">→</button></div></div></section>"""
+<p class="ficticio">5 projetos com foco em dados e IA. Dados 100% fictícios. Toque em um ícone para ver o trabalho.</p>
+<nav class="atalhos" aria-label="Trabalhos realizados">{atalhos}</nav></div></section>"""
     inicial = (RAIZ / "comum" / "pagina_inicial.html").read_text(encoding="utf-8")
     foto = '<img src="img/perfil.webp" alt="">' if (RAIZ / "docs" / "img" / "perfil.webp").exists() else ""
     inicial = re.sub(r"<!--foto-->.*?<!--/foto-->", f"<!--foto-->{foto}<!--/foto-->", inicial)
