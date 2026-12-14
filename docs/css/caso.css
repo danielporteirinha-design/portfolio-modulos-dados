@@ -220,3 +220,18 @@ h1,h2,h3{font-weight:600}
 .app .privacidade{flex:2 1 0;min-height:0;align-items:center;text-align:center}
 .app .privacidade svg{flex:1 1 0;min-height:2.5em;width:100%}
 .app .intro{margin:0;text-align:center;line-height:1.35}
+/* selo de versao beta (so na escala) */
+.caso main[data-carrossel]>.selo{align-self:center;margin:-2px 0 8px;padding:.1rem .7rem;border:1px solid var(--borda);border-radius:999px;background:#fff;color:var(--muted);font-size:.74rem}
+/* infografico de equidade e barras de desempenho */
+.app .pessoa,.app .medidas{display:grid;gap:.12em;align-content:center}
+.app .pessoa{grid-template-columns:3.2em 1fr 1fr;column-gap:.7em;align-items:center}.app .pessoa>strong{grid-row:span 2;font-weight:600}
+.app .pessoa span,.app .medidas span{display:flex;align-items:center;gap:.4em;font-size:.8em;color:var(--muted)}
+.app .pessoa em,.app .medidas em{font-style:normal;flex:0 0 5.4em;color:var(--muted)}.app .medidas em{flex-basis:11em}
+.app span>i{flex:1;height:.55em;border-radius:999px;background:#E2E8F0;overflow:hidden}.app span>i>u{display:block;height:100%;text-decoration:none}
+.app .c0{background:var(--brand)}.app .c1{background:#6E9DA2}.app .c2{background:#93B8BC}.app .c3{background:var(--brand-dark)}
+.app .pessoa b,.app .medidas b{font-weight:600;color:var(--texto);text-align:right;min-width:1.8em}
+.app .check li{justify-content:flex-start}.app .check li>span{flex:1}.app .check i{font-style:normal;width:1.2em;text-align:center}
+.app .check .ok i,.app .check .ok b{color:#22633E}.app .check .meio i,.app .check .meio b{color:var(--ouro)}
+@media(max-width:520px){.app .pessoa{grid-template-columns:3em 1fr}.app .pessoa>strong{grid-row:span 4}}
+@container (max-height:440px){.app .pessoa{grid-template-columns:3em 1fr 1fr;row-gap:0}.app .pessoa>strong{grid-row:span 2}.app .pessoa em{flex-basis:4.6em}.app .medidas{gap:0}}
+.app .bl.medidas{justify-content:stretch;grid-template-columns:minmax(0,1fr);row-gap:.2em}

@@ -288,9 +288,9 @@ def site(ms: list[dict]) -> str:
          "Inteligência artificial integrada às câmeras de monitoramento e ao sistema PDV. A IA marca o indício, e o gestor confere e decide.",
          "91–99%", "dos pixels de pessoas cobertos na privacidade.", "Medido em imagens fictícias."),
         ("escala", "calculo", "escala_equipe.html", "Escala de equipe automática",
-         "Escala manual, demorada, com as mesmas pessoas nos piores dias.",
-         "Cálculo que monta o ano e divide turnos, folgas e feriados. Cada funcionário consulta o seu.",
-         "100%", "das manhãs cobertas e ninguém com mais de 6 dias seguidos.", "Equipe fictícia."))]
+         "Trabalho dividido de memória e cobrança verbal, sem mostrar que era justo.",
+         "Cálculo que monta a escala do ano, checklist por função e conferência pelo gestor.",
+         "100%", "das manhãs cobertas e ninguém com mais de 6 dias seguidos.", "Versão beta, em aprimoramento. Equipe fictícia."))]
     abertos = "".join(t[0] for t in trabalhos)
     atalhos = "".join(t[1] for t in trabalhos)
     nav = "".join(f'<a href="#{m["pasta"]}">{m["numero"]}. {e(m["titulo"].split(":")[0].split(" com ")[0])}</a>' for m in ms)
