@@ -30,8 +30,8 @@ FLUXOS = {
         ("celular", "Entrada", "Nota de balcão, PDF ou nota fiscal"),
         ("busca", "Leitura e pareamento", "A IA lê e sugere o produto de cada item"),
         ("conferir", "Conferência", "Avisa duplicidade. No empate, você escolhe"),
-        ("etiqueta", "Custo e preço", "Barra custo suspeito e propõe o preço"),
-        ("salvar", "Gravação", "Só salva depois do seu OK")],
+        ("etiqueta", "Custo e preço", "Se o custo muda, propõe novo preço de venda pela margem do departamento"),
+        ("salvar", "Gravação", "Com seu OK, atualiza preços e cardápio")],
         "rodape": ["Contas a pagar", "Fluxo de caixa", "Custo de mercadoria"]},
     "fluxo": {"foco": (4,), "passos": [
         ("banco", "Saldo de agora", "Bancos e cofre, conferidos"),
@@ -75,6 +75,8 @@ def fluxo(chave: str) -> str:
     """Lista de passos da pagina de cada caso, com os selos do fim."""
     dados = FLUXOS[chave]
     partes = []
+    if dados["foco"]:
+        partes.append('<li class="legenda"><i></i>Amarelo: conferência e decisão humana</li>')
     for i, (ic, titulo, desc) in enumerate(dados["passos"]):
         classe = "passo-f foco" if i in dados["foco"] else "passo-f"
         partes.append(f'<li class="{classe}"><i class="ico">{icone(ic)}</i><span class="txt"><strong>{titulo}</strong><span>{desc}</span></span></li>')

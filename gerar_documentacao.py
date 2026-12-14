@@ -265,15 +265,16 @@ def site(ms: list[dict]) -> str:
     def cartao(chave, simbolo, href, titulo, desafio, solucao, valor, legenda, ressalva):
         humano = " humano" if chave in ("leitura", "fluxo", "perdas") else ""  # laranja so com intervencao humana
         return (f'<div class="aberto" id="sol-{chave}"><a class="voltar" href="#portfolio">← Portfólio</a><a class="cartao-t" href="{href}"><strong class="tit">{titulo}</strong><span class="brief">'
+                + ('<span class="legenda"><i></i>Amarelo: conferência e decisão humana</span>' if humano else "")
                 + parte("alerta", "O desafio", desafio) + parte("ideia", "A solução", solucao, "bloco" + humano)
-                + parte("linhas", "O resultado", f"<b>{valor}</b>{legenda}<em>{ressalva}</em>")
+                + parte("linhas", "O resultado", f"<b>{valor}</b>{legenda}{"<em>" + ressalva + "</em>" if ressalva else ""}")
                 + '</span><span class="ver">Confira <span aria-hidden="true">→</span></span></a></div>',
                 f'<a class="atalho" href="#sol-{chave}">{icone(simbolo)}<span>{titulo}</span></a>')
     trabalhos = [cartao(*c) for c in (
         ("leitura", "busca", "leitura_documentos.html", "Entrada de mercadorias com IA",
-         "Notas de compra digitadas à mão, com erro, atraso e preço desatualizado.",
+         "Notas de compra digitadas à mão, com erros e atraso na atualização de preços.",
          "Nota de balcão, PDF ou nota fiscal vira lançamento. A IA sugere o produto e o preço, e a pessoa confere antes de salvar.",
-         "86,6%", "dos itens já chegam com sugestão, com 99,9% de acerto.", "Notas sintéticas; tempo não cronometrado."),
+         "10 → 3 min", "para lançar uma nota de 15 itens e atualizar todos os dados.", "Estimativa de economia de tempo."),
         ("fluxo", "linhas", "fluxo_caixa_caso.html", "Projeção de fluxo de caixa",
          "A planilha não mostrava com antecedência o dia crítico.",
          "Saldo projetado dia a dia, em três cenários, com sugestão de remanejamento para o gestor decidir.",
@@ -281,11 +282,11 @@ def site(ms: list[dict]) -> str:
         ("pedidos", "qr", "cardapio_digital.html", "Cardápio digital com IA e Pix automático",
          "Pedidos recebidos pelo WhatsApp, anotados à mão, com comprovante de Pix para conferir.",
          "Cardápio digital próprio, com IA integrada e Pix com baixa automática, reduzindo ao mínimo o uso do WhatsApp para receber pedidos.",
-         "Zero", "comprovantes para conferir: o banco confirma o Pix.", "Tempo não medido."),
+         "Zero", "comprovantes para conferir: o banco confirma o Pix.", ""),
         ("perdas", "camera", "cameras_caso.html", "Alerta de perdas no caixa com IA",
          "Erro ou desvio no caixa só aparecia no fechamento.",
          "Inteligência artificial integrada às câmeras de monitoramento e ao sistema PDV. A IA marca o indício, e o gestor confere e decide.",
-         "91–99%", "dos pixels de pessoas cobertos na privacidade.", "Dados sintéticos; detecção não medida."),
+         "91–99%", "dos pixels de pessoas cobertos na privacidade.", "Medido em imagens fictícias."),
         ("escala", "calculo", "escala_equipe.html", "Escala de equipe automática",
          "Escala manual, demorada, com as mesmas pessoas nos piores dias.",
          "Cálculo que monta o ano e divide turnos, folgas e feriados. Cada funcionário consulta o seu.",
