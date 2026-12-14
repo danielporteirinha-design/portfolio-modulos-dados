@@ -17,9 +17,10 @@ if (-not $git) {
 }
 if (-not $git) { Falhar "Git nao encontrado. Instale com: winget install --id Git.Git -e" }
 
-# 2) Vai para a pasta do script (raiz do repositorio)
-Set-Location -Path $PSScriptRoot
-if (-not (Test-Path ".git")) { Falhar "Esta pasta nao e um repositorio git: $PSScriptRoot" }
+# 2) Vai para a raiz do repositorio (pasta acima de scripts)
+$raiz = Split-Path -Parent $PSScriptRoot
+Set-Location -Path $raiz
+if (-not (Test-Path ".git")) { Falhar "Esta pasta nao e um repositorio git: $raiz" }
 
 # 3) Confere se ha o que publicar
 $mudancas = & $git status --porcelain

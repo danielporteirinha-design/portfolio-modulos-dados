@@ -41,14 +41,14 @@ FLUXOS = {
         ("ideia", "Sugestão", "Você decide se remaneja")],
         "rodape": ["<i class=\"ponto verde\"></i>Verde", "<i class=\"ponto amarelo\"></i>Amarelo", "<i class=\"ponto vermelho\"></i>Vermelho"]},
     "pedidos": {"foco": 2, "passos": [
-        ("celular", "Pedido", "Pelo cardápio ou conversando com a IA"),
+        ("celular", "Cardápio digital", "O cliente faz o pedido com apoio da IA"),
         ("qr", "Pix", "Cobrança com valor e prazo"),
-        ("avisa", "Confirmação", "O banco avisa na hora"),
+        ("avisa", "Baixa automática", "O banco confirma o Pix na hora"),
         ("panela", "Aceite", "O pedido entra sozinho na cozinha"),
         ("caixa", "Caixa", "Venda baixada e conferida com o extrato")],
         "rodape": ["Cancelou? Pix devolvido", "Conferência a cada minuto"]},
     "perdas": {"foco": 2, "passos": [
-        ("camera", "Câmera", "Observa o caixa e a gaveta"),
+        ("camera", "Câmeras e PDV", "Monitoramento do caixa integrado ao PDV"),
         ("alerta", "Indício", "A IA marca um possível erro ou furto"),
         ("avisa", "Aviso", "Notificação no celular do gestor"),
         ("video", "Conferência", "Você vê as imagens e decide")],
