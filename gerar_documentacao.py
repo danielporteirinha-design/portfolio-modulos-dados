@@ -263,15 +263,24 @@ def site(ms: list[dict]) -> str:
                 f'<span class="txt"><small>{rotulo}</small>{texto}</span></span>')
 
     CHAMADA = {"escala": "Acompanhe o desempenho de cada funcionário."}
+    ETIQUETAS = {"leitura": ("Python", "OCR", "IA"), "fluxo": ("Séries temporais", "Cenários"),
+                 "pedidos": ("IA", "Pix automático", "Web"), "perdas": ("Python", "Visão computacional", "IA"),
+                 "escala": ("Otimização", "Regras", "Equidade")}
+    TECNICA = {"leitura": "Leitura da nota por IA (OCR) e pareamento de texto com o cadastro. No empate, a pessoa escolhe.",
+               "fluxo": "Séries temporais: o saldo dos próximos dias é projetado a partir das vendas anteriores, em três cenários.",
+               "pedidos": "Pix com baixa automática: o banco confirma o pagamento e o pedido é baixado sozinho.",
+               "perdas": "Visão computacional: a IA marca o indício e cobre as pessoas com pixels. Na dúvida, a pessoa decide.",
+               "escala": "Otimização de escalas: turnos e folgas montados dentro das regras, com rodízio justo entre a equipe."}
 
     def cartao(chave, simbolo, href, titulo, desafio, solucao, valor, legenda, ressalva):
         humano = " humano" if chave in ("leitura", "fluxo", "perdas") else ""  # laranja so com intervencao humana
         return (f'<div class="aberto" id="sol-{chave}"><a class="voltar" href="#portfolio">← Portfólio</a><div class="cartao-t"><strong class="tit">{titulo}</strong><span class="brief">'
                 + ('<span class="legenda"><i></i>Amarelo: conferência e decisão humana</span>' if humano else "")
-                + parte("alerta", "O desafio", desafio) + parte("ideia", "A solução", solucao, "bloco" + humano)
+                + parte("alerta", "O desafio", desafio) + parte("ideia", "A solução", solucao, "bloco" + humano) + parte("regras", "A técnica", TECNICA[chave])
                 + parte("linhas", "O resultado", f"<b>{valor}</b>{legenda}{"<em>" + ressalva + "</em>" if ressalva else ""}")
                 + f'</span><a class="ver" href="{href}">Confira <span aria-hidden="true">→</span></a></div></div>',
-                f'<a class="atalho" href="#sol-{chave}">{icone(simbolo)}<span>{titulo}</span>' + (f'<small>{CHAMADA[chave]}</small>' if chave in CHAMADA else "") + '<em class="ver">Ver mais</em></a>')
+                f'<a class="atalho" href="#sol-{chave}">{icone(simbolo)}<span>{titulo}</span>' + (f'<small>{CHAMADA[chave]}</small>' if chave in CHAMADA else "")
+                + '<div class="tags">' + "".join(f"<b>{x}</b>" for x in ETIQUETAS[chave]) + '</div><em class="ver">Ver mais</em></a>')
     trabalhos = [cartao(*c) for c in (
         ("leitura", "busca", "leitura_documentos.html", "Entrada de mercadorias com IA",
          "Notas de compra digitadas à mão, com erros e atraso na atualização de preços.",
@@ -288,7 +297,7 @@ def site(ms: list[dict]) -> str:
         ("perdas", "camera", "cameras_caso.html", "Alerta de perdas no caixa com IA",
          "Erro ou desvio no caixa só aparecia no fechamento.",
          "Inteligência artificial integrada às câmeras de monitoramento e ao sistema PDV. A IA marca o indício, e o gestor confere e decide.",
-         "91–99%", "dos pixels de pessoas cobertos na privacidade.", "Medido em imagens fictícias."),
+         "91–99%", "dos pixels de pessoas cobertos na privacidade.", "Medido em imagens fictícias. Com o limite de confiança, os erros da verificação por foto caem de 14,6% para 4,0%."),
         ("escala", "calculo", "escala_equipe.html", "Escalas e funções com rapidez e segurança",
          "Montar escala à mão demora e deixa dúvida sobre quem faz o quê.",
          "Escalas e funções elaboradas de forma rápida e segura, com tarefas definidas e conferência do gestor.",
@@ -302,7 +311,7 @@ def site(ms: list[dict]) -> str:
 <header><p><a href="index.html#portfolio">← Todas as soluções</a></p><h1>Detalhes técnicos</h1><p class="sub">Módulos com dados fictícios, medição e limitações.</p></header>
 <nav aria-label="Módulos">{nav}{"" if HOLD_FLUXO else '<a class="destaque" href="interativo.html">Experimente</a>'}</nav>
 <main id="conteudo">
-<section class="intro"><p>Toque em um trabalho acima, ou veja abaixo os módulos com dados fictícios e medição.</p>
+<section class="intro"><p>Escolha um trabalho acima, ou veja abaixo os módulos com dados fictícios e medição.</p>
 </section>
 {''.join(secoes)}
 </main>
@@ -311,7 +320,7 @@ def site(ms: list[dict]) -> str:
     portfolio = f"""<section class="portfolio" id="portfolio" aria-labelledby="t-trab">
 {abertos}<div class="menu">
 <h2 id="t-trab">Design responsivo</h2><p class="perso">Adaptado a qualquer plataforma. Soluções personalizáveis para a sua empresa.</p>
-<p class="ficticio">5 projetos com foco em dados e IA. Dados 100% fictícios. Toque em um ícone para ver o trabalho.</p>
+<p class="ficticio">5 projetos com foco em dados e IA. Dados 100% fictícios. Escolha um projeto para ver o resumo.</p>
 <nav class="atalhos" aria-label="Trabalhos realizados">{atalhos}</nav></div></section>"""
     inicial = (RAIZ / "comum" / "pagina_inicial.html").read_text(encoding="utf-8")
     foto = '<img src="img/perfil.webp" alt="">' if (RAIZ / "docs" / "img" / "perfil.webp").exists() else ""

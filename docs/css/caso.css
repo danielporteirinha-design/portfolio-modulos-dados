@@ -283,3 +283,9 @@ body.sobre main:has(.portfolio .aberto:target)>:not(.portfolio){display:none}
 .app .fluxo-linha+.lista-app{flex:0 0 auto}.app .fluxo-linha+.lista-app li{flex:0 0 auto;padding-block:.35em}
 @container (max-height:440px){.app .fluxo-linha>small,.app .fluxo-linha+.lista-app em,.app .destaque:has(+.colunas) span{display:none}.app .fluxo-linha+.lista-app li{padding-block:.1em}}
 .atalho .ver{font-style:normal;font-weight:500;font-size:.78rem;line-height:1.2;color:var(--brand);background:none;border:0;border-radius:0;box-shadow:none;padding:0;min-height:0;width:auto;margin:0}.atalho .ver::after{content:" →"}
+/* contato, detalhes tecnicos e etiquetas */
+.tec{margin:1.2rem 0}.tec a{display:flex;align-items:center;gap:.8rem;padding:1rem 1.2rem;border-radius:20px;border:2px solid var(--brand);background:#fff;color:var(--brand-dark);text-decoration:none}
+.tec a div{flex:1;min-width:0}.tec a strong{display:block;font-size:1.05rem}.tec a small{display:block;font-size:.85rem;color:var(--muted);margin-top:.1rem}
+.tec a i{font-style:normal;font-size:1.4rem;font-weight:600;color:var(--brand)}
+.atalho .tags{display:flex;flex-wrap:wrap;justify-content:center;gap:.25rem;margin:.1rem 0 .2rem}
+.atalho .tags b{font-weight:500;font-size:.68rem;line-height:1;padding:.22rem .5rem;border-radius:999px;background:#EEF3F4;color:#4B5F66}
