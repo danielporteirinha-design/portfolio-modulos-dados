@@ -300,7 +300,7 @@ def site(ms: list[dict]) -> str:
          "91–99%", "dos pixels de pessoas cobertos na privacidade.", "Medido em imagens fictícias. Com o limite de confiança, os erros da verificação por foto caem de 14,6% para 4,0%."),
         ("escala", "calculo", "escala_equipe.html", "Escalas e funções com rapidez e segurança",
          "Montar escala à mão demora e deixa dúvida sobre quem faz o quê.",
-         "Escalas e funções elaboradas de forma rápida e segura, com tarefas definidas e conferência do gestor.",
+         "Escalas e funções elaboradas de forma rápida e segura, com tarefas definidas, alerta de sobrecarga e de tempo ocioso, e conferência do gestor.",
          "100%", "dos turnos cobertos, com o limite de dias seguidos respeitado.", "Versão beta, em aprimoramento. Equipe fictícia."))]
     abertos = "".join(t[0] for t in trabalhos)
     atalhos = "".join(t[1] for t in trabalhos)

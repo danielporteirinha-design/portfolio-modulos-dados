@@ -59,7 +59,7 @@ FLUXOS = {
         ("balanca", "Equidade", "Turnos e folgas divididos com justiça"),
         ("celular", "Minha escala", "Cada funcionário vê seu turno e funções"),
         ("tarefas", "Tarefas", "Checklist por função, com conferência do gestor")],
-        "rodape": ["Todos os turnos cobertos", "Nota mensal por funcionário"]},
+        "rodape": ["Turnos cobertos", "Sobrecarga e ociosidade", "Nota mensal"]},
 }
 
 PAGINAS = {"leitura_documentos.html": "leitura", "fluxo_caixa_caso.html": "fluxo",
